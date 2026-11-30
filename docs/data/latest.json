@@ -1,11 +1,304 @@
 {
-  "generated_at": "2026-11-28T04:09:05.144907+09:00",
+  "generated_at": "2026-12-01T07:51:27.667764+09:00",
   "mode": "live",
   "status": "success",
-  "new_count": 5,
+  "new_count": 6,
   "failure_count": 0,
-  "total_count": 246,
+  "total_count": 252,
   "items": [
+    {
+      "str_no": "28542",
+      "site_name": "모햇",
+      "registered_date": "2026-11-30",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=28542",
+      "live_url": "https://mohaet.com/",
+      "domain": "mohaet.com",
+      "agency": "미등록",
+      "methods": [
+        "영상"
+      ],
+      "concepts": [
+        "안정적",
+        "신뢰적인"
+      ],
+      "colors": [
+        "BLUE",
+        "WHITE"
+      ],
+      "technologies": [
+        "Google Analytics",
+        "Vue",
+        "jQuery"
+      ],
+      "evidence": [
+        "Google Analytics: HTML에서 'googletagmanager.com/gtag' 확인",
+        "Vue: HTML에서 'data-v-' 확인",
+        "jQuery: HTML에서 'jquery.min.js' 확인"
+      ],
+      "website_reachable": true,
+      "lines": [
+        "1) 모햇 / 2026-11-30 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=28542 / 실사이트: https://mohaet.com/",
+        "2) 목적: 예금·적금처럼 매월 안정적 수익을 제공하는 재생에너지 투자 상품의 홍보·모집; 타겟: 확인 불가; IA(주요 내비게이션·CTA): 상단 메뉴(투자 상품, 서비스 소개, 사업 현황, 가입 후기, 모햇피드, 혜택, 고객센터) 및 주요 CTA(회원가입, 가입 후기).",
+        "3) 핵심 UX 패턴: 타이틀·설명 기반의 히어로 가치제안, 상단 글로벌 내비게이션 메뉴, 후기 중심의 사회적 증거(가입 후기 2,456건) 및 회원가입·후기 CTA 반복, 영상 콘텐츠 사용(방법으로 명시).",
+        "4) 강점: '예금·적금처럼'의 직관적 가치제안과 '안정적·신뢰적인' 콘셉트, BLUE/WHITE 색상 사용, 후기·회원가입을 유도하는 CTA 구조, Google Analytics·Vue·jQuery 기술 스택 확인.",
+        "5) 개선점: 회원가입·투자상품 CTA의 시각적 우선순위 재정렬로 전환경로 단축 권고(구현여부 확인 불가), 가입후기(2,456건)를 회원가입 근처에 배치하여 신뢰도 강화, Google Analytics 이벤트로 CTA·영상 상호작용 추적 필수, 접근성·상세정보 노출 강화 필요(구체적 페이지 구조 확인 불가).",
+        "6) 기술/플러그인 키워드: Google Analytics, Vue, jQuery, 영상 + A) 메인 IA 퀵액션 재배치: 상단 우측 고정영역에 '회원가입'·'투자상품 바로가기' 버튼을 노출하고 가입후기(2,456건) 뱃지로 신뢰도 표시 + B) 전환/체류/탐색 KPI: 전환(회원가입 전환율, 투자신청 전환율), 체류(페이지당 평균 체류시간, 영상 시청 완료율), 탐색(메뉴 클릭률, CTA 클릭률 및 유입경로별 이탈률) + C) 공공기관 Do/Don't: DO - 명확한 수익·이용조건·개인정보처리방침 표기, 접근성 준수(명도·대비·대체텍스트), 최소수집 원칙 적용; DON'T - 과장된 수익표현·미검증 주장 금지, 불필요한 필수정보 요구 금지 + D) 오늘의 한 줄: 명확한 가치제안과 후기자원을 CTA 근처로 모아 전환경로를 단축하세요."
+      ],
+      "thumbnail_url": "thumbnails/28542.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-11-30T22:51:27.771375+00:00"
+    },
+    {
+      "str_no": "28541",
+      "site_name": "나우코스",
+      "registered_date": "2026-11-30",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=28541",
+      "live_url": "https://www.nowcos.com/ko",
+      "domain": "nowcos.com",
+      "technologies": [
+        "React",
+        "Next.js",
+        "GSAP"
+      ],
+      "lines": [
+        "1) 나우코스 / 2026-11-30 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=28541 / 실사이트: https://www.nowcos.com/ko",
+        "2) 목적: 화장품 ODM/OEM 전문기업의 브랜드·비즈니스 소개(설명·타이틀로 확인) / 타깃: 확인 불가 / IA: 'Why NOWCOS?'·'Our Network' 메뉴 라벨이 문자 중복 스타일로 노출(제공된 메뉴 라벨로 확인).",
+        "3) 프런트엔드 스택은 React·Next.js 사용, GSAP(ScrollTrigger) 기반 스크롤 애니메이션 적용 확인 및 'Contact Us' CTA 존재; 콘텐츠 유형으로 영상·제품 중심 사용이 명시됨.",
+        "4) 모던 콘셉트 표명(제공된 콘셉트), 전 카테고리 풀서비스 메시지(타이틀·설명 근거), 현대적 프론트엔드 기술 도입과 스크롤 인터랙션 및 명확한 문의 CTA 보유.",
+        "5) 메뉴 라벨의 문자 중복/스타일로 인한 가독성·접근성 문제 가능성(확인 불가), 메뉴 라벨 단순화·제품·네트워크·문의 퀵액션 상단 노출 권장, GSAP 기반 애니메이션의 비활성화 대비와 로드 최적화 필요.",
+        "6) 기술/플러그인 키워드: React, Next.js, GSAP, ScrollTrigger + A) 메인 IA 퀵액션 재배치: 상단(헤더)에 Contact / Products(제품) / Our Network(네트워크) 빠른링크 고정 및 모바일에서 햄버거 메뉴 최상단에 동일 노출 + B) 전환/체류/탐색 KPI: Contact CTA 클릭률(CTR), 문의 폼 전환(전송 수), 페이지당 방문수(PPV), 평균 세션 시간(체류시간), 이탈률(탐색 저하 지표) + C) 공공기관 Do/Don't: Do - 명확한 연락처·문의흐름, 접근성(가독성·스크린리더) 준수, 개인정보 처리 고지; Don't - 비표준·분절된 라벨 사용으로 혼란 유발, 과도한 애니메이션으로 주요 CTA 가리기 + D) 오늘의 한 줄: 모던한 기술 스택과 분명한 비즈니스 메시지를 유지하되 메뉴 라벨 가독성 개선과 문의 퀵액션 최우선 노출이 필요하다."
+      ],
+      "notion_url": "https://app.notion.com/p/42869790c14381928917f9d134f3af71",
+      "source": "notion",
+      "agency": "미등록",
+      "methods": [
+        "영상",
+        "제품"
+      ],
+      "concepts": [
+        "모던한"
+      ],
+      "evidence": [
+        "React: HTML에서 '_next/static' 확인",
+        "Next.js: HTML에서 '/_next/' 확인",
+        "GSAP: HTML에서 'scrolltrigger' 확인",
+        "응답 헤더 x-powered-by=Next.js"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/28541.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-11-30T22:51:27.771375+00:00"
+    },
+    {
+      "str_no": "28530",
+      "site_name": "카카오스타일",
+      "registered_date": "2026-11-30",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=28530",
+      "live_url": "https://kakaostyle.com/",
+      "domain": "kakaostyle.com",
+      "technologies": [
+        "Google Analytics",
+        "React",
+        "Next.js"
+      ],
+      "lines": [
+        "1) 카카오스타일 / 2026-11-30 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=28530 / 실사이트: https://kakaostyle.com/",
+        "2) 목적: '나'로 가득한 라이프스타일 브랜드 커뮤니케이션(사이트 타이틀·설명 근거); 주 대상: 확인 불가(타겟 미기재); IA 핵심: 상단 메뉴 '소식·채용·입점' 중심의 기업·입점·뉴스 중심 구조(근거: 메뉴 라벨).",
+        "3) React·Next.js 기반 모듈식 인터페이스(증거: '_next/static'·'/ _next/'·React 표기)과 Google Analytics 연동(증거: googletagmanager 스크립트), 영상 콘텐츠 활용(제시된 방법: 영상), 브랜드 컬러는 BLACK·YELLOW, 주요 CTA 텍스트는 '‘왜’에서 시작합니다'.",
+        "4) 명확한 브랜드 메시지(타이틀·설명), 현대적 기술스택(React·Next.js)과 Google Analytics 연동으로 데이터 기반 운영 가능, 메뉴가 단순해 핵심 정보 접근성이 용이(메뉴 라벨 근거).",
+        "5) 타깃 정보 부재로 이용자 세분화·콘텐츠 경로 불명(타깃 미기재)은 확인 불가이므로 타깃 명시 및 탐색 흐름(입점·채용 등)에 따른 랜딩·CTA 최적화 필요, 영상·CTA 성과는 GA로 구체 KPI 설정 권장.",
+        "6) 기술/플러그인 키워드: Google Analytics, googletagmanager, React, Next.js + A) 메인 IA 퀵액션 재배치: 상단 메뉴 우선순위를 '소식 → 입점 → 채용'으로 조정하고 주요 CTA('‘왜’에서 시작합니다')를 모든 대표 페이지 헤더에 고정 노출해 입점·문의 흐름 단축 + B) 전환/체류/탐색 KPI: 입점 신청 전환률(목표 이벤트), 페이지당 평균 체류시간, 페이지/세션 및 CTA 클릭률(모바일/데스크톱 분리)으로 GA 이벤트 추적 설정 + C) 공공기관 Do/Don't: Do — 메뉴와 목적을 분명히 표기하고(정보공개), 접근성(명료한 레이블·키보드 네비게이션)과 개인정보·추적 고지를 준수할 것; Don't — 모호한 CTA·불투명한 데이터 수집은 피할 것 + D) 오늘의 한 줄: 기술 스택이 현대적이니 타깃을 명확히 해 CTA 흐름을 즉시 설계하세요."
+      ],
+      "notion_url": "https://app.notion.com/p/42869790c143812db528c49b4758180c",
+      "source": "notion",
+      "agency": "미등록",
+      "methods": [
+        "영상"
+      ],
+      "colors": [
+        "BLACK",
+        "YELLOW"
+      ],
+      "evidence": [
+        "Google Analytics: HTML에서 'googletagmanager.com/gtag' 확인",
+        "React: HTML에서 '_next/static' 확인",
+        "Next.js: HTML에서 '/_next/' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/28530.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-11-30T22:51:27.771375+00:00"
+    },
+    {
+      "str_no": "28522",
+      "site_name": "동탄제일병원",
+      "registered_date": "2026-11-30",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=28522",
+      "live_url": "https://www.dongtanjeil.kr/",
+      "domain": "dongtanjeil.kr",
+      "targets": [
+        "여성",
+        "학부모",
+        "20-30대",
+        "30-40대",
+        "주부"
+      ],
+      "technologies": [
+        "jQuery",
+        "GSAP",
+        "Swiper"
+      ],
+      "lines": [
+        "1) 동탄제일병원 / 2026-11-30 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=28522 / 실사이트: https://www.dongtanjeil.kr/",
+        "2) 목적/타깃/IA: 동탄제일병원 공식 진료·이용 안내 사이트로 여성(임산부 포함), 학부모, 20–40대·주부를 주요 타깃으로 병원 소개·진료안내·입퇴원·응급·비급여·제증명 등 진료·이용 중심 메뉴로 구성되어 있음.",
+        "3) UX 패턴: 인물 사진·타이포 중심의 고급·여성적 비주얼 콘셉트와 다수의 상담·예약 CTA, 스크롤 트리거 애니메이션(GSAP)·슬라이더(Swiper)·jQuery 기반 상호작용 혼용이 관찰됨.",
+        "4) 강점: 타깃·콘셉트(여성적·신뢰적)와 일치하는 비주얼·카피, 진료·이용 관련 상세 메뉴와 다양한 예약·상담 CTA로 전환 동선이 명확함.",
+        "5) 개선점: CTA 중복 정리 및 핵심 예약(초진 네이버 예약·전화문의·간편 상담) 동선 통합으로 직관성 제고가 필요하며, 애니메이션·상호작용 사용에 따른 접근성·가시성 영향은 추가 확인 권고(확인 불가).",
+        "6) 기술/플러그인 키워드: jQuery, GSAP(ScrollTrigger), Swiper + A) 메인 IA 퀵액션 재배치: 상단 고정 퀵(1. 진료 예약(초진 네이버 예약/전화문의) 2. 간편 상담/1:1 전문의 상담 3. 응급진료안내/주요전화번호)으로 우선순위 단순화 + B) 전환/체류/탐색 KPI: 예약 전환율(네이버/전화), 상담신청 클릭률, 병원둘러보기·입퇴원 안내 페이지 체류시간, 모바일 이탈률 및 퀵액션 클릭분포로 측정 + C) 공공기관 Do/Don't: Do—응급·예약 CTA 상단 고정·명시, 간결한 모바일 네비게이션 유지; Don't—중복 CTA·과도한 자동 애니메이션으로 정보 가림 및 접근성 저하 방지 + D) 오늘의 한 줄: 상단 퀵액션을 예약 중심으로 재정렬하면 즉시 예약 전환 효율을 높일 수 있습니다."
+      ],
+      "notion_url": "https://app.notion.com/p/42869790c14381329bedf6d1372c147e",
+      "source": "notion",
+      "agency": "소이정",
+      "methods": [
+        "사진",
+        "타이포",
+        "그래픽디자인",
+        "인물/사람"
+      ],
+      "concepts": [
+        "고급스러운",
+        "서정적인",
+        "안정적",
+        "여성적인",
+        "인간적인",
+        "모던한",
+        "깔끔한",
+        "신뢰적인"
+      ],
+      "colors": [
+        "PINK",
+        "WHITE"
+      ],
+      "evidence": [
+        "jQuery: HTML에서 'jquery-' 확인",
+        "GSAP: HTML에서 'scrolltrigger' 확인",
+        "Swiper: HTML에서 'swiper.min' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/28522.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-11-30T22:51:27.771375+00:00"
+    },
+    {
+      "str_no": "28506",
+      "site_name": "세컨드펭귄 에이전시",
+      "registered_date": "2026-11-28",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=28506",
+      "live_url": "https://secondpenguin.agency",
+      "domain": "secondpenguin.agency",
+      "targets": [
+        "여성",
+        "남성",
+        "20-30대",
+        "30-40대",
+        "40대 이후",
+        "기업"
+      ],
+      "technologies": [
+        "Google Tag Manager",
+        "React",
+        "Next.js"
+      ],
+      "lines": [
+        "1) 세컨드펭귄 에이전시 / 2026-11-28 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=28506 / 실사이트: https://secondpenguin.agency",
+        "2) 목적/대상/IA: 세컨드펭귄 에이전시는 홈페이지·앱·플랫폼 기획부터 UX/UI 디자인·개발·운영을 제공하는 크리에이티브 디지털 에이전시로, 주요 대상은 여성·남성·20-30대·30-40대·40대 이후·기업이며 IA 주요 항목은 S P . A G C Y, Work, About, Blog, Contact, Start a project 등으로 구성되어 있음.",
+        "3) UX 패턴: '심플한·모던·깔끔한' 콘셉트와 '독특한 레이아웃' 중심, 모션그래픽·타이포 중심 표현을 사용하며 색상 팔레트는 BLACK/IVORY/SILVER/WHITE, 주요 CTA는 Contact·Start a project·Book a meeting 등으로 노출됨.",
+        "4) 강점: 포트폴리오 중심의 Work 섹션과 명확한 연락/미팅 CTA 보유, 현대적 기술스택(React·Next.js) 적용과 Google Tag Manager로 기본 이벤트 추적 준비가 되어 있음.",
+        "5) 개선점: 메뉴·CTA 레이블의 중복(예: 'Contact' / '04 Contact →' / 'Start a project →' / 'Book a meeting ...')을 통합해 단순화하고 'Company profile (PDF)'의 접근 경로를 명확히 할 것; 기타 기능·접근성 관련 사항은 제공 근거로 확인 불가.",
+        "6) 기술/플러그인 키워드: Google Tag Manager, React, Next.js + A) 메인 IA 퀵액션 재배치: 'Start a project/Book a meeting'을 통합한 주요 CTA를 상단 고정으로 배치하고 중복된 'Contact' 항목을 통합하며 'Work'를 1차 네비게이션 우선순위로 배치할 것 + B) 전환/체류/탐색 KPI: Start a project 클릭률(CTA CTR), Contact 폼 전환율(신규 문의 수), 페이지당 세션수(탐색 깊이), 평균 세션 시간(체류 시간)으로 우선 추적할 것 + C) 공공기관 Do/Don't: Do - 회사프로필(PDF)·연락처(hello@...) 등 필수 정보는 명확히 노출할 것; Don't - 메뉴·CTA를 중복·혼란스럽게 배치하지 말 것 + D) 오늘의 한 줄: Google Tag Manager로 우선 CTA 이벤트부터 추적해 클릭률 기반 우선순위를 설정하라."
+      ],
+      "notion_url": "https://app.notion.com/p/42869790c14381558a24cb54f4cd98a4",
+      "source": "notion",
+      "agency": "세컨드펭귄 에이전시",
+      "methods": [
+        "모션그래픽",
+        "타이포"
+      ],
+      "concepts": [
+        "심플한",
+        "독특한 레이아웃",
+        "모던한",
+        "깔끔한"
+      ],
+      "colors": [
+        "BLACK",
+        "IVORY",
+        "SILVER",
+        "WHITE"
+      ],
+      "evidence": [
+        "Google Tag Manager: HTML에서 'googletagmanager.com/gtm.js' 확인",
+        "React: HTML에서 '_next/static' 확인",
+        "Next.js: HTML에서 '/_next/' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/28506.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-11-30T22:51:27.771375+00:00"
+    },
+    {
+      "str_no": "28466",
+      "site_name": "밀리레이어",
+      "registered_date": "2026-11-28",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=28466",
+      "live_url": "https://millilayer.com/",
+      "domain": "millilayer.com",
+      "targets": [
+        "여성",
+        "20-30대",
+        "30-40대"
+      ],
+      "lines": [
+        "1) 밀리레이어 / 2026-11-28 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=28466 / 실사이트: https://millilayer.com/",
+        "2) 목적·대상·IA: 20–40대 여성(주요 타깃: 20–30대, 30–40대)을 대상으로 K‑beauty 제품 판매 및 피부 진단을 제공하는 사이트로, IA는 New/Best Seller/Sale/Brand/Skincare/Makeup/Hair&body/Gifts/Minis/DIAGNOSIS Analyze my Skin type/Blog/Loyalty/Best 등 제품 탐색과 진단 CTA 중심 구조로 구성되어 있음.",
+        "3) UX 패턴: 사진·영상·인물 중심 비주얼(제품·손/행위 포함), 고급·심플·여성적·깔끔·신뢰적 콘셉트, 컬러 팔레트 BLACK·VIOLET·WHITE 사용, 주요 CTA는 구매(Buy now)·피부진단(Start the diagnosis/Start Diagnosis)·리워드 가입 등으로 구성.",
+        "4) 강점: 타깃(여성 20–40대)이 명확하고 피부 진단을 전면에 노출한 점으로 진단 기반 퍼널 설계가 가능하며 색상·콘셉트로 브랜드 일관성 유지.",
+        "5) 개선점: CTA 문구('Start the diagnosis'/'Start Diagnosis') 및 메뉴('Best Seller'/'Best') 중복을 통합해 IA를 단순화하고 진단→구매→리워드의 우선순위를 명확히 할 것; 접근성·성능 관련 상세 상태는 확인 불가.",
+        "6) 기술/플러그인 키워드: A/B Testing, Analytics(GA4), Conversion Widget, Accessibility Audit Tool + A) 메인 IA 퀵액션 재배치: 상단 고정 퀵액션 우선순위를 'Start Diagnosis(통합 문구)' → 'Buy now' → 'Join Rewards' → 'Contact Us' 순으로 재배치·통합하여 진단→구매 경로를 단축할 것 + B) 전환/체류/탐색 KPI: 진단 진입 대비 완료율, 진단→구매 전환율(CVR), 전체 구매 전환율, 평균 세션 시간, 페이지/세션, 이탈률(랜딩별) + C) 공공기관 Do/Don't: Do - 명확한 CTA 표기·개인정보 처리·진단결과의 보안·접근성(명도·대비·키보드 네비) 준수; Don't - 중복 메뉴·중복 CTA·불필요한 팝업 사용 금지 + D) 오늘의 한 줄: 진단 CTA와 메뉴 중복을 정리해 진단에서 구매로 이어지는 흐름을 단축하세요."
+      ],
+      "notion_url": "https://app.notion.com/p/42869790c14381d0a83ae2eca394e48a",
+      "source": "notion",
+      "agency": "헤이하이컴퍼니",
+      "methods": [
+        "사진",
+        "영상",
+        "인물/사람",
+        "제품",
+        "손/행위"
+      ],
+      "concepts": [
+        "고급스러운",
+        "심플한",
+        "여성적인",
+        "깔끔한",
+        "신뢰적인"
+      ],
+      "colors": [
+        "BLACK",
+        "VIOLET",
+        "WHITE"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/28466.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-11-30T22:51:27.771375+00:00"
+    },
     {
       "str_no": "28485",
       "site_name": "아젤라힐",
@@ -56,7 +349,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/28485.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-11-27T19:09:05.254764+00:00"
     },
     {
@@ -105,7 +397,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/28468.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-11-27T19:09:05.254764+00:00"
     },
     {
@@ -161,7 +452,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/28465.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-11-27T19:09:05.254764+00:00"
     },
     {
@@ -210,7 +500,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/28446.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-11-27T19:09:05.254764+00:00"
     },
     {
@@ -282,7 +571,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/28312.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-11-27T19:09:05.254764+00:00"
     },
     {
@@ -10522,6 +10810,8 @@
   ],
   "preview_items": [],
   "available_dates": [
+    "2026-11-30",
+    "2026-11-28",
     "2026-11-27",
     "2026-11-26",
     "2026-11-25",
@@ -10629,6 +10919,13 @@
     "2026-03-03"
   ],
   "run_history": [
+    {
+      "generated_at": "2026-12-01T07:51:27.667764+09:00",
+      "mode": "live",
+      "status": "success",
+      "new_count": 6,
+      "failure_count": 0
+    },
     {
       "generated_at": "2026-11-28T04:09:05.144907+09:00",
       "mode": "live",
