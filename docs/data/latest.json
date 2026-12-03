@@ -1,11 +1,94 @@
 {
-  "generated_at": "2026-12-02T16:08:53.805878+09:00",
+  "generated_at": "2026-12-03T20:53:45.819285+09:00",
   "mode": "live",
   "status": "success",
-  "new_count": 1,
+  "new_count": 2,
   "failure_count": 0,
-  "total_count": 253,
+  "total_count": 255,
   "items": [
+    {
+      "str_no": "28551",
+      "site_name": "쌤랩스(SSAMLABS)",
+      "registered_date": "2026-12-03",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=28551",
+      "live_url": "https://www.ssamgpt.com/ssamlabs",
+      "domain": "ssamgpt.com",
+      "agency": "쌤랩스(SSAMLABS)",
+      "targets": [
+        "기업"
+      ],
+      "methods": [
+        "모션그래픽",
+        "타이포"
+      ],
+      "concepts": [
+        "심플한",
+        "실험적인",
+        "모던한"
+      ],
+      "colors": [
+        "BLACK",
+        "WHITE"
+      ],
+      "website_reachable": true,
+      "lines": [
+        "1) 쌤랩스(SSAMLABS) / 2026-12-03 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=28551 / 실사이트: https://www.ssamgpt.com/ssamlabs",
+        "2) 목적·대상·IA: 기업(클라이언트) 대상의 인터랙티브 웹디자인 스튜디오 포트폴리오 및 브랜드 소개(사이트 설명 근거).",
+        "3) UX 패턴: 모션그래픽·타이포 중심의 심플·모던 인터랙티브 비주얼을 전면에 배치하는 디자인 콘셉트(메서드·콘셉트·컬러 근거); 구체적 네비게이션 구조·메뉴·CTA는 수집되지 않아 상세 구조는 확인 불가.",
+        "4) 강점: '인터랙티브 웹디자인 스튜디오'라는 포지셔닝과 심플·모던 흑백 팔레트로 브랜드 일관성 강조, 모션그래픽·타이포 전문성을 드러내는 표현 방식(타이틀·메서드 근거).",
+        "5) 개선점: 메뉴·CTA 라벨 미수집으로 명확한 호출구조(포트폴리오·문의 등)와 접근성 표기 보완 필요; 사용 기술·퍼포먼스·접근성 구현 여부는 데이터 부재로 확인 불가.",
+        "6) 기술/플러그인 키워드: WebGL, Lottie, GSAP, A11Y, SEO, Analytics + A) 메인 IA 퀵액션 재배치: 상단 네비에 '포트폴리오(Work)'·'문의(Contact)' 고정 노출 및 모바일 하단 퀵액션으로 접근성 확보 + B) 전환/체류/탐색 KPI: 문의 클릭률(전환), 페이지당 평균 체류시간(체류), 세션 당 페이지뷰(탐색) 중심 측정 권장 + C) 공공기관 Do/Don't: Do - 명확한 대체텍스트·키보드 내비게이션·명도 대비 준수; Don't - 자동 재생 모션으로 접근성 저해 금지 + D) 오늘의 한 줄: 포트폴리오 중심의 직관적 호출과 접근성 표기는 신뢰로 직결됩니다."
+      ],
+      "thumbnail_url": "thumbnails/28551.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-03T11:53:45.910314+00:00"
+    },
+    {
+      "str_no": "28356",
+      "site_name": "서브큐",
+      "registered_date": "2026-12-03",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=28356",
+      "live_url": "https://www.serveq.co.kr/",
+      "domain": "serveq.co.kr",
+      "technologies": [
+        "Google Analytics",
+        "Google Tag Manager",
+        "jQuery",
+        "Swiper",
+        "Cafe24"
+      ],
+      "lines": [
+        "1) 서브큐 / 2026-12-03 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=28356 / 실사이트: https://www.serveq.co.kr/",
+        "2) 목적/타깃 IA: 삼양사 식자재 유통 전문 브랜드의 전자상거래(식자재 유통·주문) 플랫폼으로 보이며(사이트 설명 기반), 정확한 주요 타깃(예: 일반소비자·사업자 비중)은 자료에 없어 확인 불가.",
+        "3) UX 패턴: Cafe24 기반 전형적 이커머스 구조에 Swiper 배너 카루셀과 다수 CTA(회원가입·간편주문·대량구매·사업자 전환 등)를 통해 빠른 주문·사업자 전환을 유도하나 메뉴·CTA 라벨이 장황·중복되어 네비게이션 혼선 소지(레이블 일부는 문구형으로 길게 표기).",
+        "4) 강점: Google Analytics·Google Tag Manager로 트래킹 체계 구축 가능, Swiper로 시각적 배너 제공, Cafe24로 이커머스 기본 기능 표준화·운영 편의성 확보, 주요 주문 관련 CTA들이 눈에 띄게 배치되어 있음(수상 정보 WINNER PRIZE 표기 포함).",
+        "5) 개선점: 메뉴 및 CTA의 중복·장황한 라벨 정리로 IA 간소화(간편주문·대량구매·자주구매·사업자전환 우선순위 재정립), 퀵액션(회원가입/로그인/간편주문/대량구매/사업자전환/배송조회) 명확화·통합 권장, 비즈니스 타깃별 경로 최적화 필요하나 타깃·전환 데이터는 자료에 없어 구체 제안은 확인 불가.",
+        "6) 기술/플러그인 키워드: Google Analytics, Google Tag Manager, jQuery, Swiper, Cafe24 + A) 메인 IA 퀵액션 재배치: 1) 간편주문 2) 자주구매(구독형/반복) 3) 대량구매(견적/할인 안내) 4) 사업자 전환 신청(사업자 혜택 명시) 5) 회원가입/로그인 6) 배송조회 7) 쿠폰·혜택 8) 고객센터/1:1 문의 + B) 전환/체류/탐색 KPI: 주문전환율(간편주문·대량구매별), 대량구매 견적전환율, 카트추가율, 페이지당 평균시간·평균세션시간, 카테고리→상품 클릭율, 사업자전환 클릭률·완료율, 이탈률 + C) 공공기관 Do/Don't: Do- 접근성(대체텍스트·키보드 네비게이션), 개인정보 수집 최소화·명시, 명확한 사업자 혜택·절차 표기, 투명한 트래킹·쿠키 동의; Don't- 중복·혼선 유발 CTA·장황 라벨, 자동 체크된 마케팅 동의, 비회원 접근 제한의 모호한 표기 + D) 오늘의 한 줄: 퀵액션을 '간편주문→자주구매→대량구매→사업자전환' 우선순위로 재정렬하고 CTA 중복을 제거하면 이용경로가 단축될 것으로 보이나 정량적 효과는 자료에 없어 확인 불가."
+      ],
+      "notion_url": "https://app.notion.com/p/42b69790c14381348e4df4535c551145",
+      "source": "notion",
+      "agency": "미등록",
+      "methods": [
+        "콘텐츠"
+      ],
+      "colors": [
+        "BLUE",
+        "IVORY"
+      ],
+      "evidence": [
+        "Google Analytics: HTML에서 'googletagmanager.com/gtag' 확인",
+        "Google Tag Manager: HTML에서 'googletagmanager.com/gtm.js' 확인",
+        "jQuery: HTML에서 'jquery-' 확인",
+        "Swiper: HTML에서 'swiper-bundle' 확인",
+        "Cafe24: HTML에서 'cafe24.com' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/28356.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-03T11:53:45.910314+00:00"
+    },
     {
       "str_no": "28360",
       "site_name": "ddai",
@@ -40,7 +123,7 @@
       "website_reachable": false,
       "thumbnail_status": "failed",
       "thumbnail_error": "Page.goto: net::ERR_CERT_DATE_INVALID at https://www.ai-dda.com/\nCall log:\n  - navigating to \"https://www.ai-dda.com/\", waiting until \"domcontentloaded\"\n",
-      "thumbnail_attempted_at": "2026-12-02T07:08:53.909589+00:00"
+      "thumbnail_attempted_at": "2026-12-03T11:53:45.910314+00:00"
     },
     {
       "str_no": "28542",
@@ -10842,6 +10925,7 @@
   ],
   "preview_items": [],
   "available_dates": [
+    "2026-12-03",
     "2026-12-01",
     "2026-11-30",
     "2026-11-28",
@@ -10952,6 +11036,13 @@
     "2026-03-03"
   ],
   "run_history": [
+    {
+      "generated_at": "2026-12-03T20:53:45.819285+09:00",
+      "mode": "live",
+      "status": "success",
+      "new_count": 2,
+      "failure_count": 0
+    },
     {
       "generated_at": "2026-12-02T16:08:53.805878+09:00",
       "mode": "live",
