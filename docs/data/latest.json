@@ -1,11 +1,64 @@
 {
-  "generated_at": "2026-12-03T20:53:45.819285+09:00",
+  "generated_at": "2026-12-05T03:14:50.650627+09:00",
   "mode": "live",
   "status": "success",
-  "new_count": 2,
+  "new_count": 1,
   "failure_count": 0,
-  "total_count": 255,
+  "total_count": 256,
   "items": [
+    {
+      "str_no": "28913",
+      "site_name": "Infinique 디자인 스튜디오 인피니크",
+      "registered_date": "2026-12-04",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=28913",
+      "live_url": "https://infinique.kr/",
+      "domain": "infinique.kr",
+      "targets": [
+        "기업"
+      ],
+      "lines": [
+        "1) Infinique 디자인 스튜디오 인피니크 / 2026-12-04 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=28913 / 실사이트: https://infinique.kr/",
+        "2) 목적: 기업 대상의 포트폴리오 및 상담(문의) 유도; 대상: 기업 클라이언트; IA(확인된 항목): 메뉴 구성은 Home, Works, About, Contact 및 언어(Korean/English/Français)와 명시적 CTA(Start a project, Contact)로 구성되어 있음 — 세부 페이지 흐름·콘텐츠 구조는 확인 불가.",
+        "3) 시각·내비게이션 패턴(확인된 항목): 모노크롬 팔레트(BLACK/SILVER/WHITE), 고급·실험적·모던 콘셉트, 포트폴리오 중심(Works) 구조, 다국어 메뉴와 명시적 문의 CTA 존재 — 상호작용·애니메이션·로딩 전략은 확인 불가.",
+        "4) 강점(확인된 항목): 종합 디자인 스튜디오 정체성(서비스 설명에 AI·웹·UI/UX·영상 등 포함), 다양한 제작방법(3D·모션그래픽·영상·타이포 등) 표기, 다국어 지원 메뉴 및 명확한 문의 CTA 보유 — 트래픽·전환 성과는 확인 불가.",
+        "5) 개선권장(증거 기반 제안): ① 메인 CTA 우선순위·일관성 명확화(예: Start a project를 주 CTA로 통합), ② Works 내 필터·사례별 성과(성과 지표·프로세스·클라이언트 결과) 가시화, ③ 기술 스택·프로세스·증빙 자료(케이스 스터디, 다운로드 가능 자료) 노출로 신뢰성 강화 — 현재 성능·접근성 상태는 확인 불가.",
+        "6) 기술/플러그인 키워드: WebGL/Three.js, Lottie, Video.js, i18n, Analytics + A) 메인 IA 퀵액션 재배치: 헤더 우상단·모바일 탑바에 'Start a project'를 최우선 CTA로 고정하고 'Contact'는 푸터·About 페이지에 보조 CTA로 통합·중복 제거 + B) 전환/체류/탐색 KPI: 전환(문의 클릭률·문의 양식 완료율), 체류(페이지별 평균 체류시간·비디오 시청 완료율), 탐색(Works 내 프로젝트 뷰·필터 사용률 및 이탈률) + C) 공공기관 Do/Don't: Do - 명확한 다국어 토글, 프로젝트별 성과·클라이언트 표기, 접근성(대체텍스트·명암 대비)과 로딩 최적화 표준 준수; Don't - 과도한 자동재생·시각효과로 접근성·성능 저하 유발하지 않기 + D) 오늘의 한 줄: 심플하고 고급스러운 비주얼에 직관적 문의 동선을 더해 기업 클라이언트의 신뢰를 즉시 확보하라."
+      ],
+      "notion_url": "https://app.notion.com/p/Infinique-42c69790c14381e19a0de2d867c79251",
+      "source": "notion",
+      "agency": "인피니크",
+      "methods": [
+        "3D",
+        "모션그래픽",
+        "영상",
+        "타이포",
+        "그래픽합성",
+        "그래픽디자인",
+        "콘텐츠"
+      ],
+      "concepts": [
+        "고급스러운",
+        "신비적인",
+        "심플한",
+        "역동적인",
+        "첨단적인",
+        "실험적인",
+        "화려한",
+        "강렬한",
+        "모던한",
+        "깔끔한"
+      ],
+      "colors": [
+        "BLACK",
+        "SILVER",
+        "WHITE"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/28913.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-04T18:14:50.750788+00:00"
+    },
     {
       "str_no": "28551",
       "site_name": "쌤랩스(SSAMLABS)",
@@ -41,8 +94,9 @@
       ],
       "thumbnail_url": "thumbnails/28551.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
-      "thumbnail_attempted_at": "2026-12-03T11:53:45.910314+00:00"
+      "thumbnail_attempted_at": "2026-12-03T11:53:45.910314+00:00",
+      "notion_url": "https://app.notion.com/p/SSAMLABS-42b69790c14381ac9ac1cca0d364e458",
+      "source": "notion"
     },
     {
       "str_no": "28356",
@@ -86,7 +140,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/28356.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-03T11:53:45.910314+00:00"
     },
     {
@@ -123,7 +176,7 @@
       "website_reachable": false,
       "thumbnail_status": "failed",
       "thumbnail_error": "Page.goto: net::ERR_CERT_DATE_INVALID at https://www.ai-dda.com/\nCall log:\n  - navigating to \"https://www.ai-dda.com/\", waiting until \"domcontentloaded\"\n",
-      "thumbnail_attempted_at": "2026-12-03T11:53:45.910314+00:00"
+      "thumbnail_attempted_at": "2026-12-04T18:14:50.750788+00:00"
     },
     {
       "str_no": "28542",
@@ -10925,6 +10978,7 @@
   ],
   "preview_items": [],
   "available_dates": [
+    "2026-12-04",
     "2026-12-03",
     "2026-12-01",
     "2026-11-30",
@@ -11036,6 +11090,13 @@
     "2026-03-03"
   ],
   "run_history": [
+    {
+      "generated_at": "2026-12-05T03:14:50.650627+09:00",
+      "mode": "live",
+      "status": "success",
+      "new_count": 1,
+      "failure_count": 0
+    },
     {
       "generated_at": "2026-12-03T20:53:45.819285+09:00",
       "mode": "live",
