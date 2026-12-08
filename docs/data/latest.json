@@ -1,11 +1,106 @@
 {
-  "generated_at": "2026-12-08T08:09:19.124696+09:00",
+  "generated_at": "2026-12-09T06:30:32.737277+09:00",
   "mode": "live",
   "status": "success",
-  "new_count": 3,
+  "new_count": 2,
   "failure_count": 0,
-  "total_count": 259,
+  "total_count": 261,
   "items": [
+    {
+      "str_no": "29000",
+      "site_name": "로우웨이브",
+      "registered_date": "2026-12-08",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29000",
+      "live_url": "https://rawwavestudio.com/",
+      "domain": "rawwavestudio.com",
+      "agency": "로우웨이브",
+      "targets": [
+        "기업"
+      ],
+      "methods": [
+        "모션그래픽"
+      ],
+      "technologies": [
+        "Cargo (https://cargo.site)"
+      ],
+      "evidence": [
+        "응답 헤더 x-powered-by=Cargo (https://cargo.site)"
+      ],
+      "website_reachable": true,
+      "lines": [
+        "1) 로우웨이브 / 2026-12-08 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29000 / 실사이트: https://rawwavestudio.com/",
+        "2) 목적/대상/주요 IA: 기업 대상 디지털 에이전시 포트폴리오·서비스 소개(주요 서비스: UI/UX, 웹·앱 디자인, 인터랙션 디자인, 브랜딩), 문의 유도용 'CONTACT' CTA 중심.",
+        "3) UX 패턴: 포트폴리오·서비스 중심의 에이전시 소개, 제공 데이터상 모션그래픽 활용 표기(모션그래픽 항목 존재), 단일 'CONTACT' CTA 강조; 상단 메뉴 레이블은 제공되지 않아 구조 확인 불가(메뉴 레이블 빈값).",
+        "4) 강점: 타이틀·설명으로 전문성 명확 표기, 단일 CTA로 행동 유도 경로 단순화, Cargo 호스팅(x-powered-by 응답 헤더 근거)으로 신속 배포 가능, 수상 표기(WINNER PRIZE)로 신뢰 요소 보강.",
+        "5) 개선점: 사이트 구조(메뉴/네비게이션 레이블)가 제출 데이터에서 비어 있어 IA 불명확—포트폴리오·서비스·회사·케이스 섹션을 명시적으로 구성하고 CTA를 다변화(문의·상담·자료요청)하며 접근성·분석 도구 추가 권장; 개별 인터랙션의 성능 영향은 확인 불가.",
+        "6) 기술/플러그인 키워드: Cargo (https://cargo.site) + A) 메인 IA 퀵액션 재배치: 'CONTACT' 버튼을 헤더 우측에 고정하고(또는 상단 네비게이션 내) '포트폴리오/서비스/케이스' 직접 이동 링크를 추가하여 주요 진입로를 명확화 + B) 전환/체류/탐색 KPI: 문의 전환율(CTA 클릭→문의 완료), 방문당 페이지 수(탐색 깊이), 평균 세션 지속시간(체류), 이탈률(첫페이지 이탈) + C) 공공기관 Do/Don't: Do - 명확한 네비게이션과 접근성(대체텍스트·키보드 네비게이션), 개인정보·문의폼 보안 표기; Don't - 핵심정보를 인터랙션 뒤로 숨기기·과도한 애니메이션으로 접근성 저해 + D) 오늘의 한 줄: CONTACT를 상단에 고정해 문의 경로를 단축하면 전환 개선 여지가 있으나 효과는 현재 데이터로 확인 불가."
+      ],
+      "thumbnail_url": "thumbnails/29000.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-08T21:30:32.831718+00:00"
+    },
+    {
+      "str_no": "28955",
+      "site_name": "창신",
+      "registered_date": "2026-12-08",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=28955",
+      "live_url": "https://www.changshininc.com/",
+      "domain": "changshininc.com",
+      "targets": [
+        "40대 이후",
+        "기업"
+      ],
+      "technologies": [
+        "Google Analytics",
+        "GSAP",
+        "Swiper",
+        "WordPress"
+      ],
+      "lines": [
+        "1) 창신 / 2026-12-08 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=28955 / 실사이트: https://www.changshininc.com/",
+        "2) 목적: 글로벌 신발 제조 기업(창신)의 기업이미지·기술혁신 홍보 및 B2B 신뢰구축, 대상: 40대 이후·기업, IA축: 회사소개(창신소개·브랜드스토리·회사연혁) → 혁신기술(개발/제조/디지털혁신) → 지속가능경영 → 네트워크(국가별) → 뉴스룸 중심 구성.",
+        "3) 확인된 UX 패턴: 모션 애니메이션(GSAP) 기반의 비주얼 중심 연출, 슬라이더/카루셀(Swiper) 사용, 3D·영상·그래픽 조합의 실험적·강렬한 레이아웃·블루 계열 컬러 사용; 구체적 반응형·접근성 동작은 확인 불가.",
+        "4) 강점: 공식 설명으로 기술·디지털 전환 메시지 명확, 풍부한 멀티미디어 표현(3D·모션·영상·사진)과 현대적 스택(GSAP·Swiper·WordPress·Google Analytics) 확인, 기업·지속가능성 관련 세부 메뉴 구조 보유.",
+        "5) 권고: 주요 CTA 부재 확인(제공된 cta_labels 없음)으로 명확한 문의/리드 유도 버튼 추가; 무거운 미디어에 대한 성능 최적화(레이지로딩·미디어 압축) 권장 — 미디어 실제 성능 영향은 확인 불가; 모바일/접근성 준수 여부는 확인 불가.",
+        "6) 기술/플러그인 키워드: Google Analytics, GSAP, Swiper, WordPress + A) 메인 IA 퀵액션 재배치: 상단 퀵액션 우선순위를 '혁신기술 → 지속가능경영 → 네트워크(국가) → 뉴스룸'으로 고정해 B2B·40대 이상의 주요 정보 직접 접근성 확보 + B) 전환/체류/탐색 KPI: 전환(문의/리드 클릭률), 체류(페이지당 평균시간·세션당 페이지수), 탐색(메인메뉴 클릭률·퀵액션 사용률) 설정 및 Google Analytics로 추적 + C) 공공기관 Do/Don't: Do – 명확한 레이블·접근성 준수와 문서형 자료 제공(보고서·보도자료 PDF), Do – 지속가능성·윤리성 데이터 공개; Don't – 불필요한 모션 자동재생으로 접근성 저해 금지 + D) 오늘의 한 줄: 멀티미디어 중심의 기업 스토리를 CTA 중심 IA로 연결해 신뢰와 전환을 동시에 확보하십시오."
+      ],
+      "notion_url": "https://app.notion.com/p/43069790c143817a992aee9bcce2553f",
+      "source": "notion",
+      "agency": "스튜디오 제이티",
+      "methods": [
+        "3D",
+        "모션그래픽",
+        "사진",
+        "영상",
+        "그래픽합성",
+        "그래픽디자인"
+      ],
+      "concepts": [
+        "심플한",
+        "역동적인",
+        "실험적인",
+        "화려한",
+        "독특한 레이아웃",
+        "강렬한",
+        "깔끔한",
+        "신뢰적인"
+      ],
+      "colors": [
+        "BLUE"
+      ],
+      "evidence": [
+        "Google Analytics: HTML에서 'googletagmanager.com/gtag' 확인",
+        "GSAP: HTML에서 'gsap.min.js' 확인",
+        "Swiper: HTML에서 'swiper-bundle' 확인",
+        "WordPress: HTML에서 '/wp-content/' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/28955.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-08T21:30:32.831718+00:00"
+    },
     {
       "str_no": "28958",
       "site_name": "아난티",
@@ -51,7 +146,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/28958.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-07T23:09:19.224377+00:00"
     },
     {
@@ -81,7 +175,7 @@
       "website_reachable": false,
       "thumbnail_status": "failed",
       "thumbnail_error": "HTTP 403",
-      "thumbnail_attempted_at": "2026-12-07T23:09:19.224377+00:00"
+      "thumbnail_attempted_at": "2026-12-08T21:30:32.831718+00:00"
     },
     {
       "str_no": "28284",
@@ -124,7 +218,7 @@
       "website_reachable": true,
       "thumbnail_status": "failed",
       "thumbnail_error": "first viewport is visually empty",
-      "thumbnail_attempted_at": "2026-12-07T23:09:19.224377+00:00"
+      "thumbnail_attempted_at": "2026-12-08T21:30:32.831718+00:00"
     },
     {
       "str_no": "28913",
@@ -294,7 +388,6 @@
       ],
       "website_reachable": false,
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-07T23:09:19.224377+00:00",
       "thumbnail_url": "thumbnails/28360.jpg"
     },
@@ -11098,6 +11191,7 @@
   ],
   "preview_items": [],
   "available_dates": [
+    "2026-12-08",
     "2026-12-07",
     "2026-12-04",
     "2026-12-03",
@@ -11211,6 +11305,13 @@
     "2026-03-03"
   ],
   "run_history": [
+    {
+      "generated_at": "2026-12-09T06:30:32.737277+09:00",
+      "mode": "live",
+      "status": "success",
+      "new_count": 2,
+      "failure_count": 0
+    },
     {
       "generated_at": "2026-12-08T08:09:19.124696+09:00",
       "mode": "live",
