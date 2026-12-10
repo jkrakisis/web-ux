@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-09T06:30:32.737277+09:00",
+  "generated_at": "2026-12-10T09:15:49.495438+09:00",
   "mode": "live",
-  "status": "success",
-  "new_count": 2,
+  "status": "no_new",
+  "new_count": 0,
   "failure_count": 0,
   "total_count": 261,
   "items": [
@@ -37,8 +37,9 @@
       ],
       "thumbnail_url": "thumbnails/29000.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
-      "thumbnail_attempted_at": "2026-12-08T21:30:32.831718+00:00"
+      "thumbnail_attempted_at": "2026-12-08T21:30:32.831718+00:00",
+      "notion_url": "https://app.notion.com/p/43069790c14381d58029fec90714c669",
+      "source": "notion"
     },
     {
       "str_no": "28955",
@@ -98,7 +99,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/28955.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-08T21:30:32.831718+00:00"
     },
     {
@@ -175,7 +175,7 @@
       "website_reachable": false,
       "thumbnail_status": "failed",
       "thumbnail_error": "HTTP 403",
-      "thumbnail_attempted_at": "2026-12-08T21:30:32.831718+00:00"
+      "thumbnail_attempted_at": "2026-12-10T00:15:49.581462+00:00"
     },
     {
       "str_no": "28284",
@@ -218,7 +218,7 @@
       "website_reachable": true,
       "thumbnail_status": "failed",
       "thumbnail_error": "first viewport is visually empty",
-      "thumbnail_attempted_at": "2026-12-08T21:30:32.831718+00:00"
+      "thumbnail_attempted_at": "2026-12-10T00:15:49.581462+00:00"
     },
     {
       "str_no": "28913",
@@ -11305,6 +11305,13 @@
     "2026-03-03"
   ],
   "run_history": [
+    {
+      "generated_at": "2026-12-10T09:15:49.495438+09:00",
+      "mode": "live",
+      "status": "no_new",
+      "new_count": 0,
+      "failure_count": 0
+    },
     {
       "generated_at": "2026-12-09T06:30:32.737277+09:00",
       "mode": "live",
