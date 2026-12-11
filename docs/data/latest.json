@@ -1,11 +1,249 @@
 {
-  "generated_at": "2026-12-10T09:15:49.495438+09:00",
+  "generated_at": "2026-12-11T11:49:55.219168+09:00",
   "mode": "live",
-  "status": "no_new",
-  "new_count": 0,
+  "status": "success",
+  "new_count": 5,
   "failure_count": 0,
-  "total_count": 261,
+  "total_count": 266,
   "items": [
+    {
+      "str_no": "29079",
+      "site_name": "유엘디자인 바이오랩",
+      "registered_date": "2026-12-11",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29079",
+      "live_url": "https://bio.uldesign.co.kr/",
+      "domain": "bio.uldesign.co.kr",
+      "agency": "유엘디자인",
+      "targets": [
+        "여성",
+        "남성",
+        "20-30대",
+        "30-40대",
+        "40대 이후",
+        "기업"
+      ],
+      "methods": [
+        "3D",
+        "모션그래픽",
+        "사진",
+        "영상",
+        "콘텐츠"
+      ],
+      "concepts": [
+        "고급스러운",
+        "심플한",
+        "안정적",
+        "깔끔한",
+        "신뢰적인"
+      ],
+      "colors": [
+        "BLUE",
+        "ORANGE",
+        "WHITE"
+      ],
+      "website_reachable": true,
+      "lines": [
+        "1) 유엘디자인 바이오랩 / 2026-12-11 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29079 / 실사이트: https://bio.uldesign.co.kr/",
+        "2) 목적·타깃·IA: 제공자료상 '유엘디자인 바이오랩'은 여성·남성·20–30대·30–40대·40대 이후·기업을 타깃으로 3D·모션그래픽·사진·영상 등으로 '고급스러운·심플·안정적·깔끔·신뢰적인' 브랜드 인식을 전달하는 목적으로 보이나, 실제 정보구조(IA)는 최종 URL이 503 오류로 라이브 확인 불가.",
+        "3) UX 패턴: 제시된 콘셉트(BLUE·ORANGE·WHITE, 고급·심플·안정)를 바탕으로 비주얼 중심의 클린 레이아웃이 예상되나, 최종 페이지가 오류로 표시되어 구현된 레이아웃·네비게이션 패턴은 확인 불가.",
+        "4) 강점: 명확한 디자인 콘셉트(고급·심플·신뢰), 다양한 제작방법(3D·모션·사진·영상) 표기, 광범위한 타깃 정의 및 수상 이력(WINNER PRIZE) 기재는 브랜드 신뢰 포인트이나 라이브 구현은 오류로 확인 불가.",
+        "5) 개선점: 최종 URL이 http://html.uldesign17.co.kr/503.html로 에러 노출(확인된 문제) — 우선 서버/리다이렉트 복구, 메뉴·CTA 레이블 부재로 인한 IA 미표시 문제 점검, 구현 후 접근성·분석 태그·기술스택 표기 권장(구체적 구현 내용은 확인 불가).",
+        "6) 기술/플러그인 키워드: 웹호스팅/리다이렉트/모니터링(CDN, Health Check) + A) 메인 IA 퀵액션 재배치: 서버 복구 직후 상단 히어로와 고정 네비게이션에 핵심 퀵액션(서비스·연구·문의 등)을 통합·모바일 우선으로 재배치 + B) 전환/체류/탐색 KPI: 서비스 진입 성공률(다운타임 0%), 메인 CTA 클릭률, 페이지당 평균 체류시간, 이탈률(랜딩별) 측정 + C) 공공기관 Do/Don't: Do - 가시적 연락·민원 경로·접근성(대체텍스트·키보드 내비) 표기, 오류 시 사용자 안내(대체 페이지) 제공; Don't - 오류 방치·불명확한 안내로 신뢰 손상 금지 + D) 오늘의 한 줄: 최종 URL이 503 에러로 노출되어 우선 서버·리디렉션 정상화가 시급함."
+      ],
+      "thumbnail_status": "failed",
+      "thumbnail_error": "first viewport is visually empty",
+      "thumbnail_attempted_at": "2026-12-11T02:49:55.298143+00:00"
+    },
+    {
+      "str_no": "29001",
+      "site_name": "에이스바이옴",
+      "registered_date": "2026-12-11",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29001",
+      "live_url": "https://www.acebiome.com/",
+      "domain": "acebiome.com",
+      "targets": [
+        "여성",
+        "남성",
+        "기업"
+      ],
+      "technologies": [
+        "Express"
+      ],
+      "lines": [
+        "1) 에이스바이옴 / 2026-12-11 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29001 / 실사이트: https://www.acebiome.com/",
+        "2) 목적: BNR17® 기반 마이크로바이옴·프로바이오틱스의 제품 및 임상 근거 홍보; 타깃: 여성·남성·기업; 세부 메뉴 구조는 제공 자료로 확인 불가",
+        "3) 사진 중심의 비주얼 사용, 안정적·깔끔한 그린·화이트 브랜드톤 적용; 메뉴·CTA 라벨은 제공 자료로 확인 불가",
+        "4) 제품명(BNR17®)과 임상 근거를 명시한 명확한 브랜드 포지셔닝, 사진 기반의 안정적·깔끔한 비주얼 콘셉트, 사이트 접근 가능(https://www.acebiome.com/) 및 응답 헤더에 Express 표기 확인",
+        "5) 명확한 메뉴 레이블·CTA 부재로 전환 경로 불명확(menu_labels·cta_labels 비어있음으로 확인), 연구·임상·기업 대상 콘텐츠의 별도 분리 및 탐색성 강화 권장",
+        "6) 기술/플러그인 키워드: Express, SEO, Google Analytics, Accessibility + A) 메인 IA 퀵액션 재배치: 상단 퀵액션을 '제품(BNR17) → 임상·연구자료 → 구매/문의(유통) → 기업(비즈니스 솔루션) → 고객지원' 순으로 재정렬하여 타깃별 진입 경로 단축 + B) 전환/체류/탐색 KPI: 문의/구매 클릭률(CTR), 제품·임상 페이지 평균 체류시간, 페이지별 이탈률, 문의(컨택) 전환율(유입→문의) 측정 + C) 공공기관 Do/Don't: Do: 웹 접근성 준수·임상 근거·출처 명시·개인정보보호 준수; Don't: 효능 과장·근거 미표기·복잡한 탐색으로 이용자 혼란 유발 + D) 오늘의 한 줄: 임상 근거와 타깃이 명확하므로 IA·CTA 정비로 문의·전환 경로를 바로 단축해야 함"
+      ],
+      "notion_url": "https://app.notion.com/p/43369790c143818d869acd0060eac52a",
+      "source": "notion",
+      "agency": "뮤자인",
+      "methods": [
+        "사진"
+      ],
+      "concepts": [
+        "안정적",
+        "깔끔한"
+      ],
+      "colors": [
+        "GREEN",
+        "WHITE"
+      ],
+      "evidence": [
+        "응답 헤더 x-powered-by=Express"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/29001.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-11T02:49:55.298143+00:00"
+    },
+    {
+      "str_no": "28968",
+      "site_name": "더샵 일산센트로",
+      "registered_date": "2026-12-11",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=28968",
+      "live_url": "https://xn--9m1bl9gz9h4him233ajyt.kr/main",
+      "domain": "xn--9m1bl9gz9h4him233ajyt.kr",
+      "targets": [
+        "30-40대"
+      ],
+      "technologies": [
+        "Google Tag Manager",
+        "Vue",
+        "jQuery",
+        "GSAP",
+        "Swiper"
+      ],
+      "lines": [
+        "1) 더샵 일산센트로 / 2026-12-11 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=28968 / 실사이트: https://xn--9m1bl9gz9h4him233ajyt.kr/main",
+        "2) 목적: 더샵 일산센트로의 장기 일반 민간임대주택 홍보·멤버십 유치(타깃: 30-40대, 확인됨); 주요 IA 확인 요소: 프로젝트 소개·장기임대 안내·단지 세대수·멤버십 혜택(메뉴·설명에서 확인됨).",
+        "3) 이미지 중심(제공 방식: 사진, 확인됨)과 슬라이드 기반 비주얼(HTML에서 Swiper·GSAP 확인), Vue 기반 프론트(확인됨)로 애니메이션·인터랙티브 요소 활용, 그러나 CTA 레이블 부재(cta_labels 빈값으로 확인됨)로 전환 유도 약화.",
+        "4) 강점: 브랜드 메시지와 단지 세대수·멤버십 콘셉트가 명확(사이트 제목·설명·menu_labels), 고급스러운 비주얼 콘셉트(콘셉트·사진), 인터랙티브 구현 기술 보유(Vue, Swiper, GSAP 확인) 및 태깅 가능성(GTM 확인됨).",
+        "5) 우선 개선점: 상단 히어로에 명확 CTA 추가(현재 없음 확인됨)·메뉴 라벨 간결화로 탐색성 개선(현재 긴 라벨 확인됨), 이벤트 트래킹 구성 상태는 확인 불가이므로 GTM으로 전환 KPI 설정 권장, 접근성·퍼포먼스 준수 여부는 제공 근거로 확인 불가.",
+        "6) 기술/플러그인 키워드: Google Tag Manager, Vue, jQuery, GSAP, Swiper + A) 메인 IA 퀵액션 재배치: 히어로 영역에 고정 3종 CTA(문의/모델하우스 예약/멤버십 가입) 우선 배치 및 모바일 하단 고정 버튼으로 접근성 확보 + B) 전환/체류/탐색 KPI: 전환(문의·예약 클릭률, CTA 클릭당 전환율), 체류(페이지당 평균시간·스크롤 도달률), 탐색(메뉴 클릭수·세션당 페이지수) + C) 공공기관 Do/Don't: Do - 신청·문의 절차와 개인정보 처리방침 명확히 고지, 접근성(대체텍스트·키보드 네비게이션) 보장; Don't - 필수정보 없이 과도한 개인정보 요구·모호한 연락경로 제공 금지 + D) 오늘의 한 줄: 히어로에 즉시 행동을 유도하는 명확한 CTA를 추가하면 방문자의 전환 가능성이 가장 빠르게 개선됩니다."
+      ],
+      "notion_url": "https://app.notion.com/p/43369790c14381408acccfb8195e1c7c",
+      "source": "notion",
+      "agency": "미등록",
+      "methods": [
+        "사진"
+      ],
+      "concepts": [
+        "고급스러운"
+      ],
+      "colors": [
+        "BLUE",
+        "IVORY"
+      ],
+      "evidence": [
+        "Google Tag Manager: HTML에서 'googletagmanager.com/gtm.js' 확인",
+        "Vue: HTML에서 'vue.global' 확인",
+        "jQuery: HTML에서 'jquery.min.js' 확인",
+        "GSAP: HTML에서 'gsap.min.js' 확인",
+        "Swiper: HTML에서 'swiper-bundle' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/28968.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-11T02:49:55.298143+00:00"
+    },
+    {
+      "str_no": "28978",
+      "site_name": "유비엔",
+      "registered_date": "2026-12-10",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=28978",
+      "live_url": "https://ubncorp.kr/",
+      "domain": "ubncorp.kr",
+      "targets": [
+        "여성",
+        "남성",
+        "기업"
+      ],
+      "technologies": [
+        "jQuery",
+        "GSAP",
+        "Swiper"
+      ],
+      "lines": [
+        "1) 유비엔 / 2026-12-10 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=28978 / 실사이트: https://ubncorp.kr/",
+        "2) 목적·대상·IA: 기업형 스마트팜 솔루션 홍보 및 문의 유도(대상: 여성·남성·기업), 정보구조는 상단메뉴 기반(UBN·회사소개·솔루션·구축사례·소식·문의)과 별도 CTA(소식·문의, 고객문의)로 구성되어 있음.",
+        "3) 관찰된 UX 패턴: 블루·화이트의 깔끔한 컬러톤, 모션그래픽·사진 활용 비주얼, 상단 다단계 메뉴 라벨(솔루션·구축사례·소식·문의 등), Swiper 슬라이드 및 GSAP 애니메이션 사용, jQuery 기반 DOM 조작 확인.",
+        "4) 강점: 솔루션·도입사례·문의로 명확하게 분류된 IA와 별도 CTA로 문의 경로를 제시하며 GSAP·Swiper로 역동적 표현이 가능하고 수상정보(WINNER PRIZE)로 신뢰 요소 보유.",
+        "5) 개선점: meta description이 비어 있어 검색결과·공유 미리보기용 설명문구가 부재(근거: description 빈값)하므로 즉시 추가 권고; 메뉴 라벨이 다수인 점으로 핵심 CTA 집중·간소화 필요성은 현장 사용성 검증 필요(확인 불가).",
+        "6) 기술/플러그인 키워드: jQuery, GSAP, Swiper + A) 메인 IA 퀵액션 재배치: 상단 우측 고정 영역에 '고객문의', 'vert·i 도입 계산기', '구축사례' 퀵액션 3개를 눈에 띄게 배치하고 스크롤 시 고정 노출 적용 + B) 전환/체류/탐색 KPI: 1) 문의폼 제출 수(전환), 2) 평균 페이지 체류시간(체류), 3) 도입 계산기 클릭률 및 구축사례 진입률(탐색) 측정 권장 + C) 공공기관 Do/Don't: Do - GSAP/Swiper 애니메이션 성능 최적화 및 모바일 터치 대응, CTA(소식·문의/고객문의) 상시 노출 유지; Don't - 애니메이션으로 핵심정보를 가리거나 CTA를 심층 메뉴에 숨기지 말 것(접근성·노출 우선) + D) 오늘의 한 줄: GSAP·Swiper 기반의 역동성은 유지하되 핵심 문의경로를 상단에 고정해 전환을 극대화하세요."
+      ],
+      "notion_url": "https://app.notion.com/p/43369790c14381d589cae0c6c825e0fc",
+      "source": "notion",
+      "agency": "서로커뮤니케이션",
+      "methods": [
+        "모션그래픽",
+        "사진"
+      ],
+      "concepts": [
+        "역동적인",
+        "첨단적인",
+        "깔끔한"
+      ],
+      "colors": [
+        "BLUE",
+        "WHITE"
+      ],
+      "evidence": [
+        "jQuery: HTML에서 'jquery-' 확인",
+        "GSAP: HTML에서 'gsap.min.js' 확인",
+        "Swiper: HTML에서 'swiper-bundle' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/28978.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-11T02:49:55.298143+00:00"
+    },
+    {
+      "str_no": "28966",
+      "site_name": "스튜디오 파티클",
+      "registered_date": "2026-12-10",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=28966",
+      "live_url": "https://studio-particle.com/",
+      "domain": "studio-particle.com",
+      "targets": [
+        "기업"
+      ],
+      "technologies": [
+        "Google Tag Manager",
+        "WordPress"
+      ],
+      "lines": [
+        "1) 스튜디오 파티클 / 2026-12-10 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=28966 / 실사이트: https://studio-particle.com/",
+        "2) 목적/대상/IA: 기업 대상의 ‘기업 뉴스룸 설계·운영’ 서비스 홍보 및 포트폴리오 제공이 주된 목적이며, 주요 대상은 기업이고 IA는 프로젝트 사례·기업 뉴스룸·매거진·뉴스레터·검색·문의하기 중심으로 구성되어 있음(방법은 확인 불가).",
+        "3) UX 패턴: WHITE 기반의 깔끔·미니멀 디자인, 콘텐츠 허브(프로젝트·매거진·웹진·뉴스룸) 중심 네비게이션과 '문의하기'·이메일 CTA 집중 배치, AI 검색 최적화 항목 존재; 반응형/접근성 구체 수준은 확인 불가.",
+        "4) 강점: 타이틀·설명으로 서비스 범위(뉴스룸 설계·운영·기술운영)와 대상(기업)이 명확히 드러나며, 메뉴와 다수의 CTA(문의하기·프로젝트 문의·뉴스레터)가 비즈니스 전환 지향적이고 WordPress·Google Tag Manager 도입으로 운영·분석 기반 확보.",
+        "5) 개선점: 메뉴 라벨 중복(예: '기업 뉴스룸'·'뉴스룸') 통합과 레이블 명확화, 메인 IA에서 검색·뉴스레터·문의하기 퀵액션 우선 배치, AI 검색 접근성·뉴스레터 구독 흐름 가시성 강화 및 GTM 기반 이벤트 추적 설정 필요(특정 반응성·접근성 상태는 확인 불가).",
+        "6) 기술/플러그인 키워드: WordPress, Google Tag Manager, AI 검색 플러그인, 뉴스레터 플러그인, SEO 플러그인 + A) 메인 IA 퀵액션 재배치: 헤더 우상단 퀵액션 우선순위를 '문의하기(최상) → 프로젝트 문의 → 검색(아이콘) → 뉴스레터'로 고정하고 메뉴는 '프로젝트 사례 / 기업 뉴스룸 / 매거진'으로 그룹화하여 중복 제거 + B) 전환/체류/탐색 KPI: 문의 폼 전환율(문의/프로젝트 문의), 뉴스레터 가입 전환율, 검색 사용률 및 검색→컨텐츠 클릭률, 페이지당 평균 체류시간·이탈률 + C) 공공기관 Do/Don't: Do — 문의채널·이메일·운영정보·개인정보처리 방침 명시, 접근성 준수·정기적 콘텐츠 업데이트; Don't — 중복 메뉴·모호 레이블·핵심 연락경로 은닉 + D) 오늘의 한 줄: 깔끔한 전문성은 확보되어 있으나 IA 정리와 검색·문의 퀵액션의 우선순위 재정비로 전환을 끌어내야 함."
+      ],
+      "notion_url": "https://app.notion.com/p/43369790c143811bb503fa8046e1229a",
+      "source": "notion",
+      "agency": "스튜디오파티클",
+      "concepts": [
+        "깔끔한"
+      ],
+      "colors": [
+        "WHITE"
+      ],
+      "evidence": [
+        "Google Tag Manager: HTML에서 'googletagmanager.com/gtm.js' 확인",
+        "WordPress: HTML에서 '/wp-content/' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/28966.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-11T02:49:55.298143+00:00"
+    },
     {
       "str_no": "29000",
       "site_name": "로우웨이브",
@@ -175,7 +413,7 @@
       "website_reachable": false,
       "thumbnail_status": "failed",
       "thumbnail_error": "HTTP 403",
-      "thumbnail_attempted_at": "2026-12-10T00:15:49.581462+00:00"
+      "thumbnail_attempted_at": "2026-12-11T02:49:55.298143+00:00"
     },
     {
       "str_no": "28284",
@@ -218,7 +456,7 @@
       "website_reachable": true,
       "thumbnail_status": "failed",
       "thumbnail_error": "first viewport is visually empty",
-      "thumbnail_attempted_at": "2026-12-10T00:15:49.581462+00:00"
+      "thumbnail_attempted_at": "2026-12-11T02:49:55.298143+00:00"
     },
     {
       "str_no": "28913",
@@ -11191,6 +11429,8 @@
   ],
   "preview_items": [],
   "available_dates": [
+    "2026-12-11",
+    "2026-12-10",
     "2026-12-08",
     "2026-12-07",
     "2026-12-04",
@@ -11305,6 +11545,13 @@
     "2026-03-03"
   ],
   "run_history": [
+    {
+      "generated_at": "2026-12-11T11:49:55.219168+09:00",
+      "mode": "live",
+      "status": "success",
+      "new_count": 5,
+      "failure_count": 0
+    },
     {
       "generated_at": "2026-12-10T09:15:49.495438+09:00",
       "mode": "live",
