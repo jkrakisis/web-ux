@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T11:49:55.219168+09:00",
+  "generated_at": "2026-12-12T11:41:29.169700+09:00",
   "mode": "live",
-  "status": "success",
-  "new_count": 5,
-  "failure_count": 0,
+  "status": "partial",
+  "new_count": 0,
+  "failure_count": 1,
   "total_count": 266,
   "items": [
     {
@@ -50,9 +50,12 @@
         "5) 개선점: 최종 URL이 http://html.uldesign17.co.kr/503.html로 에러 노출(확인된 문제) — 우선 서버/리다이렉트 복구, 메뉴·CTA 레이블 부재로 인한 IA 미표시 문제 점검, 구현 후 접근성·분석 태그·기술스택 표기 권장(구체적 구현 내용은 확인 불가).",
         "6) 기술/플러그인 키워드: 웹호스팅/리다이렉트/모니터링(CDN, Health Check) + A) 메인 IA 퀵액션 재배치: 서버 복구 직후 상단 히어로와 고정 네비게이션에 핵심 퀵액션(서비스·연구·문의 등)을 통합·모바일 우선으로 재배치 + B) 전환/체류/탐색 KPI: 서비스 진입 성공률(다운타임 0%), 메인 CTA 클릭률, 페이지당 평균 체류시간, 이탈률(랜딩별) 측정 + C) 공공기관 Do/Don't: Do - 가시적 연락·민원 경로·접근성(대체텍스트·키보드 내비) 표기, 오류 시 사용자 안내(대체 페이지) 제공; Don't - 오류 방치·불명확한 안내로 신뢰 손상 금지 + D) 오늘의 한 줄: 최종 URL이 503 에러로 노출되어 우선 서버·리디렉션 정상화가 시급함."
       ],
-      "thumbnail_status": "failed",
-      "thumbnail_error": "first viewport is visually empty",
-      "thumbnail_attempted_at": "2026-12-11T02:49:55.298143+00:00"
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-12T02:41:29.236236+00:00",
+      "notion_url": "https://app.notion.com/p/43369790c14381bbaaa8df47201d1b13",
+      "source": "notion",
+      "thumbnail_url": "thumbnails/29079.jpg"
     },
     {
       "str_no": "29001",
@@ -97,7 +100,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/29001.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-11T02:49:55.298143+00:00"
     },
     {
@@ -148,7 +150,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/28968.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-11T02:49:55.298143+00:00"
     },
     {
@@ -200,7 +201,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/28978.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-11T02:49:55.298143+00:00"
     },
     {
@@ -241,7 +241,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/28966.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-11T02:49:55.298143+00:00"
     },
     {
@@ -413,7 +412,7 @@
       "website_reachable": false,
       "thumbnail_status": "failed",
       "thumbnail_error": "HTTP 403",
-      "thumbnail_attempted_at": "2026-12-11T02:49:55.298143+00:00"
+      "thumbnail_attempted_at": "2026-12-12T02:41:29.236236+00:00"
     },
     {
       "str_no": "28284",
@@ -456,7 +455,7 @@
       "website_reachable": true,
       "thumbnail_status": "failed",
       "thumbnail_error": "first viewport is visually empty",
-      "thumbnail_attempted_at": "2026-12-11T02:49:55.298143+00:00"
+      "thumbnail_attempted_at": "2026-12-12T02:41:29.236236+00:00"
     },
     {
       "str_no": "28913",
@@ -11546,6 +11545,13 @@
   ],
   "run_history": [
     {
+      "generated_at": "2026-12-12T11:41:29.169700+09:00",
+      "mode": "live",
+      "status": "partial",
+      "new_count": 0,
+      "failure_count": 1
+    },
+    {
       "generated_at": "2026-12-11T11:49:55.219168+09:00",
       "mode": "live",
       "status": "success",
@@ -12302,5 +12308,9 @@
       "failure_count": 0
     }
   ],
-  "failures": []
+  "failures": [
+    {
+      "text": "자동 등록 실패 — 진흥기업\n사이트명: 진흥기업\n등록일: 2026-12-11\nGDWEB str_no: 29086\nGDWEB URL: www.gdweb.co.kr/sub/view.asp?str_no=29086\n실사이트 URL: www.chinhung.co.kr/\n제작사: 미등록\n표현방법: 건물/빌딩\n디자인 컨셉: 안정적\n주색상: BLUE, WHITE\n처리 상태: 자동 등록 실패\n실패 사유: 6줄 분석 실패: OpenAI HTTP 404"
+    }
+  ]
 }
