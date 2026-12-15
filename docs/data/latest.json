@@ -1,11 +1,334 @@
 {
-  "generated_at": "2026-12-15T15:54:34.494436+09:00",
+  "generated_at": "2026-12-15T21:55:57.735739+09:00",
   "mode": "live",
-  "status": "partial",
-  "new_count": 0,
-  "failure_count": 7,
-  "total_count": 266,
+  "status": "success",
+  "new_count": 7,
+  "failure_count": 0,
+  "total_count": 273,
   "items": [
+    {
+      "str_no": "29096",
+      "site_name": "포스코홀딩스",
+      "registered_date": "2026-12-14",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29096",
+      "live_url": "https://www.posco-inc.com/",
+      "domain": "posco-inc.com",
+      "targets": [
+        "기업"
+      ],
+      "lines": [
+        "1) 포스코홀딩스 / 2026-12-14 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29096 / 실사이트: https://www.posco-inc.com/",
+        "2) 기업 소개와 미래 소재 비전 전달을 목적으로 하며, 주요 메뉴는 그룹소개·지속가능경영·투자정보로 구성됨. 세부 이용자 대상은 확인 불가.",
+        "3) GDWEB 등록 표현 방식은 사진·영상이며, 사이트에서 기업 정보 메뉴와 ‘Contact IR’ CTA가 확인됨.",
+        "4) 사업·ESG·공시·재무 관련 메뉴와 IR 문의 경로를 제공해 기업 정보에 접근할 수 있음.",
+        "5) 주요 이용 목적에 따라 투자정보·지속가능경영보고서·IR 문의의 접근 경로를 명확히 하는 방안 검토. 현재 이용 성과는 확인 불가.",
+        "6) 기술/플러그인 키워드: 확인 불가 + A) 메인 IA에 투자정보·지속가능경영보고서·Contact IR 퀵액션 재배치 검토 + B) 전환: IR 문의 클릭률, 체류: 주요 콘텐츠 체류시간, 탐색: 핵심 메뉴 도달률 측정; 현재 수치 확인 불가 + C) 공공기관 Do: 이용 목적별 바로가기와 명확한 명칭 제공 / Don't: 영상 중심 구성으로 필수 정보 접근 경로를 가리지 않기 + D) 오늘의 한 줄: 기업 소개와 핵심 정보 접근을 함께 설계한다."
+      ],
+      "notion_url": "https://app.notion.com/p/43769790c14381e78749c7df349a88b8",
+      "source": "notion",
+      "agency": "미등록",
+      "methods": [
+        "사진",
+        "영상"
+      ],
+      "concepts": [
+        "모던한"
+      ],
+      "colors": [
+        "GRAY"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/29096.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-15T12:55:57.823695+00:00"
+    },
+    {
+      "str_no": "29095",
+      "site_name": "CJ그룹",
+      "registered_date": "2026-12-14",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29095",
+      "live_url": "https://www.cj.net/",
+      "domain": "cj.net",
+      "technologies": [
+        "Google Tag Manager",
+        "WordPress"
+      ],
+      "lines": [
+        "1) CJ그룹 / 2026-12-14 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29095 / 실사이트: https://www.cj.net/",
+        "2) 목적은 건강하고 즐겁고 편리한 글로벌 라이프스타일을 소개하는 것이며, 세부 타깃과 메뉴 IA는 확인 불가.",
+        "3) GDWEB 등록 방식은 사진·콘텐츠, 콘셉트는 모던, 색상은 GRAY로 표시되어 있으며 실제 화면의 메뉴·CTA 패턴은 확인 불가.",
+        "4) 사이트 설명에 CJ의 지향점이 제시되어 있고, HTML에서 Google Tag Manager와 WordPress 사용 근거가 확인됨.",
+        "5) 메뉴와 CTA의 실제 구성 및 접근성을 확인한 뒤 주요 정보와 행동 경로의 명확성을 점검할 필요가 있음.",
+        "6) 기술/플러그인 키워드: Google Tag Manager, WordPress(개별 플러그인 확인 불가) + A) 메뉴·CTA 현황을 확인한 뒤 메인 IA의 주요 퀵액션 재배치 검토 + B) 전환율·체류시간·탐색 경로를 KPI로 설정하고 기준값 확인 + C) 공공기관 Do: 핵심 업무와 접근성 우선; Don't: 시각 콘텐츠에만 의존해 주요 경로 구성 + D) 오늘의 한 줄: 실제 메뉴와 행동 경로를 확인한 뒤 개선 우선순위를 정한다."
+      ],
+      "notion_url": "https://app.notion.com/p/CJ-43769790c143816bac7df59f13ee0056",
+      "source": "notion",
+      "agency": "미등록",
+      "methods": [
+        "사진",
+        "콘텐츠"
+      ],
+      "concepts": [
+        "모던한"
+      ],
+      "colors": [
+        "GRAY"
+      ],
+      "evidence": [
+        "Google Tag Manager: HTML에서 'googletagmanager.com/gtm.js' 확인",
+        "WordPress: HTML에서 '/wp-content/' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/29095.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-15T12:55:57.823695+00:00"
+    },
+    {
+      "str_no": "29083",
+      "site_name": "뮤자인",
+      "registered_date": "2026-12-14",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29083",
+      "live_url": "https://musign.net",
+      "domain": "musign.net",
+      "targets": [
+        "기업"
+      ],
+      "technologies": [
+        "Google Analytics",
+        "Express"
+      ],
+      "lines": [
+        "1) 뮤자인 / 2026-12-14 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29083 / 실사이트: https://musign.net",
+        "2) 기업·브랜드 웹사이트와 커머스 구축 수주가 목적이며, 주요 대상은 기업이다. 확인된 메뉴는 서비스·구축 사례·프로젝트 문의를 중심으로 구성된다.",
+        "3) 서비스별 메뉴와 프로젝트 사례, 견적 문의 CTA가 확인된다. 3D·모션그래픽·영상·타이포는 GDWEB 분류 정보이며 실제 적용 방식은 확인 불가하다.",
+        "4) 기업 사이트, 커머스, 다국어 구축 등 서비스를 세분화하고 m-CMS·운영 서비스와 프로젝트 사례를 함께 제시해 검토 경로를 제공한다.",
+        "5) 서비스와 사례 메뉴가 많아 주요 고객 과업별 진입점 정리가 필요하다. 실제 사용성, 모바일 대응, 접근성 수준은 확인 불가하다.",
+        "6) 기술/플러그인 키워드: Google Analytics, Express, m-CMS; 사용 플러그인 확인 불가 + A) 메인 IA에서 서비스·구축 사례·프로젝트 문의 퀵액션을 우선 배치 + B) 문의 전환율, 참여 시간, 서비스·사례 탐색률을 KPI로 설정하고 기준값은 측정 후 확정 + C) 공공기관 Do: 키보드 접근성과 대체 텍스트 확보; Don't: 정보 접근을 과도한 모션이나 영상에 의존 + D) 오늘의 한 줄: 주요 서비스와 문의 경로를 먼저 찾게 하자"
+      ],
+      "notion_url": "https://app.notion.com/p/43769790c1438113885ee86cc09bd674",
+      "source": "notion",
+      "agency": "뮤자인",
+      "methods": [
+        "3D",
+        "모션그래픽",
+        "영상",
+        "타이포"
+      ],
+      "concepts": [
+        "역동적인",
+        "화려한",
+        "강렬한"
+      ],
+      "colors": [
+        "BLACK",
+        "SILVER",
+        "WHITE"
+      ],
+      "evidence": [
+        "Google Analytics: HTML에서 'googletagmanager.com/gtag' 확인",
+        "응답 헤더 x-powered-by=Express"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/29083.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-15T12:55:57.823695+00:00"
+    },
+    {
+      "str_no": "29002",
+      "site_name": "서울아산샘유외",
+      "registered_date": "2026-12-14",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29002",
+      "live_url": "https://asansaemu.com/",
+      "domain": "asansaemu.com",
+      "targets": [
+        "여성",
+        "남성",
+        "30-40대",
+        "40대 이후",
+        "주부"
+      ],
+      "lines": [
+        "1) 서울아산샘유외 / 2026-12-14 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29002 / 실사이트: https://asansaemu.com/",
+        "2) 대상은 30~40대, 40대 이후, 여성·남성·주부로 등록되어 있으며, 사이트 목적과 실제 정보구조(IA)는 접근 실패로 확인 불가.",
+        "3) 사진·영상·타이포와 GREEN·PINK·WHITE가 등록되어 있으나 실제 적용 방식과 탐색 패턴은 확인 불가.",
+        "4) 안정적·모던한·깔끔한·신뢰적인 콘셉트와 WINNER PRIZE 수상 정보가 등록되어 있음. 실제 구현 품질은 확인 불가.",
+        "5) 실사이트 접속 복구 후 메뉴 구조, 주요 행동 유도, 모바일 사용성 및 접근성을 점검할 것을 제안함.",
+        "6) 기술/플러그인 키워드: 확인 불가 + A) 메인 IA에서 주요 메뉴와 문의 퀵액션 우선 배치 검토 + B) 전환율·평균 체류시간·주요 메뉴 도달률 측정 제안 + C) 공공기관 Do: 명확한 메뉴명과 접근성 준수 / Don't: 근거 없는 표현과 과도한 시각 효과 + D) 오늘의 한 줄: 접속 복구와 실제 화면 검증이 우선임."
+      ],
+      "notion_url": "https://app.notion.com/p/43769790c14381ed97cdeb173524ee94",
+      "source": "notion",
+      "agency": "넥스미디어",
+      "methods": [
+        "사진",
+        "영상",
+        "타이포"
+      ],
+      "concepts": [
+        "안정적",
+        "모던한",
+        "깔끔한",
+        "신뢰적인"
+      ],
+      "colors": [
+        "GREEN",
+        "PINK",
+        "WHITE"
+      ],
+      "website_reachable": false,
+      "thumbnail_url": "thumbnails/29002.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-15T12:55:57.823695+00:00"
+    },
+    {
+      "str_no": "28977",
+      "site_name": "넥슨 손자국메달 캠페인",
+      "registered_date": "2026-12-14",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=28977",
+      "live_url": "https://handmedal.com",
+      "domain": "handmedal.com",
+      "targets": [
+        "학부모",
+        "20-30대",
+        "30-40대"
+      ],
+      "technologies": [
+        "Google Tag Manager",
+        "WordPress"
+      ],
+      "lines": [
+        "1) 넥슨 손자국메달 캠페인 / 2026-12-14 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=28977 / 실사이트: https://handmedal.com",
+        "2) 목적: 넥슨어린이재활병원 개원 10주년 캠페인 소개 및 기부·응원 참여 유도; 대상: 학부모, 20~30대, 30~40대; IA: 캠페인 소개·손자국메달 전시·응원 메시지 남기기·기부하기.",
+        "3) 소개에서 전시·응원·기부로 이어지는 메뉴 구성과 기부하기 새 창 이동이 확인됨; 등록된 표현 방식은 3D·모션그래픽·사진·영상이며 실제 적용 위치는 확인 불가.",
+        "4) 캠페인 목적과 재활 아동의 성장이라는 주제가 설명에 명시되어 있고, 전시·응원·기부 메뉴가 구분되어 참여 경로를 파악하기 쉬움.",
+        "5) 주요 메뉴의 실제 배치와 별도 CTA는 확인 불가하므로, 메인에서 전시·응원·기부의 우선순위와 새 창 안내를 점검할 필요가 있음.",
+        "6) 기술/플러그인 키워드: WordPress, Google Tag Manager; 플러그인 구성 확인 불가 + A) 메인 IA에 전시·응원·기부 퀵액션을 우선 배치하고 기부 새 창을 명시 + B) 전환 KPI는 응원 제출·기부 완료율, 체류 KPI는 참여 시간, 탐색 KPI는 전시 진입률로 제안; 기부 완료 추적 가능 여부 확인 필요 + C) 공공기관 Do: 접근성·개인정보 안내를 점검; Don't: 새 창이나 기부 조건을 숨기지 않기 + D) 오늘의 한 줄: 캠페인의 공감을 명확한 참여 경로로 연결한다."
+      ],
+      "notion_url": "https://app.notion.com/p/43769790c14381e280a7e52957a2e9ca",
+      "source": "notion",
+      "agency": "로우웨이브",
+      "methods": [
+        "3D",
+        "모션그래픽",
+        "사진",
+        "영상"
+      ],
+      "concepts": [
+        "고급스러운",
+        "서정적인"
+      ],
+      "colors": [
+        "기타",
+        "IVORY",
+        "YELLOW"
+      ],
+      "evidence": [
+        "Google Tag Manager: HTML에서 'googletagmanager.com/gtm.js' 확인",
+        "WordPress: HTML에서 '/wp-content/' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/28977.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-15T12:55:57.823695+00:00"
+    },
+    {
+      "str_no": "28951",
+      "site_name": "아이코어",
+      "registered_date": "2026-12-14",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=28951",
+      "live_url": "https://icorecorp.com/",
+      "domain": "icorecorp.com",
+      "targets": [
+        "기업"
+      ],
+      "technologies": [
+        "jQuery",
+        "GSAP",
+        "Swiper"
+      ],
+      "lines": [
+        "1) 아이코어 / 2026-12-14 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=28951 / 실사이트: https://icorecorp.com/",
+        "2) 머신비전 핵심 부품을 소개하고 제품 문의를 유도하는 기업 사이트로, 주요 대상은 관련 산업의 제품 검토 고객이다. IA는 제품·자료실·회사소개와 문의 메뉴로 구성된다.",
+        "3) 제품군별 탐색, 다운로드·FAQ 등 자료 탐색, 1:1 제품 문의 및 Contact 진입 경로가 확인된다. 모션그래픽·타이포·콘텐츠를 활용한 디자인으로 소개되어 있다.",
+        "4) 제품군과 적용 산업이 명확하게 소개되어 있으며, 제품 정보·자료·문의 경로를 함께 제공한다.",
+        "5) 제품 선택과 문의까지의 경로를 점검하고, 주요 제품·다운로드·문의 연결을 강화할 것을 권장한다. 현재 화면 배치와 실제 이용 성과는 확인 불가.",
+        "6) 기술/플러그인 키워드: jQuery, GSAP, Swiper(HTML 근거 확인) + A) 메인 IA에 제품군·다운로드·제품 문의 퀵액션 재배치 검토 + B) 전환: 문의 클릭·완료율, 체류: 평균 체류시간, 탐색: 제품·다운로드 클릭률 측정 권장; 현재 수치는 확인 불가 + C) 공공기관 Do: 키보드 접근과 대체 텍스트 점검; Don't: 모션에만 핵심 정보 의존 + D) 오늘의 한 줄: 제품 탐색에서 문의까지의 경로를 짧고 명확하게 설계한다."
+      ],
+      "notion_url": "https://app.notion.com/p/43769790c14381f08279fe085252b743",
+      "source": "notion",
+      "agency": "매스티지",
+      "methods": [
+        "모션그래픽",
+        "타이포",
+        "콘텐츠"
+      ],
+      "concepts": [
+        "신비적인",
+        "모던한",
+        "깔끔한"
+      ],
+      "colors": [
+        "기타"
+      ],
+      "evidence": [
+        "jQuery: HTML에서 'jquery-' 확인",
+        "GSAP: HTML에서 'gsap.min.js' 확인",
+        "Swiper: HTML에서 'swiper-bundle' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/28951.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-15T12:55:57.823695+00:00"
+    },
+    {
+      "str_no": "29086",
+      "site_name": "진흥기업",
+      "registered_date": "2026-12-11",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29086",
+      "live_url": "https://www.chinhung.co.kr/",
+      "domain": "chinhung.co.kr",
+      "technologies": [
+        "jQuery",
+        "GSAP",
+        "Swiper"
+      ],
+      "lines": [
+        "1) 진흥기업 / 2026-12-11 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29086 / 실사이트: https://www.chinhung.co.kr/",
+        "2) 목적은 기업 신뢰와 사업·경영정보 전달 및 고객문의 연결이며, 명시적 대상은 확인 불가. 메뉴는 기업소개, 사업, 경영, 투자정보, 공지 관련 항목으로 구성됨.",
+        "3) 기업·사업·경영·투자정보 메뉴와 ‘고객문의’ CTA가 확인됨. 실제 메뉴 배치와 상호작용 방식은 확인 불가.",
+        "4) 주택·건축·토목·플랜트·해외사업과 재무정보·공시 등 주요 정보를 메뉴에서 확인할 수 있으며, 고객문의 경로가 명시됨.",
+        "5) 메인에서 사업 분야와 고객문의를 빠르게 찾을 수 있도록 퀵액션을 검토하고, 유사 메뉴의 분류와 명칭을 이용자 관점에서 점검할 것을 권고함.",
+        "6) 기술/플러그인 키워드: jQuery, GSAP, Swiper + A) 메인 IA에 사업 분야·고객문의 퀵액션 재배치 검토 + B) 고객문의 클릭률, 평균 체류시간, 주요 메뉴 클릭률을 KPI로 설정하고 측정 가능 여부 확인 + C) 공공기관 Do: 명확한 메뉴명과 키보드 접근성 점검 / Don't: 과도한 동작 효과로 정보 탐색 방해 + D) 오늘의 한 줄: 핵심 정보와 문의 경로를 먼저 찾게 한다."
+      ],
+      "notion_url": "https://app.notion.com/p/43769790c14381b6a578dcd123b8b1af",
+      "source": "notion",
+      "agency": "미등록",
+      "methods": [
+        "건물/빌딩"
+      ],
+      "concepts": [
+        "안정적"
+      ],
+      "colors": [
+        "BLUE",
+        "WHITE"
+      ],
+      "evidence": [
+        "jQuery: HTML에서 'jquery-' 확인",
+        "GSAP: HTML에서 'gsap.min.js' 확인",
+        "Swiper: HTML에서 'swiper-bundle' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/29086.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-15T12:55:57.823695+00:00"
+    },
     {
       "str_no": "29079",
       "site_name": "유엘디자인 바이오랩",
@@ -11427,6 +11750,7 @@
   ],
   "preview_items": [],
   "available_dates": [
+    "2026-12-14",
     "2026-12-11",
     "2026-12-10",
     "2026-12-08",
@@ -11543,6 +11867,13 @@
     "2026-03-03"
   ],
   "run_history": [
+    {
+      "generated_at": "2026-12-15T21:55:57.735739+09:00",
+      "mode": "live",
+      "status": "success",
+      "new_count": 7,
+      "failure_count": 0
+    },
     {
       "generated_at": "2026-12-15T15:54:34.494436+09:00",
       "mode": "live",
@@ -12314,27 +12645,5 @@
       "failure_count": 0
     }
   ],
-  "failures": [
-    {
-      "text": "자동 등록 실패 — 진흥기업\n사이트명: 진흥기업\n등록일: 2026-12-11\nGDWEB str_no: 29086\nGDWEB URL: www.gdweb.co.kr/sub/view.asp?str_no=29086\n실사이트 URL: www.chinhung.co.kr/\n제작사: 미등록\n표현방법: 건물/빌딩\n디자인 컨셉: 안정적\n주색상: BLUE, WHITE\n처리 상태: 자동 등록 실패\n실패 사유: 6줄 분석 실패: OpenAI HTTP 404"
-    },
-    {
-      "text": "자동 등록 실패 — 아이코어\n사이트명: 아이코어\n등록일: 2026-12-14\nGDWEB str_no: 28951\nGDWEB URL: www.gdweb.co.kr/sub/view.asp?str_no=28951\n실사이트 URL: icorecorp.com/\n제작사: 매스티지\n표현방법: 모션그래픽, 타이포, 콘텐츠\n디자인 컨셉: 신비적인, 모던한, 깔끔한\n주색상: 기타\n처리 상태: 자동 등록 실패\n실패 사유: 6줄 분석 실패: OpenAI HTTP 404"
-    },
-    {
-      "text": "자동 등록 실패 — 넥슨 손자국메달 캠페인\n사이트명: 넥슨 손자국메달 캠페인\n등록일: 2026-12-14\nGDWEB str_no: 28977\nGDWEB URL: www.gdweb.co.kr/sub/view.asp?str_no=28977\n실사이트 URL: handmedal.com\n제작사: 로우웨이브\n표현방법: 3D, 모션그래픽, 사진, 영상\n디자인 컨셉: 고급스러운, 서정적인\n주색상: 기타, IVORY, YELLOW\n처리 상태: 자동 등록 실패\n실패 사유: 6줄 분석 실패: OpenAI HTTP 404"
-    },
-    {
-      "text": "자동 등록 실패 — 서울아산샘유외\n사이트명: 서울아산샘유외\n등록일: 2026-12-14\nGDWEB str_no: 29002\nGDWEB URL: www.gdweb.co.kr/sub/view.asp?str_no=29002\n실사이트 URL: asansaemu.com/\n제작사: 넥스미디어\n표현방법: 사진, 영상, 타이포\n디자인 컨셉: 안정적, 모던한, 깔끔한, 신뢰적인\n주색상: GREEN, PINK, WHITE\n처리 상태: 자동 등록 실패\n실패 사유: 6줄 분석 실패: OpenAI HTTP 404"
-    },
-    {
-      "text": "자동 등록 실패 — 뮤자인\n사이트명: 뮤자인\n등록일: 2026-12-14\nGDWEB str_no: 29083\nGDWEB URL: www.gdweb.co.kr/sub/view.asp?str_no=29083\n실사이트 URL: musign.net\n제작사: 뮤자인\n표현방법: 3D, 모션그래픽, 영상, 타이포\n디자인 컨셉: 역동적인, 화려한, 강렬한\n주색상: BLACK, SILVER, WHITE\n처리 상태: 자동 등록 실패\n실패 사유: 6줄 분석 실패: OpenAI HTTP 404"
-    },
-    {
-      "text": "자동 등록 실패 — CJ그룹\n사이트명: CJ그룹\n등록일: 2026-12-14\nGDWEB str_no: 29095\nGDWEB URL: www.gdweb.co.kr/sub/view.asp?str_no=29095\n실사이트 URL: www.cj.net/\n제작사: 미등록\n표현방법: 사진, 콘텐츠\n디자인 컨셉: 모던한\n주색상: GRAY\n처리 상태: 자동 등록 실패\n실패 사유: 6줄 분석 실패: OpenAI HTTP 404"
-    },
-    {
-      "text": "자동 등록 실패 — 포스코홀딩스\n사이트명: 포스코홀딩스\n등록일: 2026-12-14\nGDWEB str_no: 29096\nGDWEB URL: www.gdweb.co.kr/sub/view.asp?str_no=29096\n실사이트 URL: www.posco-inc.com/\n제작사: 미등록\n표현방법: 사진, 영상\n디자인 컨셉: 모던한\n주색상: GRAY\n처리 상태: 자동 등록 실패\n실패 사유: 6줄 분석 실패: OpenAI HTTP 404"
-    }
-  ]
+  "failures": []
 }
