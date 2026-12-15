@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-12T11:41:29.169700+09:00",
+  "generated_at": "2026-12-15T15:54:34.494436+09:00",
   "mode": "live",
   "status": "partial",
   "new_count": 0,
-  "failure_count": 1,
+  "failure_count": 7,
   "total_count": 266,
   "items": [
     {
@@ -51,7 +51,6 @@
         "6) 기술/플러그인 키워드: 웹호스팅/리다이렉트/모니터링(CDN, Health Check) + A) 메인 IA 퀵액션 재배치: 서버 복구 직후 상단 히어로와 고정 네비게이션에 핵심 퀵액션(서비스·연구·문의 등)을 통합·모바일 우선으로 재배치 + B) 전환/체류/탐색 KPI: 서비스 진입 성공률(다운타임 0%), 메인 CTA 클릭률, 페이지당 평균 체류시간, 이탈률(랜딩별) 측정 + C) 공공기관 Do/Don't: Do - 가시적 연락·민원 경로·접근성(대체텍스트·키보드 내비) 표기, 오류 시 사용자 안내(대체 페이지) 제공; Don't - 오류 방치·불명확한 안내로 신뢰 손상 금지 + D) 오늘의 한 줄: 최종 URL이 503 에러로 노출되어 우선 서버·리디렉션 정상화가 시급함."
       ],
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-12T02:41:29.236236+00:00",
       "notion_url": "https://app.notion.com/p/43369790c14381bbaaa8df47201d1b13",
       "source": "notion",
@@ -412,7 +411,7 @@
       "website_reachable": false,
       "thumbnail_status": "failed",
       "thumbnail_error": "HTTP 403",
-      "thumbnail_attempted_at": "2026-12-12T02:41:29.236236+00:00"
+      "thumbnail_attempted_at": "2026-12-15T06:54:34.725049+00:00"
     },
     {
       "str_no": "28284",
@@ -455,7 +454,7 @@
       "website_reachable": true,
       "thumbnail_status": "failed",
       "thumbnail_error": "first viewport is visually empty",
-      "thumbnail_attempted_at": "2026-12-12T02:41:29.236236+00:00"
+      "thumbnail_attempted_at": "2026-12-15T06:54:34.725049+00:00"
     },
     {
       "str_no": "28913",
@@ -11545,6 +11544,13 @@
   ],
   "run_history": [
     {
+      "generated_at": "2026-12-15T15:54:34.494436+09:00",
+      "mode": "live",
+      "status": "partial",
+      "new_count": 0,
+      "failure_count": 7
+    },
+    {
       "generated_at": "2026-12-12T11:41:29.169700+09:00",
       "mode": "live",
       "status": "partial",
@@ -12311,6 +12317,24 @@
   "failures": [
     {
       "text": "자동 등록 실패 — 진흥기업\n사이트명: 진흥기업\n등록일: 2026-12-11\nGDWEB str_no: 29086\nGDWEB URL: www.gdweb.co.kr/sub/view.asp?str_no=29086\n실사이트 URL: www.chinhung.co.kr/\n제작사: 미등록\n표현방법: 건물/빌딩\n디자인 컨셉: 안정적\n주색상: BLUE, WHITE\n처리 상태: 자동 등록 실패\n실패 사유: 6줄 분석 실패: OpenAI HTTP 404"
+    },
+    {
+      "text": "자동 등록 실패 — 아이코어\n사이트명: 아이코어\n등록일: 2026-12-14\nGDWEB str_no: 28951\nGDWEB URL: www.gdweb.co.kr/sub/view.asp?str_no=28951\n실사이트 URL: icorecorp.com/\n제작사: 매스티지\n표현방법: 모션그래픽, 타이포, 콘텐츠\n디자인 컨셉: 신비적인, 모던한, 깔끔한\n주색상: 기타\n처리 상태: 자동 등록 실패\n실패 사유: 6줄 분석 실패: OpenAI HTTP 404"
+    },
+    {
+      "text": "자동 등록 실패 — 넥슨 손자국메달 캠페인\n사이트명: 넥슨 손자국메달 캠페인\n등록일: 2026-12-14\nGDWEB str_no: 28977\nGDWEB URL: www.gdweb.co.kr/sub/view.asp?str_no=28977\n실사이트 URL: handmedal.com\n제작사: 로우웨이브\n표현방법: 3D, 모션그래픽, 사진, 영상\n디자인 컨셉: 고급스러운, 서정적인\n주색상: 기타, IVORY, YELLOW\n처리 상태: 자동 등록 실패\n실패 사유: 6줄 분석 실패: OpenAI HTTP 404"
+    },
+    {
+      "text": "자동 등록 실패 — 서울아산샘유외\n사이트명: 서울아산샘유외\n등록일: 2026-12-14\nGDWEB str_no: 29002\nGDWEB URL: www.gdweb.co.kr/sub/view.asp?str_no=29002\n실사이트 URL: asansaemu.com/\n제작사: 넥스미디어\n표현방법: 사진, 영상, 타이포\n디자인 컨셉: 안정적, 모던한, 깔끔한, 신뢰적인\n주색상: GREEN, PINK, WHITE\n처리 상태: 자동 등록 실패\n실패 사유: 6줄 분석 실패: OpenAI HTTP 404"
+    },
+    {
+      "text": "자동 등록 실패 — 뮤자인\n사이트명: 뮤자인\n등록일: 2026-12-14\nGDWEB str_no: 29083\nGDWEB URL: www.gdweb.co.kr/sub/view.asp?str_no=29083\n실사이트 URL: musign.net\n제작사: 뮤자인\n표현방법: 3D, 모션그래픽, 영상, 타이포\n디자인 컨셉: 역동적인, 화려한, 강렬한\n주색상: BLACK, SILVER, WHITE\n처리 상태: 자동 등록 실패\n실패 사유: 6줄 분석 실패: OpenAI HTTP 404"
+    },
+    {
+      "text": "자동 등록 실패 — CJ그룹\n사이트명: CJ그룹\n등록일: 2026-12-14\nGDWEB str_no: 29095\nGDWEB URL: www.gdweb.co.kr/sub/view.asp?str_no=29095\n실사이트 URL: www.cj.net/\n제작사: 미등록\n표현방법: 사진, 콘텐츠\n디자인 컨셉: 모던한\n주색상: GRAY\n처리 상태: 자동 등록 실패\n실패 사유: 6줄 분석 실패: OpenAI HTTP 404"
+    },
+    {
+      "text": "자동 등록 실패 — 포스코홀딩스\n사이트명: 포스코홀딩스\n등록일: 2026-12-14\nGDWEB str_no: 29096\nGDWEB URL: www.gdweb.co.kr/sub/view.asp?str_no=29096\n실사이트 URL: www.posco-inc.com/\n제작사: 미등록\n표현방법: 사진, 영상\n디자인 컨셉: 모던한\n주색상: GRAY\n처리 상태: 자동 등록 실패\n실패 사유: 6줄 분석 실패: OpenAI HTTP 404"
     }
   ]
 }
