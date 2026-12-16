@@ -1,11 +1,83 @@
 {
-  "generated_at": "2026-12-15T21:55:57.735739+09:00",
+  "generated_at": "2026-12-16T13:29:20.565727+09:00",
   "mode": "live",
   "status": "success",
-  "new_count": 7,
+  "new_count": 2,
   "failure_count": 0,
-  "total_count": 273,
+  "total_count": 275,
   "items": [
+    {
+      "str_no": "29130",
+      "site_name": "쬬르디",
+      "registered_date": "2026-12-16",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29130",
+      "live_url": "https://b.kakao.com/views/jjordytown",
+      "domain": "b.kakao.com",
+      "agency": "뉴타입 이미지웍스",
+      "methods": [
+        "일러스트"
+      ],
+      "concepts": [
+        "재미있는"
+      ],
+      "website_reachable": true,
+      "lines": [
+        "1) 쬬르디 / 2026-12-16 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29130 / 실사이트: https://b.kakao.com/views/jjordytown",
+        "2) 목적: 나와 닮은 쬬르디 만들기와 입주 신청 및 혜택 안내; 대상: 확인 불가; 확인된 IA: 입주 혜택·입주민 센터, 입주 신청·문의 CTA.",
+        "3) 일러스트와 재미있는 콘셉트, 혜택 중심 소개, 입주 신청 CTA 및 새 창 문의 링크가 확인됨.",
+        "4) 무료 이모티콘과 제휴 혜택을 소개하고 입주 신청과 문의 경로를 명시함.",
+        "5) 입주 신청 조건과 혜택 제공 방식을 신청 전 확인할 수 있도록 안내하고, 문의 링크의 새 창 동작을 유지·명시할 것을 제안함.",
+        "6) 기술/플러그인 키워드: 적용 기술·플러그인 확인 불가, 일러스트·새 창 링크 확인 + A) 메인 IA 퀵액션 재배치: 입주 신청·입주 혜택·입주민 센터를 우선 배치 제안 + B) 전환/체류/탐색 KPI: 신청 완료율·혜택 안내 체류시간·메뉴 클릭률 측정 제안 + C) 공공기관 Do/Don't: Do 신청 조건과 새 창 동작을 명확히 안내; Don't 혜택 조건을 숨기거나 장식만으로 정보를 전달 + D) 오늘의 한 줄: 혜택 확인부터 신청까지의 경로를 명확하게 연결한다."
+      ],
+      "thumbnail_url": "thumbnails/29130.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-16T04:29:20.658607+00:00"
+    },
+    {
+      "str_no": "28365",
+      "site_name": "웅진씽크빅",
+      "registered_date": "2026-12-16",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=28365",
+      "live_url": "https://www.wjthinkbig.com/",
+      "domain": "wjthinkbig.com",
+      "targets": [
+        "초등학생",
+        "학부모"
+      ],
+      "technologies": [
+        "Google Tag Manager",
+        "jQuery",
+        "Swiper"
+      ],
+      "lines": [
+        "1) 웅진씽크빅 / 2026-12-16 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=28365 / 실사이트: https://www.wjthinkbig.com/",
+        "2) 초등학생과 학부모를 대상으로 맞춤형 학습·독서 콘텐츠를 안내하며, 브랜드·제품·서비스·이벤트·센터찾기 중심의 메뉴를 제공한다.",
+        "3) 제품 탐색, 무료체험·상담 신청, 1:1 문의를 연결하는 전환형 CTA가 확인되며, 실제 화면 배치와 이용 흐름은 확인 불가하다.",
+        "4) 학습과 도서·전집을 구분해 탐색할 수 있고, 체험·상담과 센터찾기 등 다음 행동을 선택할 수 있다.",
+        "5) 초등학생·학부모별 주요 경로를 명확히 하고 체험신청과 센터찾기의 접근성을 높일 것을 권장한다. 현재 노출 우선순위는 확인 불가하다.",
+        "6) 기술/플러그인 키워드: Google Tag Manager, jQuery, Swiper + A) 메인 IA에 체험·상담 신청과 센터찾기 퀵액션을 우선 배치 검토 + B) 신청 전환율, 평균 체류시간, 주요 메뉴·센터찾기 클릭률을 KPI로 설정 + C) 공공기관 Do: 접근성과 개인정보 수집 최소화 준수 / Don't: 과도한 정보 요구와 모호한 버튼명 사용 + D) 오늘의 한 줄: 핵심 대상이 원하는 서비스를 빠르게 찾고 신청하도록 경로를 단순화한다."
+      ],
+      "notion_url": "https://app.notion.com/p/43869790c143816ab640d5d740258c7c",
+      "source": "notion",
+      "agency": "미등록",
+      "methods": [
+        "콘텐츠"
+      ],
+      "concepts": [
+        "안정적"
+      ],
+      "evidence": [
+        "Google Tag Manager: HTML에서 'googletagmanager.com/gtm.js' 확인",
+        "jQuery: HTML에서 'jquery-' 확인",
+        "Swiper: HTML에서 'swiper-bundle' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/28365.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-16T04:29:20.658607+00:00"
+    },
     {
       "str_no": "29096",
       "site_name": "포스코홀딩스",
@@ -40,7 +112,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/29096.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-15T12:55:57.823695+00:00"
     },
     {
@@ -82,7 +153,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/29095.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-15T12:55:57.823695+00:00"
     },
     {
@@ -133,7 +203,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/29083.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-15T12:55:57.823695+00:00"
     },
     {
@@ -180,7 +249,6 @@
       "website_reachable": false,
       "thumbnail_url": "thumbnails/29002.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-15T12:55:57.823695+00:00"
     },
     {
@@ -232,7 +300,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/28977.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-15T12:55:57.823695+00:00"
     },
     {
@@ -282,7 +349,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/28951.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-15T12:55:57.823695+00:00"
     },
     {
@@ -326,7 +392,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/29086.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-15T12:55:57.823695+00:00"
     },
     {
@@ -11750,6 +11815,7 @@
   ],
   "preview_items": [],
   "available_dates": [
+    "2026-12-16",
     "2026-12-14",
     "2026-12-11",
     "2026-12-10",
@@ -11867,6 +11933,13 @@
     "2026-03-03"
   ],
   "run_history": [
+    {
+      "generated_at": "2026-12-16T13:29:20.565727+09:00",
+      "mode": "live",
+      "status": "success",
+      "new_count": 2,
+      "failure_count": 0
+    },
     {
       "generated_at": "2026-12-15T21:55:57.735739+09:00",
       "mode": "live",
