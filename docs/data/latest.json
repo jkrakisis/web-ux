@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T13:29:20.565727+09:00",
+  "generated_at": "2026-12-17T04:33:05.532762+09:00",
   "mode": "live",
-  "status": "success",
-  "new_count": 2,
+  "status": "no_new",
+  "new_count": 0,
   "failure_count": 0,
   "total_count": 275,
   "items": [
@@ -31,8 +31,9 @@
       ],
       "thumbnail_url": "thumbnails/29130.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
-      "thumbnail_attempted_at": "2026-12-16T04:29:20.658607+00:00"
+      "thumbnail_attempted_at": "2026-12-16T04:29:20.658607+00:00",
+      "notion_url": "https://app.notion.com/p/43869790c14381cd981ada2d265aa9d7",
+      "source": "notion"
     },
     {
       "str_no": "28365",
@@ -75,7 +76,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/28365.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-16T04:29:20.658607+00:00"
     },
     {
@@ -11933,6 +11933,13 @@
     "2026-03-03"
   ],
   "run_history": [
+    {
+      "generated_at": "2026-12-17T04:33:05.532762+09:00",
+      "mode": "live",
+      "status": "no_new",
+      "new_count": 0,
+      "failure_count": 0
+    },
     {
       "generated_at": "2026-12-16T13:29:20.565727+09:00",
       "mode": "live",
