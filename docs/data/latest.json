@@ -1,11 +1,241 @@
 {
-  "generated_at": "2026-12-17T04:33:05.532762+09:00",
+  "generated_at": "2026-12-18T00:59:01.759942+09:00",
   "mode": "live",
-  "status": "no_new",
-  "new_count": 0,
+  "status": "success",
+  "new_count": 5,
   "failure_count": 0,
-  "total_count": 275,
+  "total_count": 280,
   "items": [
+    {
+      "str_no": "29099",
+      "site_name": "더힐피부과 신사",
+      "registered_date": "2026-12-18",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29099",
+      "live_url": "https://www.thehealskin.co.kr/",
+      "domain": "thehealskin.co.kr",
+      "targets": [
+        "여성",
+        "20-30대",
+        "30-40대",
+        "40대 이후"
+      ],
+      "technologies": [
+        "React",
+        "Next.js"
+      ],
+      "lines": [
+        "1) 더힐피부과 신사 / 2026-12-18 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29099 / 실사이트: https://www.thehealskin.co.kr/",
+        "2) 신사본점의 진료 분야·의료진·방문 정보를 안내하는 피부과 사이트이며, GDWEB 등록 대상은 여성 및 20대부터 40대 이후까지이다. 주요 IA는 병원 소개, 시술 분야, 피부질환 치료, 진료·방문 안내로 구성된다.",
+        "3) 한국어·영어·일본어·중국어 메뉴와 번호가 붙은 분야별 메뉴를 제공하며, 피부과 전문의·카카오톡 상담/예약·상담 신청을 주요 행동 유도로 사용한다. GDWEB에는 3D·모션그래픽·인물 활용이 등록되어 있으나 실제 구현 방식은 확인 불가하다.",
+        "4) 리프팅·볼륨·스킨부스터 등 진료 분야와 의료진·장비·방문 정보를 구분하고, 상담 및 예약 진입점을 제시한다.",
+        "5) 카카오톡 상담/예약의 중복 표기를 통일하고, 진료안내·오시는 길과 상담/예약을 쉽게 찾도록 배치할 것을 권장한다. 실제 접근성 및 사용성 수준은 확인 불가하다.",
+        "6) 기술/플러그인 키워드: React, Next.js, 플러그인 확인 불가 + A) 메인 IA에서 상담/예약·의료진·진료안내/오시는 길을 퀵액션으로 재배치 권장 + B) 상담/예약 전환율, 주요 페이지 체류시간, 진료안내 도달률을 KPI로 설정하고 측정 권장 + C) 공공기관 Do: 핵심 정보와 접근성을 우선한다; Don't: 장식적 효과로 정보 탐색을 방해하지 않는다 + D) 오늘의 한 줄: 진료 정보 탐색에서 상담까지의 경로를 명확히 한다."
+      ],
+      "notion_url": "https://app.notion.com/p/43969790c14381cd9e87d9b9b08956a9",
+      "source": "notion",
+      "agency": "와커스",
+      "methods": [
+        "3D",
+        "모션그래픽",
+        "인물/사람"
+      ],
+      "concepts": [
+        "역동적인",
+        "재미있는",
+        "화려한"
+      ],
+      "colors": [
+        "BROWN",
+        "ORANGE"
+      ],
+      "evidence": [
+        "React: HTML에서 '_next/static' 확인",
+        "Next.js: HTML에서 '/_next/' 확인",
+        "응답 헤더 x-powered-by=Next.js"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/29099.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-17T15:59:01.863846+00:00"
+    },
+    {
+      "str_no": "29157",
+      "site_name": "코웨이 환경분석센터",
+      "registered_date": "2026-12-17",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29157",
+      "live_url": "https://enviana.coway.com/kr",
+      "domain": "enviana.coway.com",
+      "technologies": [
+        "Google Analytics",
+        "jQuery",
+        "GSAP",
+        "Swiper"
+      ],
+      "lines": [
+        "1) 코웨이 환경분석센터 / 2026-12-17 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29157 / 실사이트: https://enviana.coway.com/kr",
+        "2) 목적은 수질 분석·제품 안전성·물맛 품질 연구의 신뢰 기준을 소개하는 것이며, 주요 대상은 확인 불가. 정보구조는 센터소개·R&D·시험분석·고객지원으로 구성됨.",
+        "3) 시험분석과 고객지원에 하위 메뉴를 배치하고 ‘더보기’ CTA를 사용함. GDWEB 등록 정보에는 사진·영상 활용과 ‘안정적’ 콘셉트가 기재됨.",
+        "4) 연구 분야와 시험분석 정보를 구분하고, 인정기관 현황·자주 찾는 질문·자료실을 제공해 신뢰 정보와 지원 콘텐츠를 탐색할 수 있음.",
+        "5) ‘더보기’에 목적지를 드러내는 문구를 적용하고 시험안내·수질검사·자주 찾는 질문의 접근성을 점검할 필요가 있음. 실제 이용 성과와 시각적 배치는 확인 불가.",
+        "6) 기술/플러그인 키워드: Google Analytics, jQuery, GSAP ScrollTrigger, Swiper + A) 메인 IA에 시험안내·수질검사·자주 찾는 질문 퀵액션 재배치 검토 + B) 수질검사 페이지 진입 전환율·평균 체류시간·주요 메뉴 클릭률 측정 검토 + C) 공공기관 Do: 서비스명과 목적을 명확히 표시; Don't: 의미가 불분명한 ‘더보기’만으로 핵심 업무 연결 + D) 오늘의 한 줄: 핵심 시험정보로 가는 경로를 명확하게 만든다."
+      ],
+      "notion_url": "https://app.notion.com/p/43969790c143817fad50e6ef535afc51",
+      "source": "notion",
+      "agency": "이지미디어",
+      "methods": [
+        "사진",
+        "영상"
+      ],
+      "concepts": [
+        "안정적"
+      ],
+      "evidence": [
+        "Google Analytics: HTML에서 'googletagmanager.com/gtag' 확인",
+        "jQuery: HTML에서 'jquery.min.js' 확인",
+        "GSAP: HTML에서 'scrolltrigger' 확인",
+        "Swiper: HTML에서 'swiper-bundle' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/29157.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-17T15:59:01.863846+00:00"
+    },
+    {
+      "str_no": "29156",
+      "site_name": "하나자산운용",
+      "registered_date": "2026-12-17",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29156",
+      "live_url": "https://www.hanaam.com/",
+      "domain": "hanaam.com",
+      "targets": [
+        "30-40대",
+        "40대 이후"
+      ],
+      "lines": [
+        "1) 하나자산운용 / 2026-12-17 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29156 / 실사이트: https://www.hanaam.com/",
+        "2) 하나자산운용 사이트로 등록되어 있으며 주요 대상은 30~40대와 40대 이후로 제시됨; 상세 목적과 IA는 실사이트 접근 실패로 확인 불가.",
+        "3) 메뉴·CTA·화면 구성 등 UX 패턴은 제공된 근거로 확인 불가.",
+        "4) 안정적·신뢰적인 콘셉트와 GREEN 색상이 제시되었으며 WINNER PRIZE 수상 이력이 등록됨; 실제 구현 품질은 확인 불가.",
+        "5) 실사이트 접근 실패(SSLError)의 원인을 점검하고, 접근 복구 후 정보 구조·주요 행동 경로·접근성을 검증할 필요가 있음.",
+        "6) 기술/플러그인 키워드: SSL/TLS 연결 점검, 웹 접근성 점검; 적용 기술·플러그인 확인 불가 + A) 메인 IA 퀵액션 재배치: 실제 메뉴와 이용자 과업을 확인한 뒤 우선순위 조정 + B) 전환/체류/탐색 KPI: 주요 행동 완료율·체류시간·메뉴 이용률 정의; 현재 수치 확인 불가 + C) 공공기관 Do/Don't: Do 명확한 용어와 접근성 준수; Don't 검증되지 않은 신뢰성·성과 표현 사용 + D) 오늘의 한 줄: 연결 문제를 먼저 확인하고 실제 화면 근거를 확보한다."
+      ],
+      "notion_url": "https://app.notion.com/p/43969790c14381559a5bee9fb6b6b00e",
+      "source": "notion",
+      "agency": "더크림유니언",
+      "concepts": [
+        "안정적",
+        "신뢰적인"
+      ],
+      "colors": [
+        "GREEN"
+      ],
+      "website_reachable": false,
+      "thumbnail_status": "failed",
+      "thumbnail_error": "HTTP 417",
+      "thumbnail_attempted_at": "2026-12-17T15:59:01.863846+00:00"
+    },
+    {
+      "str_no": "29155",
+      "site_name": "나비엔 하우스",
+      "registered_date": "2026-12-17",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29155",
+      "live_url": "https://www.navienhouse.com/",
+      "domain": "navienhouse.com",
+      "targets": [
+        "30-40대",
+        "40대 이후"
+      ],
+      "technologies": [
+        "Google Analytics",
+        "Google Tag Manager",
+        "React",
+        "Next.js"
+      ],
+      "lines": [
+        "1) 나비엔 하우스 / 2026-12-17 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29155 / 실사이트: https://www.navienhouse.com/",
+        "2) 경동나비엔 공식 쇼핑몰로 제품 구매·구독·고객지원을 제공하며, GDWEB 등록 대상은 30~40대와 40대 이후다. 주요 메뉴는 구독, 솔루션/패키지, 구매상담, 고객지원, 이벤트, 스토리 등이다.",
+        "3) 콘텐츠 중심 분류와 구매상담 CTA가 확인된다. 실제 화면 배치와 사용자 흐름은 확인 불가다.",
+        "4) 구매상담과 고객지원이 메뉴에 명시되어 있으며, 제품 구매부터 구독·케어까지 제공 서비스가 소개되어 있다.",
+        "5) 메인 화면의 정보 위계와 퀵액션 배치는 확인 불가다. 주요 서비스 진입점의 우선순위를 사용자 과업 기준으로 검토할 필요가 있다.",
+        "6) 기술/플러그인 키워드: Google Analytics, Google Tag Manager, React, Next.js; 플러그인 확인 불가 + A) 메인 IA에 구매상담·구독·고객지원 퀵액션 재배치 검토 + B) 구매상담 전환율·체류시간·주요 메뉴 클릭률 측정 제안 + C) 공공기관 Do: 핵심 민원과 지원 경로를 명확히 제시; Don't: 홍보 메뉴를 필수 업무보다 우선 배치 + D) 오늘의 한 줄: 핵심 과업을 메인에서 바로 찾을 수 있도록 구성"
+      ],
+      "notion_url": "https://app.notion.com/p/43969790c14381a1af2ad9ca5dec3742",
+      "source": "notion",
+      "agency": "퓨즈",
+      "methods": [
+        "콘텐츠"
+      ],
+      "concepts": [
+        "안정적"
+      ],
+      "colors": [
+        "WHITE"
+      ],
+      "evidence": [
+        "Google Analytics: HTML에서 'googletagmanager.com/gtag' 확인",
+        "Google Tag Manager: HTML에서 'googletagmanager.com/gtm.js' 확인",
+        "React: HTML에서 '_next/static' 확인",
+        "Next.js: HTML에서 '/_next/' 확인",
+        "응답 헤더 x-powered-by=Next.js"
+      ],
+      "website_reachable": true,
+      "thumbnail_status": "failed",
+      "thumbnail_error": "HTTP 403",
+      "thumbnail_attempted_at": "2026-12-17T15:59:01.863846+00:00"
+    },
+    {
+      "str_no": "29084",
+      "site_name": "성균관대학교 GSB",
+      "registered_date": "2026-12-17",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29084",
+      "live_url": "https://kr-gsb.skku.edu/",
+      "domain": "kr-gsb.skku.edu",
+      "targets": [
+        "대학생",
+        "20-30대"
+      ],
+      "technologies": [
+        "Google Tag Manager",
+        "jQuery",
+        "Swiper"
+      ],
+      "lines": [
+        "1) 성균관대학교 GSB / 2026-12-17 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29084 / 실사이트: https://kr-gsb.skku.edu/",
+        "2) 성균관대학교 경영전문대학원의 MBA 과정 안내와 지원 유도가 목적이며, GDWEB 등록 대상은 대학생·20~30대다. 주요 IA는 Academic Programs 아래 과정별 Admissions·Financial Aid·Academic Experience·Career Service 등으로 구성된다.",
+        "3) Apply Now·Apply·Contact Us 전환 버튼과 메뉴·본문·푸터 바로가기 링크가 확인된다. GDWEB에는 사진·타이포와 깔끔한 콘셉트가 등록돼 있으나 실제 화면 구성은 확인 불가다.",
+        "4) Full-Time·Professional·Executive·AI MBA 등 과정 구분이 명시돼 있고, 지원·문의 CTA와 영역 바로가기 링크가 제공된다.",
+        "5) 과정 선택부터 지원까지의 경로를 메인에서 빠르게 찾을 수 있도록 과정 비교·입학 안내·문의 동선의 우선순위 점검을 권장한다. 실제 배치와 이용상 불편 여부는 확인 불가다.",
+        "6) 기술/플러그인 키워드: Google Tag Manager, jQuery, Swiper(HTML 근거) + A) 메인 IA에 과정 안내·입학 안내·문의 퀵액션 우선 배치 검토 + B) 전환은 지원 CTA 클릭, 체류는 페이지 체류시간, 탐색은 과정별 이동을 KPI로 정의하고 측정 설정 확인 + C) 공공기관 Do: 바로가기와 키보드 접근성 점검, Don't: 동의 없이 개인정보 수집·추적하지 않기 + D) 오늘의 한 줄: 과정 탐색에서 지원까지의 경로를 짧고 명확하게 연결한다."
+      ],
+      "notion_url": "https://app.notion.com/p/GSB-43969790c1438138bc4fd1721b29d4ed",
+      "source": "notion",
+      "agency": "스케치북",
+      "methods": [
+        "사진",
+        "타이포"
+      ],
+      "concepts": [
+        "한국적,동양적인",
+        "깔끔한"
+      ],
+      "colors": [
+        "BLACK",
+        "BLUE",
+        "GREEN"
+      ],
+      "evidence": [
+        "Google Tag Manager: HTML에서 'googletagmanager.com/gtm.js' 확인",
+        "jQuery: HTML에서 'jquery.min.js' 확인",
+        "Swiper: HTML에서 'swiper-bundle' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/29084.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-17T15:59:01.863846+00:00"
+    },
     {
       "str_no": "29130",
       "site_name": "쬬르디",
@@ -11815,6 +12045,8 @@
   ],
   "preview_items": [],
   "available_dates": [
+    "2026-12-18",
+    "2026-12-17",
     "2026-12-16",
     "2026-12-14",
     "2026-12-11",
@@ -11933,6 +12165,13 @@
     "2026-03-03"
   ],
   "run_history": [
+    {
+      "generated_at": "2026-12-18T00:59:01.759942+09:00",
+      "mode": "live",
+      "status": "success",
+      "new_count": 5,
+      "failure_count": 0
+    },
     {
       "generated_at": "2026-12-17T04:33:05.532762+09:00",
       "mode": "live",
