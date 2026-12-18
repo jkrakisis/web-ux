@@ -1,11 +1,192 @@
 {
-  "generated_at": "2026-12-18T00:59:01.759942+09:00",
+  "generated_at": "2026-12-19T00:54:42.952989+09:00",
   "mode": "live",
   "status": "success",
   "new_count": 5,
   "failure_count": 0,
-  "total_count": 280,
+  "total_count": 285,
   "items": [
+    {
+      "str_no": "29170",
+      "site_name": "네이버 웨일",
+      "registered_date": "2026-12-18",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29170",
+      "live_url": "https://whale.naver.com/ko/",
+      "domain": "whale.naver.com",
+      "technologies": [
+        "Google Tag Manager",
+        "Express"
+      ],
+      "lines": [
+        "1) 네이버 웨일 / 2026-12-18 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29170 / 실사이트: https://whale.naver.com/ko/",
+        "2) 목적: 웨일 브라우저와 주요 기능 소개; 대상: 브라우저 이용자(세부 타깃 확인 불가); 메뉴·정보구조: 확인 불가.",
+        "3) 페이지 설명에 웨일 AI, 사이드바, 듀얼 탭, 웨일온이 제시됨; 실제 화면 구성과 CTA 패턴은 확인 불가.",
+        "4) AI, 화면 분할, 화상회의 등 브라우저의 주요 기능을 한 문장에 제시함.",
+        "5) 메뉴와 CTA의 노출 위치·명칭을 확인하고, 주요 기능 탐색과 다운로드 경로의 명확성을 점검할 필요가 있음.",
+        "6) 기술/플러그인 키워드: Google Tag Manager, Express(플러그인 확인 불가) + A) 메인 IA 확인 후 다운로드와 주요 기능 퀵액션을 재배치 검토 + B) 다운로드 전환율·체류시간·기능별 탐색률 측정, 현재 수치 확인 불가 + C) 공공기관 Do: 접근성과 개인정보 보호를 우선 적용; Don't: 필수 정보 접근을 특정 기능에만 의존 + D) 오늘의 한 줄: 기능 소개에서 핵심 행동으로 이어지는 경로를 점검한다."
+      ],
+      "notion_url": "https://app.notion.com/p/43a69790c1438137a09fc8de18940211",
+      "source": "notion",
+      "agency": "미등록",
+      "methods": [
+        "콘텐츠"
+      ],
+      "colors": [
+        "BLUE"
+      ],
+      "evidence": [
+        "Google Tag Manager: HTML에서 'googletagmanager.com/gtm.js' 확인",
+        "응답 헤더 x-powered-by=Express"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/29170.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-18T15:54:43.057877+00:00"
+    },
+    {
+      "str_no": "29136",
+      "site_name": "라피엘한의원",
+      "registered_date": "2026-12-18",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29136",
+      "live_url": "https://lapiel.co.kr/",
+      "domain": "lapiel.co.kr",
+      "targets": [
+        "여성",
+        "학부모",
+        "20-30대"
+      ],
+      "technologies": [
+        "Google Analytics",
+        "GSAP"
+      ],
+      "lines": [
+        "1) 라피엘한의원 / 2026-12-18 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29136 / 실사이트: https://lapiel.co.kr/",
+        "2) 목적: 한의원 진료·의료진·진료시간 안내 및 예약 유도; 대상: 여성·학부모·20~30대(GDWEB 등록 기준); IA: 통증·성장·피부·한약·자율신경·병원 소개와 세부 진료 메뉴.",
+        "3) 진료 분야별 메뉴와 네이버 예약·빠른 상담·회원가입 CTA를 제공하며, GDWEB에는 사진·영상 활용으로 등록되어 있음; 실제 배치와 인터랙션은 확인 불가.",
+        "4) 진료 분야와 세부 프로그램 명칭이 구체적이고, 예약·상담 경로가 메뉴와 CTA에 명시되어 있음.",
+        "5) 예약·상담 CTA의 명칭과 우선순위를 정리하고, 주요 진료 분야에서 진료시간·위치·예약 정보로 이어지는 경로를 점검할 것; 실제 이용 성과와 접근성 수준은 확인 불가.",
+        "6) 기술/플러그인 키워드: Google Analytics, GSAP(HTML 확인) + A) 메인 IA에서 진료 분야와 예약·상담 퀵액션을 우선 배치하는 방안 검토 + B) 전환: 예약·상담 클릭률, 체류: 평균 참여 시간, 탐색: 진료 메뉴 클릭률 측정 설계; 현재 이벤트 설정은 확인 불가 + C) 공공기관 Do: 핵심 업무·접근성 우선, Don't: 예약 중심 구조를 공공서비스에 그대로 적용하지 않기 + D) 오늘의 한 줄: 핵심 정보에서 원하는 행동까지의 경로를 짧고 명확하게 정리한다."
+      ],
+      "notion_url": "https://app.notion.com/p/43a69790c14381c4b446f51ac3c194f1",
+      "source": "notion",
+      "agency": "오월의나무 컴퍼니",
+      "methods": [
+        "사진",
+        "영상"
+      ],
+      "concepts": [
+        "여성적인",
+        "클래식한"
+      ],
+      "colors": [
+        "RED"
+      ],
+      "evidence": [
+        "Google Analytics: HTML에서 'googletagmanager.com/gtag' 확인",
+        "GSAP: HTML에서 'gsap.min.js' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/29136.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-18T15:54:43.057877+00:00"
+    },
+    {
+      "str_no": "29135",
+      "site_name": "오월의나무컴퍼니",
+      "registered_date": "2026-12-18",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29135",
+      "live_url": "https://www.5tree.co.kr/",
+      "domain": "5tree.co.kr",
+      "targets": [
+        "여성",
+        "남성",
+        "30-40대"
+      ],
+      "technologies": [
+        "Google Analytics"
+      ],
+      "lines": [
+        "1) 오월의나무컴퍼니 / 2026-12-18 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29135 / 실사이트: https://www.5tree.co.kr/",
+        "2) 병원 브랜딩·홈페이지 제작·검색·SNS·AI 검색 마케팅의 서비스 소개와 문의 유도가 목적이다. 주요 대상은 병원 마케팅 수요자이며, GDWEB 등록 타깃은 30~40대 여성·남성이다. IA는 ABOUT·SERVICE·WORK·PEOPLE·INSIGHT 중심으로 구성된다.",
+        "3) 서비스별 메뉴와 프로젝트·포트폴리오·블로그 탐색 경로를 제공하며, AI 검색 진단·프로젝트·상담 문의 등 목적별 CTA를 사용한다. CTA의 실제 배치와 시각적 표현은 확인 불가하다.",
+        "4) 병원 마케팅 전문 분야와 서비스 범위를 제목·설명에서 명확히 제시하고, SEO·GEO 등 세부 서비스와 포트폴리오를 연결할 수 있는 메뉴를 제공한다.",
+        "5) 문의·진단 CTA의 명칭과 목적을 비교해 이용자가 선택하기 쉽게 정리하고, 서비스에서 관련 사례와 문의로 이어지는 경로 및 접근성을 점검할 필요가 있다.",
+        "6) 기술/플러그인 키워드: Google Analytics 태그 확인, SEO·GEO, 플러그인 확인 불가 + A) 메인 IA에서 서비스·사례·인사이트를 구분하고 진단·상담 퀵액션 재배치 검토 + B) 문의 전환율, 주요 페이지 체류시간, 서비스→사례 탐색률을 KPI로 정의하고 측정 설정 확인 + C) 공공기관 Do: 서비스 목적과 다음 단계를 명확히 안내하고 접근성 점검 / Don't: 과도한 모션이나 불명확한 영문 CTA에만 의존 + D) 오늘의 한 줄: 서비스 탐색에서 진단·문의까지의 경로를 명확히 하자."
+      ],
+      "notion_url": "https://app.notion.com/p/43a69790c14381ae8f02ca24f102fe9a",
+      "source": "notion",
+      "agency": "오월의나무 컴퍼니",
+      "methods": [
+        "3D",
+        "모션그래픽",
+        "사진"
+      ],
+      "concepts": [
+        "고급스러운",
+        "역동적인",
+        "첨단적인"
+      ],
+      "colors": [
+        "BLACK"
+      ],
+      "evidence": [
+        "Google Analytics: HTML에서 'googletagmanager.com/gtag' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/29135.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-18T15:54:43.057877+00:00"
+    },
+    {
+      "str_no": "29132",
+      "site_name": "GT AI",
+      "registered_date": "2026-12-18",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29132",
+      "live_url": "https://gtai.co.kr/",
+      "domain": "gtai.co.kr",
+      "targets": [
+        "기업"
+      ],
+      "technologies": [
+        "jQuery"
+      ],
+      "lines": [
+        "1) GT AI / 2026-12-18 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29132 / 실사이트: https://gtai.co.kr/",
+        "2) 기업 고객을 대상으로 AI 휴머노이드 로봇의 렌탈·공연·전시행사 및 구매·운영 솔루션을 소개하며, ABOUT US·PRODUCTS·PACKAGE·PORTFOLIO·NEWS·CONTACT US로 정보를 구성함.",
+        "3) 주 메뉴와 별도 MENU, 견적 문의·공연·이벤트 문의·상담 신청 등 목적별 상담 CTA를 제공함. 실제 배치와 작동 방식은 확인 불가.",
+        "4) 제품·패키지·포트폴리오·문의 메뉴로 탐색 경로를 구분하고, 행사 문의와 구매·도입 상담을 나누어 선택지를 제시함.",
+        "5) 유사한 상담 CTA의 명칭을 정리하고 렌탈·행사·구매 목적별 문의 경로를 명확히 구분할 것을 권장함. 실제 이용 성과와 접근성 수준은 확인 불가.",
+        "6) 기술/플러그인 키워드: jQuery 확인, 기타 기술·플러그인 확인 불가 + A) 메인 IA 퀵액션을 렌탈·행사 문의, 제품·구매 상담, 포트폴리오 순으로 재배치 검토 + B) 문의 전환율, 주요 페이지 체류시간, 제품·포트폴리오 탐색률 측정 + C) 공공기관 Do: 명확한 메뉴명과 키보드 접근성 확보, Don't: 장식적 영상이나 모호한 CTA에 핵심 정보 의존 + D) 오늘의 한 줄: 고객 목적별 문의 경로를 먼저 명확히 하자."
+      ],
+      "notion_url": "https://app.notion.com/p/GT-AI-43a69790c143816bb76feb2a976562b7",
+      "source": "notion",
+      "agency": "그루브웹",
+      "methods": [
+        "사진",
+        "영상",
+        "제품"
+      ],
+      "concepts": [
+        "역동적인",
+        "첨단적인",
+        "모던한"
+      ],
+      "colors": [
+        "BLACK",
+        "ORANGE"
+      ],
+      "evidence": [
+        "jQuery: HTML에서 'jquery-' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/29132.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-18T15:54:43.057877+00:00"
+    },
     {
       "str_no": "29099",
       "site_name": "더힐피부과 신사",
@@ -56,8 +237,67 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/29099.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-17T15:59:01.863846+00:00"
+    },
+    {
+      "str_no": "29094",
+      "site_name": "위플로",
+      "registered_date": "2026-12-18",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29094",
+      "live_url": "https://weflo.ai",
+      "domain": "weflo.ai",
+      "targets": [
+        "20-30대",
+        "30-40대",
+        "40대 이후",
+        "기업"
+      ],
+      "technologies": [
+        "Google Analytics",
+        "GSAP",
+        "Swiper",
+        "WordPress"
+      ],
+      "lines": [
+        "1) 위플로 / 2026-12-18 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29094 / 실사이트: https://weflo.ai",
+        "2) 드론·AAM·모빌리티 검사 솔루션 소개와 기업 문의가 목적이며, 등록 대상은 20대부터 40대 이후 및 기업임; IA는 Platform·Solutions·제조/운영 제품·Use Cases·Contact us 중심임.",
+        "3) 제품군과 산업별 사례를 메뉴로 구분하고 문의 CTA를 제공함; 3D·모션그래픽·영상 활용 방식의 상세 구현은 확인 불가.",
+        "4) 검사 하드웨어와 AI를 결합한 FloONE의 목적이 명확하며, 제조·운영 및 방산·상업 사례로 탐색 경로를 구분함.",
+        "5) 제품 간 차이와 적용 산업을 비교할 수 있는 안내를 보강하고, 주요 탐색 경로에서 문의로 이어지는 동선을 점검할 필요가 있음.",
+        "6) 기술/플러그인 키워드: Google Analytics, GSAP, Swiper, WordPress + A) 메인 IA에 제품 비교·산업별 사례·문의 퀵액션 재배치 검토 + B) 문의 전환율·주요 페이지 체류 시간·제품/사례 탐색률 측정 + C) 공공기관 Do: 명확한 메뉴명과 접근성 확보, Don't: 모션·시각 효과에 핵심 정보 의존 + D) 오늘의 한 줄: 제품 이해에서 문의까지의 경로를 짧고 명확하게 설계"
+      ],
+      "notion_url": "https://app.notion.com/p/43a69790c14381b9a6a7cadaef0e2b00",
+      "source": "notion",
+      "agency": "스튜디오 제이티",
+      "methods": [
+        "3D",
+        "모션그래픽",
+        "영상",
+        "제품",
+        "콘텐츠"
+      ],
+      "concepts": [
+        "심플한",
+        "안정적",
+        "실험적인",
+        "모던한",
+        "깔끔한",
+        "신뢰적인"
+      ],
+      "colors": [
+        "BLACK"
+      ],
+      "evidence": [
+        "Google Analytics: HTML에서 'googletagmanager.com/gtag' 확인",
+        "GSAP: HTML에서 'gsap.min.js' 확인",
+        "Swiper: HTML에서 'swiper-bundle' 확인",
+        "WordPress: HTML에서 '/wp-content/' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/29094.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-18T15:54:43.057877+00:00"
     },
     {
       "str_no": "29157",
@@ -99,7 +339,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/29157.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-17T15:59:01.863846+00:00"
     },
     {
@@ -134,7 +373,7 @@
       "website_reachable": false,
       "thumbnail_status": "failed",
       "thumbnail_error": "HTTP 417",
-      "thumbnail_attempted_at": "2026-12-17T15:59:01.863846+00:00"
+      "thumbnail_attempted_at": "2026-12-18T15:54:43.057877+00:00"
     },
     {
       "str_no": "29155",
@@ -183,7 +422,7 @@
       "website_reachable": true,
       "thumbnail_status": "failed",
       "thumbnail_error": "HTTP 403",
-      "thumbnail_attempted_at": "2026-12-17T15:59:01.863846+00:00"
+      "thumbnail_attempted_at": "2026-12-18T15:54:43.057877+00:00"
     },
     {
       "str_no": "29084",
@@ -233,7 +472,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/29084.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-17T15:59:01.863846+00:00"
     },
     {
@@ -12165,6 +12403,13 @@
     "2026-03-03"
   ],
   "run_history": [
+    {
+      "generated_at": "2026-12-19T00:54:42.952989+09:00",
+      "mode": "live",
+      "status": "success",
+      "new_count": 5,
+      "failure_count": 0
+    },
     {
       "generated_at": "2026-12-18T00:59:01.759942+09:00",
       "mode": "live",
