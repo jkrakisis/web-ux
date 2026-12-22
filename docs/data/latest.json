@@ -1,11 +1,48 @@
 {
-  "generated_at": "2026-12-22T04:19:29.961548+09:00",
+  "generated_at": "2026-12-23T02:03:21.539388+09:00",
   "mode": "live",
   "status": "success",
-  "new_count": 4,
+  "new_count": 1,
   "failure_count": 0,
-  "total_count": 289,
+  "total_count": 290,
   "items": [
+    {
+      "str_no": "29159",
+      "site_name": "메이크샵",
+      "registered_date": "2026-12-22",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29159",
+      "live_url": "https://www.makeshop.co.kr/",
+      "domain": "makeshop.co.kr",
+      "targets": [
+        "기업"
+      ],
+      "technologies": [
+        "Google Analytics",
+        "Google Tag Manager"
+      ],
+      "lines": [
+        "1) 메이크샵 / 2026-12-22 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29159 / 실사이트: https://www.makeshop.co.kr/",
+        "2) 기업 대상 쇼핑몰 솔루션을 안내하며 신규 창업부터 오픈마켓·해외 진출까지 지원하는 서비스로 소개됨; 실제 메뉴 구조는 확인 불가.",
+        "3) GDWEB 등록 기법은 모션그래픽이며, 실제 화면에서의 적용 방식과 CTA 문구는 확인 불가.",
+        "4) 사이트 제목과 설명에서 쇼핑몰 성장 및 올인원 지원 목적을 명확히 전달함; GDWEB WINNER PRIZE 수상으로 등록됨.",
+        "5) 메뉴와 CTA 정보가 없어 현재 탐색·전환 동선 평가는 확인 불가; 주요 서비스와 시작 경로의 명확성 점검을 권고함.",
+        "6) 기술/플러그인 키워드: Google Analytics, Google Tag Manager(HTML 근거 확인; 실제 데이터 수집 여부 확인 불가) + A) 메인 IA 퀵액션 재배치: 서비스 시작·주요 기능 안내 경로를 우선 검토하고 실제 배치는 확인 후 조정 + B) 전환/체류/탐색 KPI: 시작 CTA 전환율·체류 시간·주요 메뉴 이동률을 정의하고 측정 여부 점검 + C) 공공기관 Do/Don't: Do는 핵심 업무의 명확한 명칭과 접근성 점검, Don't는 모션에만 의존한 정보 전달 + D) 오늘의 한 줄: 실제 화면과 데이터 확인을 바탕으로 핵심 행동을 먼저 배치한다."
+      ],
+      "notion_url": "https://app.notion.com/p/43e69790c14381dc894fc79b7306696d",
+      "source": "notion",
+      "agency": "미등록",
+      "methods": [
+        "모션그래픽"
+      ],
+      "evidence": [
+        "Google Analytics: HTML에서 'googletagmanager.com/gtag' 확인",
+        "Google Tag Manager: HTML에서 'googletagmanager.com/gtm.js' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_status": "failed",
+      "thumbnail_error": "empty first viewport",
+      "thumbnail_attempted_at": "2026-12-22T17:03:21.647346+00:00"
+    },
     {
       "str_no": "29158",
       "site_name": "한화엔진",
@@ -34,7 +71,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/29158.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-21T19:19:30.106961+00:00"
     },
     {
@@ -68,7 +104,7 @@
       "website_reachable": true,
       "thumbnail_status": "failed",
       "thumbnail_error": "Page.add_style_tag: Applying inline style violates the following Content Security Policy directive 'style-src 'self' https://ssl.pstatic.net/static/bird/assets/dist/ https://ssl.pstatic.net/spi/'. Either the 'unsafe-inline' keyword, a hash ",
-      "thumbnail_attempted_at": "2026-12-21T19:19:30.106961+00:00"
+      "thumbnail_attempted_at": "2026-12-22T17:03:21.647346+00:00"
     },
     {
       "str_no": "29154",
@@ -97,7 +133,7 @@
       "website_reachable": false,
       "thumbnail_status": "failed",
       "thumbnail_error": "HTTP 403",
-      "thumbnail_attempted_at": "2026-12-21T19:19:30.106961+00:00"
+      "thumbnail_attempted_at": "2026-12-22T17:03:21.647346+00:00"
     },
     {
       "str_no": "29149",
@@ -155,7 +191,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/29149.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-21T19:19:30.106961+00:00"
     },
     {
@@ -12552,6 +12587,13 @@
     "2026-03-03"
   ],
   "run_history": [
+    {
+      "generated_at": "2026-12-23T02:03:21.539388+09:00",
+      "mode": "live",
+      "status": "success",
+      "new_count": 1,
+      "failure_count": 0
+    },
     {
       "generated_at": "2026-12-22T04:19:29.961548+09:00",
       "mode": "live",
