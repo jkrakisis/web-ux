@@ -1,11 +1,182 @@
 {
-  "generated_at": "2026-12-23T02:03:21.539388+09:00",
+  "generated_at": "2026-12-24T01:48:23.935707+09:00",
   "mode": "live",
   "status": "success",
-  "new_count": 1,
+  "new_count": 4,
   "failure_count": 0,
-  "total_count": 290,
+  "total_count": 294,
   "items": [
+    {
+      "str_no": "29240",
+      "site_name": "MOVV FLEET",
+      "registered_date": "2026-12-23",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29240",
+      "live_url": "https://www.movvcorp.com/",
+      "domain": "movvcorp.com",
+      "agency": "미등록",
+      "methods": [
+        "일러스트"
+      ],
+      "concepts": [
+        "안정적"
+      ],
+      "technologies": [
+        "Google Analytics",
+        "Google Tag Manager",
+        "React",
+        "Next.js"
+      ],
+      "evidence": [
+        "Google Analytics: HTML에서 'googletagmanager.com/gtag' 확인",
+        "Google Tag Manager: HTML에서 'googletagmanager.com/gtm.js' 확인",
+        "React: HTML에서 '_next/static' 확인",
+        "Next.js: HTML에서 '/_next/' 확인"
+      ],
+      "website_reachable": true,
+      "lines": [
+        "1) MOVV FLEET / 2026-12-23 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29240 / 실사이트: https://www.movvcorp.com/",
+        "2) 기업·렌터카·전세버스·여행사 대상 B2B 모빌리티 운영 솔루션으로, 예약·배차·정산·관제 통합을 표방함. 실제 메뉴 구성은 확인 불가.",
+        "3) 등록 정보상 일러스트와 안정적 콘셉트를 사용함. 실제 화면 배치, 메뉴 및 CTA 패턴은 확인 불가.",
+        "4) 사이트 제목과 설명에서 대상 고객과 통합 서비스 범위를 명확히 제시함.",
+        "5) 주요 기능과 문의 경로를 빠르게 찾도록 메인 퀵액션 구성을 검토할 수 있음. 현재 배치와 이용 성과는 확인 불가.",
+        "6) 기술/플러그인 키워드: Google Analytics, Google Tag Manager, React, Next.js + A) 메인 IA에서 예약·배차·정산·관제와 문의 퀵액션 재배치 검토 + B) 전환율·체류시간·주요 기능 탐색률을 KPI로 설정 + C) 공공기관 Do: 주요 업무와 문의 경로를 명확히 표시 / Don't: 장식 위주로 핵심 경로를 가리지 않기 + D) 오늘의 한 줄: 통합 기능의 가치를 빠른 탐색 경로로 연결한다."
+      ],
+      "thumbnail_url": "thumbnails/29240.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-23T16:48:24.041769+00:00"
+    },
+    {
+      "str_no": "29233",
+      "site_name": "현대건설 채용",
+      "registered_date": "2026-12-23",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29233",
+      "live_url": "https://recruit.hdec.co.kr/",
+      "domain": "recruit.hdec.co.kr",
+      "targets": [
+        "대학생",
+        "20-30대",
+        "30-40대"
+      ],
+      "lines": [
+        "1) 현대건설 채용 / 2026-12-23 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29233 / 실사이트: https://recruit.hdec.co.kr/",
+        "2) 현대건설 신입·경력·인턴 채용과 채용공고, 지원현황, 전형결과 안내가 목적이다. GDWEB 등록 대상은 대학생, 20~30대, 30~40대이며 실제 메뉴 구조는 확인 불가.",
+        "3) GDWEB에 영상과 안정적 콘셉트가 등록되어 있다. 영상의 배치·작동 방식과 CTA 구성은 확인 불가.",
+        "4) 사이트 설명에서 채용 유형과 주요 안내 범위를 명확히 제시한다. GDWEB에 WINNER PRIZE 수상작으로 등록되어 있다.",
+        "5) 실제 화면을 확인할 수 없어 현행 문제점은 판단할 수 없다. 채용공고와 지원현황 등 핵심 경로의 우선 노출 및 접근성 점검을 권장한다.",
+        "6) 기술/플러그인 키워드: 확인 불가 + A) 메인에서 채용공고·지원현황·전형결과를 퀵액션으로 재배치 검토 + B) 공고 열람 후 지원 전환율, 공고 상세 체류시간, 주요 메뉴 탐색률 측정 검토; 현재 수치는 확인 불가 + C) 공공기관 Do: 핵심 정보의 명확한 표기와 접근성 점검; Don't: 영상에만 필수 정보 의존 + D) 오늘의 한 줄: 지원자가 필요한 채용 정보에 빠르게 도달하도록 핵심 경로를 우선 배치한다."
+      ],
+      "notion_url": "https://app.notion.com/p/43f69790c14381c19fb0c3a63e982e9e",
+      "source": "notion",
+      "agency": "미등록",
+      "methods": [
+        "영상"
+      ],
+      "concepts": [
+        "안정적"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/29233.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-23T16:48:24.041769+00:00"
+    },
+    {
+      "str_no": "29161",
+      "site_name": "고혼진",
+      "registered_date": "2026-12-23",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29161",
+      "live_url": "https://kohonjin.com/",
+      "domain": "kohonjin.com",
+      "targets": [
+        "대학생",
+        "20-30대",
+        "30-40대"
+      ],
+      "technologies": [
+        "Google Tag Manager",
+        "jQuery",
+        "Swiper",
+        "Cafe24"
+      ],
+      "lines": [
+        "1) 고혼진 / 2026-12-23 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29161 / 실사이트: https://kohonjin.com/",
+        "2) 공식 온라인 스토어로 제품 구매·상담·회원가입을 지원하며, GDWEB 등록 대상은 대학생·20~40대이다. 주요 메뉴는 브랜드 스토리, 제품 구매, 상담 신청, 회원 가입·로그인으로 구성된다.",
+        "3) 구매·상담·회원가입 CTA와 인스타그램·카카오 채널 링크가 확인된다. GDWEB에는 영상 활용과 고급스러운 콘셉트가 등록되어 있으나 실제 배치와 표현 방식은 확인 불가하다.",
+        "4) 제품 구매와 상담 경로를 구분하고 회원 기능, 개인정보처리방침, 외부 채널을 메뉴에서 제공한다.",
+        "5) 메인에서 구매·상담 퀵액션의 우선순위를 명확히 하고 회원가입 유도 및 주요 탐색 경로를 점검할 것을 제안한다. 현재 노출 위치와 성과는 확인 불가하다.",
+        "6) 기술/플러그인 키워드: Google Tag Manager, jQuery, Swiper, Cafe24(HTML 근거 확인) + A) 메인 IA에서 제품 구매·상담 신청을 우선 퀵액션으로 재배치하고 회원가입은 보조 배치 검토 + B) 구매·상담·회원가입 전환율, 체류시간, 주요 메뉴 클릭률을 측정하고 실제 수치는 확인 불가로 관리 + C) 공공기관 Do: 핵심 서비스와 개인정보 안내를 명확히 제공 / Don't: 홍보 콘텐츠가 주요 업무 접근을 가리지 않도록 설계 + D) 오늘의 한 줄: 핵심 행동을 먼저 보이게 하고 측정 결과로 개선한다."
+      ],
+      "notion_url": "https://app.notion.com/p/43f69790c14381da899dc1ddbd7492e1",
+      "source": "notion",
+      "agency": "미등록",
+      "methods": [
+        "영상"
+      ],
+      "concepts": [
+        "고급스러운"
+      ],
+      "colors": [
+        "RED"
+      ],
+      "evidence": [
+        "Google Tag Manager: HTML에서 'googletagmanager.com/gtm.js' 확인",
+        "jQuery: HTML에서 'jquery-' 확인",
+        "Swiper: HTML에서 'swiper-bundle' 확인",
+        "Cafe24: HTML에서 'cafe24.com' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/29161.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-23T16:48:24.041769+00:00"
+    },
+    {
+      "str_no": "29153",
+      "site_name": "스토브",
+      "registered_date": "2026-12-23",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29153",
+      "live_url": "https://store.onstove.com/",
+      "domain": "store.onstove.com",
+      "targets": [
+        "학부모",
+        "대학생"
+      ],
+      "technologies": [
+        "Vue",
+        "Nuxt"
+      ],
+      "lines": [
+        "1) 스토브 / 2026-12-23 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29153 / 실사이트: https://store.onstove.com/",
+        "2) 목적: 게임 탐색과 할인 안내를 제공하는 스토어; 등록 타깃: 학부모·대학생; 메뉴 구조와 실제 이용자 구성은 확인 불가.",
+        "3) 콘텐츠 중심·안정적 콘셉트와 블랙 색상은 등록 정보로 확인되나, 실제 화면 구성과 CTA 패턴은 확인 불가.",
+        "4) 사이트 접속 가능 및 영문 페이지 연결이 확인되며, 소개 문구에서 게임과 할인 혜택을 안내함; WINNER PRIZE 수상 정보가 등록됨.",
+        "5) 메뉴·CTA 근거가 없어 현재 구조의 문제는 확인 불가; 게임 탐색, 할인 확인, 구매로 이어지는 경로의 명확성 점검을 권장함.",
+        "6) 기술/플러그인 키워드: Vue, Nuxt; 플러그인 확인 불가 + A) 메인 IA 퀵액션 재배치: 게임 탐색·할인 확인 진입점을 우선 검토 + B) KPI: 구매 전환율, 체류시간, 게임 탐색 진입률 측정 + C) 공공기관 Do/Don't: 핵심 업무와 접근성을 우선하고 장식 중심 배치는 지양 + D) 오늘의 한 줄: 확인된 기술 기반 위에서 핵심 탐색 경로를 검증한다."
+      ],
+      "notion_url": "https://app.notion.com/p/43f69790c14381e58459e1f6c64fe079",
+      "source": "notion",
+      "agency": "미등록",
+      "methods": [
+        "콘텐츠"
+      ],
+      "concepts": [
+        "안정적"
+      ],
+      "colors": [
+        "BLACK"
+      ],
+      "evidence": [
+        "Vue: HTML에서 'data-v-' 확인",
+        "Nuxt: HTML에서 '__nuxt__' 확인",
+        "응답 헤더 x-powered-by=Nuxt"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/29153.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-23T16:48:24.041769+00:00"
+    },
     {
       "str_no": "29159",
       "site_name": "메이크샵",
@@ -41,7 +212,7 @@
       "website_reachable": true,
       "thumbnail_status": "failed",
       "thumbnail_error": "empty first viewport",
-      "thumbnail_attempted_at": "2026-12-22T17:03:21.647346+00:00"
+      "thumbnail_attempted_at": "2026-12-23T16:48:24.041769+00:00"
     },
     {
       "str_no": "29158",
@@ -104,7 +275,7 @@
       "website_reachable": true,
       "thumbnail_status": "failed",
       "thumbnail_error": "Page.add_style_tag: Applying inline style violates the following Content Security Policy directive 'style-src 'self' https://ssl.pstatic.net/static/bird/assets/dist/ https://ssl.pstatic.net/spi/'. Either the 'unsafe-inline' keyword, a hash ",
-      "thumbnail_attempted_at": "2026-12-22T17:03:21.647346+00:00"
+      "thumbnail_attempted_at": "2026-12-23T16:48:24.041769+00:00"
     },
     {
       "str_no": "29154",
@@ -133,7 +304,7 @@
       "website_reachable": false,
       "thumbnail_status": "failed",
       "thumbnail_error": "HTTP 403",
-      "thumbnail_attempted_at": "2026-12-22T17:03:21.647346+00:00"
+      "thumbnail_attempted_at": "2026-12-23T16:48:24.041769+00:00"
     },
     {
       "str_no": "29149",
@@ -12465,6 +12636,7 @@
   ],
   "preview_items": [],
   "available_dates": [
+    "2026-12-23",
     "2026-12-22",
     "2026-12-21",
     "2026-12-18",
@@ -12587,6 +12759,13 @@
     "2026-03-03"
   ],
   "run_history": [
+    {
+      "generated_at": "2026-12-24T01:48:23.935707+09:00",
+      "mode": "live",
+      "status": "success",
+      "new_count": 4,
+      "failure_count": 0
+    },
     {
       "generated_at": "2026-12-23T02:03:21.539388+09:00",
       "mode": "live",
