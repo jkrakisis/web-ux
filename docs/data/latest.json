@@ -1,11 +1,112 @@
 {
-  "generated_at": "2026-12-24T01:48:23.935707+09:00",
+  "generated_at": "2026-12-25T01:42:59.232504+09:00",
   "mode": "live",
   "status": "success",
-  "new_count": 4,
+  "new_count": 3,
   "failure_count": 0,
-  "total_count": 294,
+  "total_count": 297,
   "items": [
+    {
+      "str_no": "29246",
+      "site_name": "이음큐브",
+      "registered_date": "2026-12-24",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29246",
+      "live_url": "https://ax.kt.com/eeumcube",
+      "domain": "ax.kt.com",
+      "agency": "미등록",
+      "methods": [
+        "콘텐츠"
+      ],
+      "concepts": [
+        "안정적"
+      ],
+      "technologies": [
+        "Google Tag Manager"
+      ],
+      "evidence": [
+        "Google Tag Manager: HTML에서 'googletagmanager.com/gtm.js' 확인"
+      ],
+      "website_reachable": true,
+      "lines": [
+        "1) 이음큐브 / 2026-12-24 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29246 / 실사이트: https://ax.kt.com/eeumcube",
+        "2) 생활 관심사 해결과 AI 접근성 확대를 지향하며, 주요 대상은 전 국민이다. IA는 관심사 질문·소식과 혜택·만나기·이용 안내·문의·시작·앱 설치 메뉴로 구성된다.",
+        "3) ‘이음큐브 시작하기’와 ‘지금 무료로 시작하기’ CTA를 제공하며, ‘더보기’와 고객센터 안내를 배치한다. 실제 이용 흐름은 확인 불가다.",
+        "4) 서비스 목적을 생활 관심사와 AI 사각지대 해소로 명시하고, 시작·앱 설치·사용 방법 및 오류 문의 경로를 제시한다.",
+        "5) 메인에서 시작과 앱 설치의 우선순위를 구분하고, 이용 방법과 문의 경로를 찾기 쉽게 배치하는 방안을 검토한다. 실제 접근성 및 사용성 수준은 확인 불가다.",
+        "6) 기술/플러그인 키워드: Google Tag Manager 확인, 그 외 플러그인 확인 불가 + A) 메인 퀵액션을 이음큐브 시작·앱 설치·이용 문의 순으로 재배치 검토 + B) 시작·설치 전환율, 체류시간, 메뉴별 탐색률을 KPI로 정의하고 측정 검토 + C) 공공기관 Do: 쉬운 표현과 명확한 문의 경로 제공, Don't: 확인되지 않은 효과나 접근성 수준을 단정 + D) 오늘의 한 줄: 누구나 시작하고 도움받기 쉬운 첫 화면을 지향한다."
+      ],
+      "thumbnail_url": "thumbnails/29246.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-24T16:42:59.318961+00:00"
+    },
+    {
+      "str_no": "29151",
+      "site_name": "신한카드",
+      "registered_date": "2026-12-24",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29151",
+      "live_url": "https://www.shinhancard.com/",
+      "domain": "shinhancard.com",
+      "lines": [
+        "1) 신한카드 / 2026-12-24 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29151 / 실사이트: https://www.shinhancard.com/",
+        "2) 목적: 더 나은 금융생활을 소개하는 신한카드 웹사이트; 대상: 구체적 이용자군 확인 불가; IA: 메뉴 정보 부재로 확인 불가.",
+        "3) GDWEB에 콘텐츠 방식으로 등록되어 있으나, 실제 메뉴·CTA·화면 흐름은 제공된 근거만으로 확인 불가.",
+        "4) 사이트 접속이 가능하며, 제목과 설명에서 브랜드와 금융생활 메시지를 확인할 수 있음; GDWEB에 WINNER PRIZE 수상 및 BLUE·WHITE 색상으로 등록됨.",
+        "5) 실제 메뉴와 CTA, 주요 이용 경로를 확인한 뒤 핵심 업무의 접근성과 정보 우선순위를 점검할 필요가 있음.",
+        "6) 기술/플러그인 키워드: 확인 불가 + A) 메인 메뉴와 이용 빈도 조사 후 핵심 퀵액션 재배치 검토 + B) 전환율·체류시간·탐색 성공률 측정, 현재 기준값은 확인 불가 + C) 공공기관 Do: 접근성과 명확한 안내 점검; Don't: 핵심 기능을 모호한 표현이나 복잡한 경로에 배치 + D) 오늘의 한 줄: 실제 이용 근거를 확보한 뒤 핵심 업무를 더 쉽게 찾도록 개선한다."
+      ],
+      "notion_url": "https://app.notion.com/p/44069790c14381de9f6ee51b61457c18",
+      "source": "notion",
+      "agency": "미등록",
+      "methods": [
+        "콘텐츠"
+      ],
+      "concepts": [
+        "안정적",
+        "깔끔한",
+        "신뢰적인"
+      ],
+      "colors": [
+        "BLUE",
+        "WHITE"
+      ],
+      "website_reachable": true,
+      "thumbnail_status": "failed",
+      "thumbnail_error": "first viewport is visually empty",
+      "thumbnail_attempted_at": "2026-12-24T16:42:59.318961+00:00"
+    },
+    {
+      "str_no": "28434",
+      "site_name": "신한캐피탈",
+      "registered_date": "2026-12-24",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=28434",
+      "live_url": "https://www.shcap.co.kr/",
+      "domain": "shcap.co.kr",
+      "lines": [
+        "1) 신한캐피탈 / 2026-12-24 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=28434 / 실사이트: https://www.shcap.co.kr/",
+        "2) 사이트명은 신한캐피탈이며, 제공된 자료만으로 서비스 목적·주요 대상·메인 IA는 확인 불가.",
+        "3) 메뉴·CTA·화면 구성에 관한 수집 근거가 없어 주요 UX 패턴은 확인 불가.",
+        "4) GDWEB 등록 정보상 ‘심플한’, ‘깔끔한’ 콘셉트와 BLUE·WHITE 색상이 제시됐으며 WINNER PRIZE 수상 이력이 확인됨.",
+        "5) 실제 화면과 이용자 흐름을 확인한 뒤 메뉴 명확성, 주요 행동의 접근성 및 모바일 사용성을 점검할 필요가 있음.",
+        "6) 기술/플러그인 키워드: 확인 불가 + A) 메인 IA와 주요 이용 업무를 확인한 뒤 퀵액션 재배치 검토 + B) 전환율·체류시간·탐색 성공률을 측정하고 기준선 설정 + C) 공공기관 Do: 핵심 업무를 명확히 안내 / Don't: 확인되지 않은 기술·성과를 단정 + D) 오늘의 한 줄: 화면 근거 확보 후 IA와 KPI를 함께 검증"
+      ],
+      "notion_url": "https://app.notion.com/p/44069790c14381c3b17bfb457035c53b",
+      "source": "notion",
+      "agency": "미등록",
+      "concepts": [
+        "심플한",
+        "깔끔한"
+      ],
+      "colors": [
+        "BLUE",
+        "WHITE"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/28434.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-24T16:42:59.318961+00:00"
+    },
     {
       "str_no": "29240",
       "site_name": "MOVV FLEET",
@@ -43,8 +144,9 @@
       ],
       "thumbnail_url": "thumbnails/29240.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
-      "thumbnail_attempted_at": "2026-12-23T16:48:24.041769+00:00"
+      "thumbnail_attempted_at": "2026-12-23T16:48:24.041769+00:00",
+      "notion_url": "https://app.notion.com/p/MOVV-FLEET-43f69790c143811cb271cc52f1ca7c7c",
+      "source": "notion"
     },
     {
       "str_no": "29233",
@@ -78,7 +180,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/29233.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-23T16:48:24.041769+00:00"
     },
     {
@@ -128,7 +229,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/29161.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-23T16:48:24.041769+00:00"
     },
     {
@@ -174,7 +274,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/29153.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-23T16:48:24.041769+00:00"
     },
     {
@@ -212,7 +311,7 @@
       "website_reachable": true,
       "thumbnail_status": "failed",
       "thumbnail_error": "empty first viewport",
-      "thumbnail_attempted_at": "2026-12-23T16:48:24.041769+00:00"
+      "thumbnail_attempted_at": "2026-12-24T16:42:59.318961+00:00"
     },
     {
       "str_no": "29158",
@@ -275,7 +374,7 @@
       "website_reachable": true,
       "thumbnail_status": "failed",
       "thumbnail_error": "Page.add_style_tag: Applying inline style violates the following Content Security Policy directive 'style-src 'self' https://ssl.pstatic.net/static/bird/assets/dist/ https://ssl.pstatic.net/spi/'. Either the 'unsafe-inline' keyword, a hash ",
-      "thumbnail_attempted_at": "2026-12-23T16:48:24.041769+00:00"
+      "thumbnail_attempted_at": "2026-12-24T16:42:59.318961+00:00"
     },
     {
       "str_no": "29154",
@@ -12636,6 +12735,7 @@
   ],
   "preview_items": [],
   "available_dates": [
+    "2026-12-24",
     "2026-12-23",
     "2026-12-22",
     "2026-12-21",
@@ -12759,6 +12859,13 @@
     "2026-03-03"
   ],
   "run_history": [
+    {
+      "generated_at": "2026-12-25T01:42:59.232504+09:00",
+      "mode": "live",
+      "status": "success",
+      "new_count": 3,
+      "failure_count": 0
+    },
     {
       "generated_at": "2026-12-24T01:48:23.935707+09:00",
       "mode": "live",
