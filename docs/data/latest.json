@@ -1,11 +1,54 @@
 {
-  "generated_at": "2026-12-25T01:42:59.232504+09:00",
+  "generated_at": "2026-12-26T01:44:18.854882+09:00",
   "mode": "live",
   "status": "success",
-  "new_count": 3,
+  "new_count": 1,
   "failure_count": 0,
-  "total_count": 297,
+  "total_count": 298,
   "items": [
+    {
+      "str_no": "29270",
+      "site_name": "NH농협손해보험",
+      "registered_date": "2026-12-26",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29270",
+      "live_url": "https://www.nhfire.co.kr",
+      "domain": "nhfire.co.kr",
+      "agency": "플립커뮤니케이션즈",
+      "targets": [
+        "여성",
+        "남성",
+        "20-30대",
+        "30-40대",
+        "40대 이후",
+        "기업"
+      ],
+      "methods": [
+        "일러스트",
+        "콘텐츠"
+      ],
+      "concepts": [
+        "심플한",
+        "안정적",
+        "깔끔한",
+        "신뢰적인"
+      ],
+      "colors": [
+        "기타",
+        "BLUE"
+      ],
+      "website_reachable": false,
+      "lines": [
+        "1) NH농협손해보험 / 2026-12-26 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29270 / 실사이트: https://www.nhfire.co.kr",
+        "2) 손해보험 사이트로 등록되어 있으며, 대상은 20대 이후 여성·남성과 기업이다. 실제 서비스 목적과 메뉴 구조는 실사이트 접근 실패로 확인 불가.",
+        "3) 등록 분류는 일러스트·콘텐츠 중심이며, 심플·안정·깔끔·신뢰 콘셉트와 BLUE 색상이 기재되어 있다. 실제 화면과 인터랙션은 확인 불가.",
+        "4) GDWEB에 WINNER PRIZE 수상작으로 등록되어 있다. 실제 사용성 및 디자인 완성도는 확인 불가.",
+        "5) 실사이트 접속 복구 후 주요 메뉴, 핵심 행동 버튼, 모바일 화면과 접근성을 점검할 필요가 있다.",
+        "6) 기술/플러그인 키워드: 확인 불가(실사이트 접근 실패) + A) 실제 메뉴와 이용 데이터를 확인한 뒤 주요 업무 퀵액션을 메인 상단에 재배치 검토 + B) 전환율·평균 체류시간·주요 메뉴 탐색 성공률을 KPI로 설정 + C) 공공기관 Do: 웹 접근성과 명확한 안내 적용 / Don't: 색상만으로 정보 구분 + D) 오늘의 한 줄: 실제 화면과 이용 근거를 확보한 뒤 개선 우선순위를 정한다."
+      ],
+      "thumbnail_status": "failed",
+      "thumbnail_error": "HTTP 400",
+      "thumbnail_attempted_at": "2026-12-25T16:44:18.967647+00:00"
+    },
     {
       "str_no": "29246",
       "site_name": "이음큐브",
@@ -37,8 +80,9 @@
       ],
       "thumbnail_url": "thumbnails/29246.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
-      "thumbnail_attempted_at": "2026-12-24T16:42:59.318961+00:00"
+      "thumbnail_attempted_at": "2026-12-24T16:42:59.318961+00:00",
+      "notion_url": "https://app.notion.com/p/44069790c143815abe9be655d0b05336",
+      "source": "notion"
     },
     {
       "str_no": "29151",
@@ -71,9 +115,10 @@
         "WHITE"
       ],
       "website_reachable": true,
-      "thumbnail_status": "failed",
-      "thumbnail_error": "first viewport is visually empty",
-      "thumbnail_attempted_at": "2026-12-24T16:42:59.318961+00:00"
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-25T16:44:18.967647+00:00",
+      "thumbnail_url": "thumbnails/29151.jpg"
     },
     {
       "str_no": "28434",
@@ -104,7 +149,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/28434.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-24T16:42:59.318961+00:00"
     },
     {
@@ -311,7 +355,7 @@
       "website_reachable": true,
       "thumbnail_status": "failed",
       "thumbnail_error": "empty first viewport",
-      "thumbnail_attempted_at": "2026-12-24T16:42:59.318961+00:00"
+      "thumbnail_attempted_at": "2026-12-25T16:44:18.967647+00:00"
     },
     {
       "str_no": "29158",
@@ -12735,6 +12779,7 @@
   ],
   "preview_items": [],
   "available_dates": [
+    "2026-12-26",
     "2026-12-24",
     "2026-12-23",
     "2026-12-22",
@@ -12859,6 +12904,13 @@
     "2026-03-03"
   ],
   "run_history": [
+    {
+      "generated_at": "2026-12-26T01:44:18.854882+09:00",
+      "mode": "live",
+      "status": "success",
+      "new_count": 1,
+      "failure_count": 0
+    },
     {
       "generated_at": "2026-12-25T01:42:59.232504+09:00",
       "mode": "live",
