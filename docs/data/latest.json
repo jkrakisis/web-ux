@@ -1,11 +1,291 @@
 {
-  "generated_at": "2026-12-26T01:44:18.854882+09:00",
+  "generated_at": "2026-12-29T05:15:33.440976+09:00",
   "mode": "live",
   "status": "success",
-  "new_count": 1,
+  "new_count": 6,
   "failure_count": 0,
-  "total_count": 298,
+  "total_count": 304,
   "items": [
+    {
+      "str_no": "29307",
+      "site_name": "KB차차차",
+      "registered_date": "2026-12-29",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29307",
+      "live_url": "https://www.kbchachacha.com/",
+      "domain": "kbchachacha.com",
+      "agency": "미등록",
+      "targets": [
+        "20-30대",
+        "30-40대"
+      ],
+      "methods": [
+        "사진",
+        "제품"
+      ],
+      "concepts": [
+        "안정적"
+      ],
+      "website_reachable": true,
+      "lines": [
+        "1) KB차차차 / 2026-12-29 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29307 / 실사이트: https://www.kbchachacha.com/",
+        "2) 사이트 목적과 메뉴 구조는 확인 불가; 등록된 대상은 20~30대와 30~40대임.",
+        "3) 등록된 표현 방식은 사진·제품이며 콘셉트는 안정적임; 실제 화면의 UX 패턴과 CTA는 확인 불가.",
+        "4) WINNER PRIZE 수상 정보가 등록되어 있으며 사진·제품 중심의 표현 방식이 명시됨; 실제 사용성 효과는 확인 불가.",
+        "5) 메뉴·CTA·콘텐츠 근거가 제공되지 않아 개선 필요 지점은 확인 불가; 실제 화면과 이용자 과업을 확인한 뒤 우선순위 설정 권장.",
+        "6) 기술/플러그인 키워드: 사용 기술·플러그인 확인 불가 + A) 이용자 핵심 과업을 확인한 뒤 메인 IA의 퀵액션을 상단에 재배치 검토 + B) 전환율·체류시간·핵심 메뉴 도달률을 KPI 후보로 설정하고 기준값 확인 + C) 공공기관 Do: 접근성과 명확한 안내를 점검; Don't: 근거 없이 특정 디자인의 효과를 단정 + D) 오늘의 한 줄: 실제 화면과 이용자 데이터를 먼저 확인하고 개선안을 정한다."
+      ],
+      "thumbnail_status": "failed",
+      "thumbnail_error": "empty first viewport",
+      "thumbnail_attempted_at": "2026-12-28T20:15:33.547745+00:00"
+    },
+    {
+      "str_no": "29278",
+      "site_name": "하데스웹",
+      "registered_date": "2026-12-29",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29278",
+      "live_url": "https://hadesweb.com",
+      "domain": "hadesweb.com",
+      "targets": [
+        "대학생",
+        "20-30대",
+        "기업"
+      ],
+      "technologies": [
+        "React",
+        "Next.js"
+      ],
+      "lines": [
+        "1) 하데스웹 / 2026-12-29 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29278 / 실사이트: https://hadesweb.com",
+        "2) 목적: 홈페이지 제작 전 과정 제공 및 문의 유도; 대상: 대학생·20~30대·기업; 확인된 메뉴: HADESWEB, Services, Process, Blog, Contact 및 이메일·전화번호.",
+        "3) Contact가 확인된 유일한 CTA이며 이메일·전화번호가 메뉴에 노출됨; 등록된 표현 방식은 3D·모션그래픽·타이포이나 실제 적용 위치와 인터랙션은 확인 불가.",
+        "4) 기획부터 운영까지의 서비스 범위가 소개되어 있고, 서비스·프로세스·문의 메뉴와 직접 연락처를 확인할 수 있음.",
+        "5) 메인에서 Services·Process·Contact의 우선순위를 명확히 하고 문의 경로를 쉽게 찾도록 검토; 현재 배치와 접근성 수준은 확인 불가.",
+        "6) 기술/플러그인 키워드: React·Next.js(제공된 탐지 정보), 3D·모션그래픽·타이포(등록 정보), 플러그인 확인 불가 + A) 메인 IA 퀵액션을 서비스 확인·제작 절차·문의 순으로 배치 검토 + B) 문의 전환율·평균 참여 시간·서비스/프로세스 탐색률 측정 + C) 공공기관 Do: 접근성과 명확한 안내 우선 / Don't: 과도한 모션으로 정보 탐색 방해 + D) 오늘의 한 줄: 시각적 표현보다 서비스 이해와 문의 접근성을 우선 검증"
+      ],
+      "notion_url": "https://app.notion.com/p/44469790c143819b9415eaedf2ed5a03",
+      "source": "notion",
+      "agency": "하데스웹",
+      "methods": [
+        "3D",
+        "모션그래픽",
+        "타이포"
+      ],
+      "concepts": [
+        "역동적인",
+        "화려한",
+        "강렬한",
+        "깔끔한"
+      ],
+      "colors": [
+        "BLACK",
+        "RED",
+        "WHITE"
+      ],
+      "evidence": [
+        "React: HTML에서 '_next/static' 확인",
+        "Next.js: HTML에서 '/_next/' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/29278.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-28T20:15:33.547745+00:00"
+    },
+    {
+      "str_no": "29259",
+      "site_name": "공간잇다",
+      "registered_date": "2026-12-29",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29259",
+      "live_url": "https://space.neoflux.co.kr/",
+      "domain": "space.neoflux.co.kr",
+      "targets": [
+        "대학생",
+        "20-30대",
+        "30-40대",
+        "40대 이후",
+        "기업"
+      ],
+      "lines": [
+        "1) 공간잇다 / 2026-12-29 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29259 / 실사이트: https://space.neoflux.co.kr/",
+        "2) 기업의 사무실 제안 요청과 공인중개사의 실수요 연결을 목적으로 하며, 주요 메뉴는 기업·중개사 장점, 연결 방식, 요금, 공간 유형, FAQ 및 약관으로 구성됨.",
+        "3) 대상별 장점과 서비스 이용 정보를 나누어 안내하는 구조이며, 실제 CTA 문구와 화면 배치는 확인 불가.",
+        "4) ‘사무실을 제안받는’ 서비스 가치와 기업 이용료·영업 전화 부담이 없다는 메시지가 명확하며, 동일 양식 제안서와 사업자 인증을 차별 요소로 제시함.",
+        "5) 기업과 중개사의 다음 행동을 메인에서 구분하고, 연결 절차·요금·FAQ로 이어지는 경로를 명확히 할 필요가 있음.",
+        "6) 기술/플러그인 키워드: 확인 불가 + A) 메인 IA에서 기업의 사무실 제안 요청과 중개사 이용 안내를 대상별 퀵액션으로 재배치 검토 + B) 요청 완료 전환율, 주요 안내 체류시간, 대상별 퀵액션 클릭률 측정 + C) 공공기관 Do: 대상별 절차·비용을 명확히 안내 / Don't: 근거 없이 무료·인증 효과를 단정 + D) 오늘의 한 줄: 대상별 다음 행동을 빠르게 찾도록 안내하자."
+      ],
+      "notion_url": "https://app.notion.com/p/44469790c1438174a00ee56e0c38c6aa",
+      "source": "notion",
+      "agency": "플럭스인터렉티브",
+      "methods": [
+        "타이포",
+        "그래픽디자인",
+        "건물/빌딩",
+        "콘텐츠"
+      ],
+      "concepts": [
+        "심플한",
+        "모던한",
+        "깔끔한",
+        "신뢰적인"
+      ],
+      "colors": [
+        "BLACK",
+        "BLUE",
+        "GRAY"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/29259.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-28T20:15:33.547745+00:00"
+    },
+    {
+      "str_no": "29229",
+      "site_name": "레이레이랩 지하실",
+      "registered_date": "2026-12-28",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29229",
+      "live_url": "https://b1.rayraylab.com",
+      "domain": "b1.rayraylab.com",
+      "targets": [
+        "여성",
+        "남성",
+        "20-30대",
+        "30-40대"
+      ],
+      "lines": [
+        "1) 레이레이랩 지하실 / 2026-12-28 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29229 / 실사이트: https://b1.rayraylab.com",
+        "2) 목적: 게임으로 포트폴리오 소개 및 웹사이트 제작 문의 유도; 대상: 20~40대 여성·남성; IA: 레이레이랩 및 개별 작품, 전체 작품 보기, 제작 문의.",
+        "3) 게임형 포트폴리오를 표방하며, 등록된 표현 방식은 3D와 모션그래픽이다. 주요 CTA는 ‘Let’s get started’와 ‘웹사이트 제작 문의’이다.",
+        "4) 게임형 소개와 작품별 메뉴를 결합하고, 전체 작품 보기와 제작 문의를 별도 항목으로 제공한다.",
+        "5) 작품 탐색과 문의의 접근성을 점검하고, 3D·모션 사용 시 대체 탐색 수단과 동작 축소 옵션 제공을 검토한다. 실제 사용성과 접근성 수준은 확인 불가.",
+        "6) 기술/플러그인 키워드: 3D, 모션그래픽; 실제 기술·플러그인 확인 불가 + A) 메인 IA에서 전체 작품 보기와 제작 문의를 퀵액션으로 배치 검토 + B) 전환: 문의 클릭률, 체류: 평균 참여 시간, 탐색: 작품 클릭률 측정 + C) 공공기관 Do: 키보드 탐색과 동작 축소 지원; Don't: 필수 정보를 게임 조작에만 의존 + D) 오늘의 한 줄: 몰입형 표현과 핵심 업무 접근성을 함께 설계한다."
+      ],
+      "notion_url": "https://app.notion.com/p/44469790c143817e8094deea72629d3e",
+      "source": "notion",
+      "agency": "레이레이랩",
+      "methods": [
+        "3D",
+        "모션그래픽"
+      ],
+      "concepts": [
+        "고급스러운",
+        "귀여운",
+        "신비적인",
+        "역동적인",
+        "재미있는"
+      ],
+      "colors": [
+        "BLACK"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/29229.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-28T20:15:33.547745+00:00"
+    },
+    {
+      "str_no": "29228",
+      "site_name": "사이트로",
+      "registered_date": "2026-12-28",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29228",
+      "live_url": "https://sitero.co.kr/",
+      "domain": "sitero.co.kr",
+      "targets": [
+        "여성",
+        "남성",
+        "대학생",
+        "20-30대",
+        "30-40대",
+        "40대 이후",
+        "기업"
+      ],
+      "technologies": [
+        "Google Analytics",
+        "jQuery",
+        "WordPress"
+      ],
+      "lines": [
+        "1) 사이트로 / 2026-12-28 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29228 / 실사이트: https://sitero.co.kr/",
+        "2) 웹 작업 도구·브랜드 자산·사이트 레퍼런스를 한곳에서 제공하며, 등록 대상은 대학생·성인·기업이고 주요 IA는 도구·브랜드·레퍼런스·북마크·보관함·문의하기로 구성됨.",
+        "3) 메뉴에 각 카테고리의 용도를 설명하는 문구를 제공하며, 확인된 CTA는 ‘문의하기’임. 실제 화면 배치와 사용 흐름은 확인 불가.",
+        "4) 도구·브랜드·레퍼런스·북마크를 실무 목적별로 구분해 콘텐츠 범주를 이해하기 쉬움.",
+        "5) 메인 화면의 실제 배치와 이용 성과는 확인 불가하므로, 주요 카테고리 접근성과 문의 경로를 사용자 평가 및 분석 데이터로 검증할 필요가 있음.",
+        "6) 기술/플러그인 키워드: Google Analytics, jQuery, WordPress + A) 메인 IA 퀵액션 재배치: 도구·브랜드·레퍼런스·북마크를 우선 노출하는 방안 검토 + B) 전환/체류/탐색 KPI: 문의 전환율, 참여 시간, 카테고리별 진입률 측정 + C) 공공기관 Do/Don't: 명확한 메뉴명과 접근성을 준수하고 과도한 장식이나 불명확한 용어는 지양 + D) 오늘의 한 줄: 주요 실무 콘텐츠로 가는 경로를 우선 명확히 하자."
+      ],
+      "notion_url": "https://app.notion.com/p/44469790c14381a6aff6ced2d2428d73",
+      "source": "notion",
+      "agency": "랩스튜디오",
+      "methods": [
+        "그래픽디자인",
+        "콘텐츠"
+      ],
+      "concepts": [
+        "귀여운",
+        "심플한",
+        "역동적인",
+        "재미있는",
+        "화려한",
+        "모던한",
+        "깔끔한",
+        "신뢰적인"
+      ],
+      "colors": [
+        "VIOLET"
+      ],
+      "evidence": [
+        "Google Analytics: HTML에서 'googletagmanager.com/gtag' 확인",
+        "jQuery: HTML에서 'jquery.min.js' 확인",
+        "WordPress: HTML에서 '/wp-content/' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/29228.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-28T20:15:33.547745+00:00"
+    },
+    {
+      "str_no": "29187",
+      "site_name": "AODIT(에이오딧)",
+      "registered_date": "2026-12-27",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29187",
+      "live_url": "https://aodit.neoflux.co.kr/index.html",
+      "domain": "aodit.neoflux.co.kr",
+      "targets": [
+        "기업"
+      ],
+      "lines": [
+        "1) AODIT(에이오딧) / 2026-12-27 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29187 / 실사이트: https://aodit.neoflux.co.kr/index.html",
+        "2) 기업을 대상으로 홈페이지의 SEO·AEO·GEO 진단과 개선 방향을 제안하는 서비스이며, IA는 서비스 소개·최적화 정보·진단·문의 중심으로 구성되어 있다.",
+        "3) 주제별 메뉴와 세부 항목을 계층화하고, 여러 위치에 진단 문의 CTA를 배치했으며 일부 문의 링크는 새 창으로 연결된다.",
+        "4) SEO·AEO·GEO의 개념·비교와 진단 항목·사례를 구분해 안내하며, 소개문에 문의 후 계약을 통해 진단이 진행됨을 명시한다.",
+        "5) 문의 CTA 주변에도 계약 진행 방식을 명확히 안내하고 새 창 이동을 일관되게 고지할 필요가 있다. 실제 화면 배치와 접근성 수준은 확인 불가하다.",
+        "6) 기술/플러그인 키워드: 확인 불가(제공된 기술 목록 없음) + A) 메인 IA에서 서비스 소개·진단 항목·진단 문의를 퀵액션으로 우선 배치 제안 + B) 전환은 문의 CTA 클릭률, 체류는 주요 안내 페이지 체류시간, 탐색은 진단 항목·사례 진입률로 측정 제안 + C) 공공기관 Do: 문의 절차와 새 창 이동을 명확히 안내 / Don't: 사전 고지 없이 새 창을 열거나 계약 조건을 숨기지 않기 + D) 오늘의 한 줄: 진단 정보와 문의 절차를 한눈에 연결한다."
+      ],
+      "notion_url": "https://app.notion.com/p/AODIT-44469790c1438154bfa4d7ab1961c635",
+      "source": "notion",
+      "agency": "플럭스인터렉티브",
+      "methods": [
+        "캘리그라피,붓터치",
+        "콘텐츠"
+      ],
+      "concepts": [
+        "심플한",
+        "첨단적인",
+        "모던한",
+        "깔끔한",
+        "신뢰적인"
+      ],
+      "colors": [
+        "BLACK",
+        "GRAY",
+        "VIOLET"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/29187.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-28T20:15:33.547745+00:00"
+    },
     {
       "str_no": "29270",
       "site_name": "NH농협손해보험",
@@ -47,7 +327,9 @@
       ],
       "thumbnail_status": "failed",
       "thumbnail_error": "HTTP 400",
-      "thumbnail_attempted_at": "2026-12-25T16:44:18.967647+00:00"
+      "thumbnail_attempted_at": "2026-12-28T20:15:33.547745+00:00",
+      "notion_url": "https://app.notion.com/p/NH-44169790c14381578e86f954d6f33b06",
+      "source": "notion"
     },
     {
       "str_no": "29246",
@@ -116,7 +398,6 @@
       ],
       "website_reachable": true,
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-25T16:44:18.967647+00:00",
       "thumbnail_url": "thumbnails/29151.jpg"
     },
@@ -12779,6 +13060,9 @@
   ],
   "preview_items": [],
   "available_dates": [
+    "2026-12-29",
+    "2026-12-28",
+    "2026-12-27",
     "2026-12-26",
     "2026-12-24",
     "2026-12-23",
@@ -12904,6 +13188,13 @@
     "2026-03-03"
   ],
   "run_history": [
+    {
+      "generated_at": "2026-12-29T05:15:33.440976+09:00",
+      "mode": "live",
+      "status": "success",
+      "new_count": 6,
+      "failure_count": 0
+    },
     {
       "generated_at": "2026-12-26T01:44:18.854882+09:00",
       "mode": "live",
@@ -13732,13 +14023,6 @@
     },
     {
       "generated_at": "2026-07-20T21:23:44.529275+09:00",
-      "mode": "live",
-      "status": "no_new",
-      "new_count": 0,
-      "failure_count": 0
-    },
-    {
-      "generated_at": "2026-07-20T10:07:12+09:00",
       "mode": "live",
       "status": "no_new",
       "new_count": 0,
