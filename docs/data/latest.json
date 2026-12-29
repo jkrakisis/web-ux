@@ -1,11 +1,97 @@
 {
-  "generated_at": "2026-12-29T05:15:33.440976+09:00",
+  "generated_at": "2026-12-30T02:28:35.820423+09:00",
   "mode": "live",
   "status": "success",
-  "new_count": 6,
+  "new_count": 3,
   "failure_count": 0,
-  "total_count": 304,
+  "total_count": 307,
   "items": [
+    {
+      "str_no": "29293",
+      "site_name": "동아일보",
+      "registered_date": "2026-12-30",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29293",
+      "live_url": "https://www.donga.com/",
+      "domain": "donga.com",
+      "agency": "미등록",
+      "targets": [
+        "30-40대",
+        "40대 이후"
+      ],
+      "methods": [
+        "콘텐츠"
+      ],
+      "colors": [
+        "WHITE"
+      ],
+      "technologies": [
+        "jQuery",
+        "Swiper"
+      ],
+      "evidence": [
+        "jQuery: HTML에서 'jquery-' 확인",
+        "Swiper: HTML에서 'swiper-bundle' 확인"
+      ],
+      "website_reachable": true,
+      "lines": [
+        "1) 동아일보 / 2026-12-30 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29293 / 실사이트: https://www.donga.com/",
+        "2) 목적은 디지털 뉴스 제공이며, 등록된 타깃은 30~40대와 40대 이후다. 확인된 메뉴에는 본문 바로가기와 주요 인물·이슈가 포함되나 전체 IA 구조는 확인 불가하다.",
+        "3) 본문 바로가기, 이슈별 링크, 기사 제목 링크, 뉴스레터 신청 및 정정보도신청이 확인된다.",
+        "4) 본문 바로가기와 정정보도신청 경로를 제공하고, 기사 및 이슈 링크를 통해 콘텐츠에 접근할 수 있다.",
+        "5) 뉴스레터 신청과 정정보도신청의 발견성을 점검하고, 이슈 링크와 기사 링크의 구분을 명확히 할 것을 제안한다. 현재 배치와 실제 사용성은 확인 불가하다.",
+        "6) 기술/플러그인 키워드: jQuery, Swiper(HTML에서 확인) + A) 메인 IA 퀵액션 재배치 제안: 뉴스레터 신청과 정정보도신청을 찾기 쉬운 위치에 배치하고 본문 바로가기를 유지 + B) KPI 제안: 뉴스레터 신청 전환율, 기사 체류시간, 이슈·기사 링크 클릭률 측정 + C) 공공기관 Do/Don't: Do 본문 바로가기와 정정·문의 경로를 명확히 제공 / Don't 이슈 링크와 서비스 기능을 구분 없이 혼합 + D) 오늘의 한 줄: 뉴스 탐색과 독자 참여 경로를 명확히 구분한다."
+      ],
+      "thumbnail_url": "thumbnails/29293.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-29T17:28:35.916273+00:00"
+    },
+    {
+      "str_no": "29290",
+      "site_name": "캐롯",
+      "registered_date": "2026-12-30",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29290",
+      "live_url": "https://carrot.hwgeneralins.com/",
+      "domain": "carrot.hwgeneralins.com",
+      "targets": [
+        "20-30대",
+        "30-40대",
+        "40대 이후"
+      ],
+      "technologies": [
+        "React",
+        "Next.js"
+      ],
+      "lines": [
+        "1) 캐롯 / 2026-12-30 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29290 / 실사이트: https://carrot.hwgeneralins.com/",
+        "2) 목적: 보험상품의 비대면 가입·관리 안내. 대상: GDWEB에 20~30대, 30~40대, 40대 이후로 등록. 메뉴 기반 IA는 확인 불가.",
+        "3) GDWEB 분류: 일러스트, 귀여운 콘셉트, 오렌지색. 실제 화면의 적용 방식과 CTA 구성은 확인 불가.",
+        "4) 공식 홈페이지 제목과 설명에서 24시간 다이렉트 가입, 보험상품 관리, 혜택·이벤트 안내를 제시함.",
+        "5) 메인 메뉴와 가입 CTA의 노출·동선, 모바일 접근성 및 실제 전환 성과를 확인할 필요가 있음.",
+        "6) 기술/플러그인 키워드: React, Next.js; 플러그인 확인 불가 + A) 메인 IA와 퀵액션 확인 후 상품 가입·관리 중심 재배치 검토 + B) 가입 전환율, 체류시간, 주요 메뉴 탐색률 측정 + C) 공공기관 Do: 접근성·정보 명확성 점검; Don't: 확인되지 않은 효과를 성과로 단정하지 않기 + D) 오늘의 한 줄: 실제 화면과 이용 데이터를 확인한 뒤 개선 우선순위를 정한다."
+      ],
+      "notion_url": "https://app.notion.com/p/44569790c14381e59f92f76da2d692fe",
+      "source": "notion",
+      "agency": "미등록",
+      "methods": [
+        "일러스트"
+      ],
+      "concepts": [
+        "귀여운"
+      ],
+      "colors": [
+        "ORANGE"
+      ],
+      "evidence": [
+        "React: HTML에서 '_next/static' 확인",
+        "Next.js: HTML에서 '/_next/' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/29290.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-29T17:28:35.916273+00:00"
+    },
     {
       "str_no": "29307",
       "site_name": "KB차차차",
@@ -36,7 +122,9 @@
       ],
       "thumbnail_status": "failed",
       "thumbnail_error": "empty first viewport",
-      "thumbnail_attempted_at": "2026-12-28T20:15:33.547745+00:00"
+      "thumbnail_attempted_at": "2026-12-29T17:28:35.916273+00:00",
+      "notion_url": "https://app.notion.com/p/KB-44469790c143813cb912f8e832948c25",
+      "source": "notion"
     },
     {
       "str_no": "29278",
@@ -88,7 +176,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/29278.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-28T20:15:33.547745+00:00"
     },
     {
@@ -136,8 +223,52 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/29259.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-28T20:15:33.547745+00:00"
+    },
+    {
+      "str_no": "29160",
+      "site_name": "1집구석",
+      "registered_date": "2026-12-29",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29160",
+      "live_url": "https://1hows.com/",
+      "domain": "1hows.com",
+      "targets": [
+        "대학생",
+        "20-30대"
+      ],
+      "technologies": [
+        "Google Analytics",
+        "jQuery"
+      ],
+      "lines": [
+        "1) 1집구석 / 2026-12-29 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29160 / 실사이트: https://1hows.com/",
+        "2) 1인가구의 취향과 일상을 다루는 미디어로, 주요 대상은 대학생과 20~30대이며 IA는 콘텐츠·영상·뉴스레터·소개·제휴 메뉴로 구성됨.",
+        "3) 발견형 콘텐츠 메뉴와 구독·회원가입 CTA를 제공하고, 카카오·네이버·Google 시작하기 및 인스타그램 연결을 지원함.",
+        "4) ‘취향발견·물건발견·일상발견’ 등 주제별 메뉴가 명확하며, 뉴스레터 구독과 제휴 문의 경로를 제공함.",
+        "5) 메뉴별 콘텐츠 차이와 주요 CTA의 우선순위를 더 명확히 안내하는 방안을 검토할 수 있음. 실제 배치와 이용 성과는 확인 불가.",
+        "6) 기술/플러그인 키워드: Google Analytics, jQuery + A) 메인 IA에서 구독신청·콘텐츠 탐색·광고·제휴문의를 목적별 퀵액션으로 재배치 검토 + B) 구독 전환율·콘텐츠 체류시간·메뉴별 탐색률을 KPI로 설정 + C) 공공기관 Do: 핵심 서비스와 개인정보 안내를 명확히 제공; Don't: 유행 표현만으로 메뉴 목적을 모호하게 표시 + D) 오늘의 한 줄: 발견에서 구독까지 핵심 경로를 명확히 연결한다."
+      ],
+      "notion_url": "https://app.notion.com/p/1-44569790c14381a88659fc8094108d1b",
+      "source": "notion",
+      "agency": "미등록",
+      "methods": [
+        "콘텐츠"
+      ],
+      "concepts": [
+        "안정적"
+      ],
+      "colors": [
+        "SILVER"
+      ],
+      "evidence": [
+        "Google Analytics: HTML에서 'googletagmanager.com/gtag' 확인",
+        "jQuery: HTML에서 'jquery-' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/29160.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-29T17:28:35.916273+00:00"
     },
     {
       "str_no": "29229",
@@ -180,7 +311,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/29229.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-28T20:15:33.547745+00:00"
     },
     {
@@ -240,7 +370,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/29228.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-28T20:15:33.547745+00:00"
     },
     {
@@ -283,7 +412,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/29187.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-28T20:15:33.547745+00:00"
     },
     {
@@ -327,7 +455,7 @@
       ],
       "thumbnail_status": "failed",
       "thumbnail_error": "HTTP 400",
-      "thumbnail_attempted_at": "2026-12-28T20:15:33.547745+00:00",
+      "thumbnail_attempted_at": "2026-12-29T17:28:35.916273+00:00",
       "notion_url": "https://app.notion.com/p/NH-44169790c14381578e86f954d6f33b06",
       "source": "notion"
     },
@@ -13060,6 +13188,7 @@
   ],
   "preview_items": [],
   "available_dates": [
+    "2026-12-30",
     "2026-12-29",
     "2026-12-28",
     "2026-12-27",
@@ -13188,6 +13317,13 @@
     "2026-03-03"
   ],
   "run_history": [
+    {
+      "generated_at": "2026-12-30T02:28:35.820423+09:00",
+      "mode": "live",
+      "status": "success",
+      "new_count": 3,
+      "failure_count": 0
+    },
     {
       "generated_at": "2026-12-29T05:15:33.440976+09:00",
       "mode": "live",
@@ -14019,13 +14155,6 @@
       "mode": "live",
       "status": "success",
       "new_count": 1,
-      "failure_count": 0
-    },
-    {
-      "generated_at": "2026-07-20T21:23:44.529275+09:00",
-      "mode": "live",
-      "status": "no_new",
-      "new_count": 0,
       "failure_count": 0
     }
   ],
