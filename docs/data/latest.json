@@ -1,11 +1,159 @@
 {
-  "generated_at": "2026-12-30T02:28:35.820423+09:00",
+  "generated_at": "2026-12-31T05:18:55.962292+09:00",
   "mode": "live",
   "status": "success",
   "new_count": 3,
   "failure_count": 0,
-  "total_count": 307,
+  "total_count": 310,
   "items": [
+    {
+      "str_no": "29305",
+      "site_name": "커머스",
+      "registered_date": "2026-12-31",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29305",
+      "live_url": "https://www.commercefit.kr/",
+      "domain": "commercefit.kr",
+      "agency": "플럭스인터렉티브",
+      "targets": [
+        "여성",
+        "남성",
+        "기업"
+      ],
+      "methods": [
+        "일러스트",
+        "타이포",
+        "그래픽디자인"
+      ],
+      "concepts": [
+        "심플한",
+        "역동적인",
+        "재미있는",
+        "깔끔한"
+      ],
+      "colors": [
+        "BLACK",
+        "BLUE",
+        "GREEN",
+        "ORANGE",
+        "VIOLET",
+        "YELLOW"
+      ],
+      "website_reachable": true,
+      "lines": [
+        "1) 커머스 / 2026-12-31 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29305 / 실사이트: https://www.commercefit.kr/",
+        "2) 목적은 상세페이지·숏폼 진단과 AI 검색 최적화 서비스 안내이며, 주요 대상은 스마트스토어·쿠팡·자사몰 판매자다. 메뉴는 리포트 예시, 진행 방식, 서비스, 가격, 자주 묻는 질문, 문의하기로 구성된다.",
+        "3) 서비스 정보와 가격·FAQ를 탐색한 뒤 문의하기로 연결하는 구조가 확인된다. 실제 화면 배치와 상호작용은 확인 불가다.",
+        "4) 페이지 제목과 설명에서 제공 서비스와 대상을 명확히 밝히고, 리포트 예시·진행 방식·가격 메뉴로 이용 전 확인할 정보를 구분한다.",
+        "5) 메뉴 정보 기준으로 문의 전환까지의 경로를 점검하고, 리포트 예시·가격·문의하기의 연결을 강화할 필요가 있다. 현재 전환 성과는 확인 불가다.",
+        "6) 기술/플러그인 키워드: 사용 기술·플러그인 확인 불가 + A) 메인 IA 퀵액션 재배치: 리포트 예시·가격·문의하기를 주요 진입점으로 검토 + B) 전환/체류/탐색 KPI: 문의 전환율·주요 페이지 체류시간·메뉴별 이동률 측정, 현재 수치 확인 불가 + C) 공공기관 Do/Don't: Do는 대상·절차·문의 경로를 명확히 안내, Don't는 확인되지 않은 효과를 단정하지 않기 + D) 오늘의 한 줄: 핵심 정보를 빠르게 확인하고 문의할 수 있는 경로를 우선 점검한다."
+      ],
+      "thumbnail_url": "thumbnails/29305.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-30T20:18:56.059667+00:00"
+    },
+    {
+      "str_no": "29275",
+      "site_name": "읽는사람",
+      "registered_date": "2026-12-31",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29275",
+      "live_url": "https://www.the-reader.or.kr/",
+      "domain": "the-reader.or.kr",
+      "technologies": [
+        "Google Analytics",
+        "Google Tag Manager",
+        "jQuery",
+        "GSAP",
+        "Swiper"
+      ],
+      "lines": [
+        "1) 읽는사람 / 2026-12-31 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29275 / 실사이트: https://www.the-reader.or.kr/",
+        "2) 목적·대상: 문학을 읽고 이야기를 나누는 독자 커뮤니티; 주요 IA: 작품·평점·작가, 문학 퀴즈·월간지, 도서관·프로그램, 회원가입·로그인.",
+        "3) 최종 접속 URL은 로그인 경로이며 회원가입 CTA와 문학 콘텐츠 메뉴가 확인됨. 실제 로그인 강제 여부와 메뉴·콘텐츠의 동작 방식은 확인 불가.",
+        "4) 소설·고전·작가·퀴즈 등 다양한 문학 콘텐츠 분류와 커뮤니티 목적이 확인되며, 디자인 콘셉트는 클래식·모던·깔끔함으로 제시됨.",
+        "5) 회원가입·로그인과 주요 콘텐츠 진입점을 구분하고, 콘텐츠 분류의 우선순위를 점검할 것을 제안함. 현재 배치와 사용성 문제는 확인 불가.",
+        "6) 기술/플러그인 키워드: Google Analytics, Google Tag Manager, jQuery, GSAP, Swiper + A) 메인 IA에서 회원가입·로그인과 주요 콘텐츠 퀵액션의 우선 배치 검토 + B) 회원가입 전환율, 콘텐츠 체류시간, 메뉴별 탐색률을 KPI로 설정 + C) 공공기관 Do: 접근성·개인정보 안내 점검; Don't: 과도한 동의 요구·장식적 모션에 의존한 안내 지양 + D) 오늘의 한 줄: 독자가 가입부터 문학 콘텐츠 탐색까지 쉽게 이어가도록 진입점을 정리한다."
+      ],
+      "notion_url": "https://app.notion.com/p/44669790c143814483f6fc04c1dddee7",
+      "source": "notion",
+      "agency": "미등록",
+      "methods": [
+        "콘텐츠"
+      ],
+      "concepts": [
+        "클래식한",
+        "모던한",
+        "깔끔한"
+      ],
+      "colors": [
+        "IVORY"
+      ],
+      "evidence": [
+        "Google Analytics: HTML에서 'googletagmanager.com/gtag' 확인",
+        "Google Tag Manager: HTML에서 'googletagmanager.com/gtm.js' 확인",
+        "jQuery: HTML에서 'jquery.min.js' 확인",
+        "GSAP: HTML에서 'gsap.min.js' 확인",
+        "Swiper: HTML에서 'swiper-bundle' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/29275.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-30T20:18:56.059667+00:00"
+    },
+    {
+      "str_no": "29300",
+      "site_name": "하나기공",
+      "registered_date": "2026-12-30",
+      "detail_url": "https://www.gdweb.co.kr/sub/view.asp?str_no=29300",
+      "live_url": "https://www.hanadoor.com/",
+      "domain": "hanadoor.com",
+      "targets": [
+        "여성",
+        "남성",
+        "기업"
+      ],
+      "technologies": [
+        "jQuery",
+        "GSAP",
+        "Swiper"
+      ],
+      "lines": [
+        "1) 하나기공 / 2026-12-30 / GDWEB 상세: https://www.gdweb.co.kr/sub/view.asp?str_no=29300 / 실사이트: https://www.hanadoor.com/",
+        "2) 산업용 도어·도크 시스템 제조·시공 안내와 견적·A/S 문의가 목적이다. 등록 대상은 여성·남성·기업이며, IA는 회사소개·스마트 솔루션·제품안내 중심이다.",
+        "3) 제품군별 메뉴와 스마트 솔루션 하위 메뉴를 제공하며, 온라인 견적문의·문의하기·A/S 접수 CTA가 확인된다. 실제 화면 배치와 동작 방식은 확인 불가.",
+        "4) 제품군과 스마트 솔루션을 구분해 탐색 경로를 제시하고, 견적과 A/S 문의를 별도 선택지로 제공한다. 인증 및 특허 메뉴도 확인된다.",
+        "5) 메인에서 제품안내·견적문의·A/S 접수의 접근성을 점검하고 우선순위에 따라 재배치할 것을 권고한다. 현재 접근성 수준과 실제 이용 성과는 확인 불가.",
+        "6) 기술/플러그인 키워드: jQuery, GSAP, Swiper(HTML 근거로 확인; 용도는 확인 불가) + A) 메인 IA 퀵액션에 제품안내·견적문의·A/S 접수 우선 배치 검토 + B) 전환 KPI: 견적·A/S 접수 완료율, 체류 KPI: 주요 페이지 체류시간, 탐색 KPI: 제품 상세 진입률 측정 권고 + C) 공공기관 Do: 키보드 접근과 명확한 문의 경로 제공, Don't: 모션에만 정보 전달을 의존 + D) 오늘의 한 줄: 제품 탐색과 문의 경로를 빠르게 연결한다."
+      ],
+      "notion_url": "https://app.notion.com/p/44669790c14381d08c5ddfc2fc84a0b8",
+      "source": "notion",
+      "agency": "서로커뮤니케이션",
+      "methods": [
+        "모션그래픽",
+        "사진",
+        "제품"
+      ],
+      "concepts": [
+        "역동적인",
+        "깔끔한",
+        "신뢰적인"
+      ],
+      "colors": [
+        "ORANGE",
+        "WHITE"
+      ],
+      "evidence": [
+        "jQuery: HTML에서 'jquery-' 확인",
+        "GSAP: HTML에서 'gsap.min.js' 확인",
+        "Swiper: HTML에서 'swiper-bundle' 확인"
+      ],
+      "website_reachable": true,
+      "thumbnail_url": "thumbnails/29300.jpg",
+      "thumbnail_status": "success",
+      "thumbnail_error": "",
+      "thumbnail_attempted_at": "2026-12-30T20:18:56.059667+00:00"
+    },
     {
       "str_no": "29293",
       "site_name": "동아일보",
@@ -43,8 +191,9 @@
       ],
       "thumbnail_url": "thumbnails/29293.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
-      "thumbnail_attempted_at": "2026-12-29T17:28:35.916273+00:00"
+      "thumbnail_attempted_at": "2026-12-29T17:28:35.916273+00:00",
+      "notion_url": "https://app.notion.com/p/44569790c14381058e99f86320f272e0",
+      "source": "notion"
     },
     {
       "str_no": "29290",
@@ -89,7 +238,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/29290.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-29T17:28:35.916273+00:00"
     },
     {
@@ -122,7 +270,7 @@
       ],
       "thumbnail_status": "failed",
       "thumbnail_error": "empty first viewport",
-      "thumbnail_attempted_at": "2026-12-29T17:28:35.916273+00:00",
+      "thumbnail_attempted_at": "2026-12-30T20:18:56.059667+00:00",
       "notion_url": "https://app.notion.com/p/KB-44469790c143813cb912f8e832948c25",
       "source": "notion"
     },
@@ -267,7 +415,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/29160.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-29T17:28:35.916273+00:00"
     },
     {
@@ -13188,6 +13335,7 @@
   ],
   "preview_items": [],
   "available_dates": [
+    "2026-12-31",
     "2026-12-30",
     "2026-12-29",
     "2026-12-28",
@@ -13317,6 +13465,13 @@
     "2026-03-03"
   ],
   "run_history": [
+    {
+      "generated_at": "2026-12-31T05:18:55.962292+09:00",
+      "mode": "live",
+      "status": "success",
+      "new_count": 3,
+      "failure_count": 0
+    },
     {
       "generated_at": "2026-12-30T02:28:35.820423+09:00",
       "mode": "live",
@@ -14145,13 +14300,6 @@
     },
     {
       "generated_at": "2026-07-22T09:59:41.608578+09:00",
-      "mode": "live",
-      "status": "success",
-      "new_count": 1,
-      "failure_count": 0
-    },
-    {
-      "generated_at": "2026-07-21T10:02:08.059768+09:00",
       "mode": "live",
       "status": "success",
       "new_count": 1,
