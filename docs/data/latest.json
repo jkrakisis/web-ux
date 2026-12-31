@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-31T05:18:55.962292+09:00",
+  "generated_at": "2027-01-01T02:25:54.542628+09:00",
   "mode": "live",
-  "status": "success",
-  "new_count": 3,
+  "status": "no_new",
+  "new_count": 0,
   "failure_count": 0,
   "total_count": 310,
   "items": [
@@ -49,8 +49,9 @@
       ],
       "thumbnail_url": "thumbnails/29305.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
-      "thumbnail_attempted_at": "2026-12-30T20:18:56.059667+00:00"
+      "thumbnail_attempted_at": "2026-12-30T20:18:56.059667+00:00",
+      "notion_url": "https://app.notion.com/p/44669790c1438141923bfeb8ed105de8",
+      "source": "notion"
     },
     {
       "str_no": "29275",
@@ -98,7 +99,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/29275.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-30T20:18:56.059667+00:00"
     },
     {
@@ -151,7 +151,6 @@
       "website_reachable": true,
       "thumbnail_url": "thumbnails/29300.jpg",
       "thumbnail_status": "success",
-      "thumbnail_error": "",
       "thumbnail_attempted_at": "2026-12-30T20:18:56.059667+00:00"
     },
     {
@@ -270,7 +269,7 @@
       ],
       "thumbnail_status": "failed",
       "thumbnail_error": "empty first viewport",
-      "thumbnail_attempted_at": "2026-12-30T20:18:56.059667+00:00",
+      "thumbnail_attempted_at": "2026-12-31T17:25:54.631788+00:00",
       "notion_url": "https://app.notion.com/p/KB-44469790c143813cb912f8e832948c25",
       "source": "notion"
     },
@@ -13466,6 +13465,13 @@
   ],
   "run_history": [
     {
+      "generated_at": "2027-01-01T02:25:54.542628+09:00",
+      "mode": "live",
+      "status": "no_new",
+      "new_count": 0,
+      "failure_count": 0
+    },
+    {
       "generated_at": "2026-12-31T05:18:55.962292+09:00",
       "mode": "live",
       "status": "success",
@@ -14293,13 +14299,6 @@
     },
     {
       "generated_at": "2026-07-23T10:05:05.205101+09:00",
-      "mode": "live",
-      "status": "success",
-      "new_count": 1,
-      "failure_count": 0
-    },
-    {
-      "generated_at": "2026-07-22T09:59:41.608578+09:00",
       "mode": "live",
       "status": "success",
       "new_count": 1,
