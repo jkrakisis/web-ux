@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T02:25:54.542628+09:00",
+  "generated_at": "2027-01-02T02:38:30.439996+09:00",
   "mode": "live",
   "status": "no_new",
   "new_count": 0,
@@ -269,7 +269,7 @@
       ],
       "thumbnail_status": "failed",
       "thumbnail_error": "empty first viewport",
-      "thumbnail_attempted_at": "2026-12-31T17:25:54.631788+00:00",
+      "thumbnail_attempted_at": "2027-01-01T17:38:30.548557+00:00",
       "notion_url": "https://app.notion.com/p/KB-44469790c143813cb912f8e832948c25",
       "source": "notion"
     },
@@ -13465,6 +13465,13 @@
   ],
   "run_history": [
     {
+      "generated_at": "2027-01-02T02:38:30.439996+09:00",
+      "mode": "live",
+      "status": "no_new",
+      "new_count": 0,
+      "failure_count": 0
+    },
+    {
       "generated_at": "2027-01-01T02:25:54.542628+09:00",
       "mode": "live",
       "status": "no_new",
@@ -14295,13 +14302,6 @@
       "mode": "live",
       "status": "success",
       "new_count": 2,
-      "failure_count": 0
-    },
-    {
-      "generated_at": "2026-07-23T10:05:05.205101+09:00",
-      "mode": "live",
-      "status": "success",
-      "new_count": 1,
       "failure_count": 0
     }
   ],
